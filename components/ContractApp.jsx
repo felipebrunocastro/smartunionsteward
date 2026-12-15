@@ -185,6 +185,7 @@ function Chat({ meta, onCite, faq, inject }) {
       <form className="ask" onSubmit={(e) => { e.preventDefault(); ask(text); }}>
         <input value={text} onChange={(e) => setText(e.target.value)} placeholder={t.inputPh} maxLength={600} aria-label={t.inputPh} />
         <button type="submit" disabled={busy || !text.trim()}>{t.send}</button>
+        <p className="quota">{t.quota}</p>
       </form>
     </div>
   );
