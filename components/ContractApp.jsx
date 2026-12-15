@@ -1,6 +1,7 @@
 'use client';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useLang } from './Lang.jsx';
+import { speak, stopSpeaking, recognizer } from './voice.js';
 import { Header } from './Chrome.jsx';
 import Tools from './Tools.jsx';
 import Faq from './Faq.jsx';
@@ -92,6 +93,22 @@ function SourceSheet({ slug, cite, withNotes, onClose }) {
   );
 }
 
+function Listen({ msg }) {
+  const { t, lang } = useLang();
+  const [state, setState] = useState('idle');
+  useEffect(() => () => { if (state !== 'idle') stopSpeaking(); }, []); // eslint-disable-line react-hooks/exhaustive-deps
+  const click = () => {
+    if (state !== 'idle') { stopSpeaking(); setState('idle'); return; }
+    setState('loading');
+    speak(msg.text, msg.data?.lang || lang, () => setState('idle')).then(() => setState((s) => (s === 'loading' ? 'playing' : s)));
+  };
+  return (
+    <button type="button" className="listen" onClick={click} aria-label={state === 'idle' ? t.listen : t.stopListen}>
+      {state === 'idle' ? `🔊 ${t.listen}` : state === 'loading' ? `⏳ ${t.listen}` : `⏹ ${t.stopListen}`}
+    </button>
+  );
+}
+
 function Feedback({ meta, msg, question }) {
   const { t } = useLang();
   const [sent, setSent] = useState(false);
@@ -108,6 +125,7 @@ function Feedback({ meta, msg, question }) {
   return (
     <div className="fb">
       {sent ? <span className="muted small">{t.thanks}</span> : (<><span className="muted small">{t.wasRight}</span><button type="button" onClick={() => send(1)} aria-label={t.yes}>👍</button><button type="button" onClick={() => send(-1)} aria-label={t.no}>👎</button></>)}
+      <Listen msg={msg} />
       <button type="button" className="share" onClick={share}>{t.share}</button>
     </div>
   );
@@ -120,6 +138,19 @@ function Chat({ meta, onCite, faq, inject }) {
   useEffect(() => { if (inject?.item) ready(inject.item); }, [inject]); // eslint-disable-line react-hooks/exhaustive-deps
   const [text, setText] = useState('');
   const [busy, setBusy] = useState(false);
+  const [canTalk, setCanTalk] = useState(false);
+  const [listening, setListening] = useState(false);
+  const recRef = useRef(null);
+  useEffect(() => { setCanTalk(Boolean(window.SpeechRecognition || window.webkitSpeechRecognition)); }, []);
+  const talk = () => {
+    if (listening) { recRef.current?.stop(); return; }
+    const r = recognizer(lang); if (!r) return;
+    recRef.current = r;
+    r.onresult = (e) => setText(Array.from(e.results).map((x) => x[0].transcript).join(' '));
+    r.onend = () => setListening(false);
+    r.onerror = () => setListening(false);
+    stopSpeaking(); setListening(true); r.start();
+  };
   const endRef = useRef(null);
   useEffect(() => { endRef.current?.scrollIntoView({ behavior: 'smooth', block: 'end' }); }, [msgs, busy]);
 
@@ -183,7 +214,8 @@ function Chat({ meta, onCite, faq, inject }) {
         <div ref={endRef} />
       </div>
       <form className="ask" onSubmit={(e) => { e.preventDefault(); ask(text); }}>
-        <input value={text} onChange={(e) => setText(e.target.value)} placeholder={t.inputPh} maxLength={600} aria-label={t.inputPh} />
+        <input value={text} onChange={(e) => setText(e.target.value)} placeholder={listening ? t.listening : t.inputPh} maxLength={600} aria-label={t.inputPh} />
+        {canTalk ? <button type="button" className={`mic${listening ? ' on' : ''}`} onClick={talk} aria-label={t.mic}>{listening ? '⏺' : '🎤'}</button> : null}
         <button type="submit" disabled={busy || !text.trim()}>{t.send}</button>
         <p className="quota">{t.quota}</p>
       </form>
