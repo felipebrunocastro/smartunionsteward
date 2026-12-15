@@ -8,7 +8,24 @@
   "has": [
    "15"
   ],
-  "status": "conflict"
+  "status": "answered",
+  "not": [
+   "Artigo 22|Article 22"
+  ]
+ },
+ {
+  "q": "How many attendance points until termination?",
+  "lang": "en",
+  "ids": [
+   "APP-E.1"
+  ],
+  "has": [
+   "15"
+  ],
+  "status": "answered",
+  "not": [
+   "Article 22"
+  ]
  },
  {
   "q": "quantas semanas de férias eu tenho depois de 8 anos?",
@@ -392,5 +409,16 @@
    "A21.S1"
   ],
   "has": []
+ },
+ {
+  "q": "Com quantas faltas eu perco a senioridade?",
+  "lang": "pt",
+  "ids": [
+   "A22.S13"
+  ],
+  "has": [
+   "12"
+  ],
+  "status": "conflict"
  }
 ]

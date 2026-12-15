@@ -23,6 +23,7 @@ function score(item, r) {
   const fails = [];
   const ids = r.citations.map((c) => c.id);
   if (item.ids.length && !item.ids.some((id) => ids.includes(id))) fails.push(`no citation from ${item.ids.join('/')} (got ${ids.join(',') || 'none'})`);
+  for (const pat of item.not || []) if (new RegExp(pat, 'i').test(r.answer) || r.citations.some((c) => /^A22\./.test(c.id) && /Article 22/.test(pat))) fails.push(`answer mentions ${pat}`);
   for (const pat of item.has) if (!new RegExp(pat, 'i').test(r.answer)) fails.push(`answer lacks ${pat}`);
   if (item.status && r.status !== item.status) fails.push(`status ${r.status}, wanted ${item.status}`);
   if (!item.status && r.status === 'not_in_contract') fails.push('said not in contract');

@@ -1,26 +1,186 @@
 [
-{"id":"N1","ids":["A22.S13","APP-E.1"],"text":"Article 22 Section 13(i) says seniority is lost at twelve (12) occurrences without the doctor's statement, but Appendix E terminates at fifteen (15) occurrences (5 meeting, 8 warning, 11 second warning, 14 final warning). The two numbers do not match."},
-{"id":"N2","ids":["A24.S4"],"text":"Article 24 Section 4 says both that the Company has the burden of proving just cause and that the Union has the burden of proving lack of cause."},
-{"id":"N3","ids":["A12.S11"],"text":"Article 12 Section 11(1) gives two different notice periods in the same sentence for cancelling a single vacation day: twenty-four hours and forty-eight (48) hours."},
-{"id":"N4","ids":["A13.S7","A12.S12"],"text":"The holiday start time is stated two ways: from the start of the employee's scheduled shift (Article 13 Section 7a, first sentence) and from 8:00 A.M. for eight-hour shifts (same section and Article 12 Section 12)."},
-{"id":"N5","ids":["A13.S1"],"text":"Personal holiday in the year of hire: one sentence excludes employees hired after January 15th; the next excludes every employee during the calendar year of hire. Employees hired January 1-15 are unclear."},
-{"id":"N6","ids":["APP-A.p33"],"text":"Department 53 Stock Shipper shows 20.38, 22.04, 21.67. The 2025 figure looks like a typing error (3.25% on 20.38 is 21.04), because otherwise the rate would drop in 2026."},
-{"id":"N7","ids":["A22.S6","A22.S8"],"text":"Bid freeze lengths differ: Section 6(g) sets six months (three months only for leaving PMO training), Section 6(k) refers to 'the three (3) month freeze', and Section 8(c) refers to 'the twelve (12) month freeze', which is not defined anywhere."},
-{"id":"N8","ids":["A22.S4","A22.S13"],"text":"Recall notice is by telephone or certified mail in Section 4(g) but by phone or registered mail in Section 13(c)."},
-{"id":"N9","ids":["A3.S3","A22.S7"],"text":"Flex Crew: Article 3 Section 3(b) makes them Union members who pay dues, while Article 22 Section 7 says they are not employees as defined in Article 3 Section 3, are not otherwise subject to the contract and get no negotiated benefits."},
-{"id":"N10","ids":["APP-A.p31","APP-A.p32","A6.S3"],"text":"PMOA premium: the text says an additional $0.30 per hour for two or more continuous hours, but the PMOA table rate is already exactly $0.30 above the PMO rate, so it is unclear whether the premium is already included. The Deep River sentence appears only under Department 01. Article 6 Section 3 pays a higher classification after 30 minutes, not two hours."},
-{"id":"N11","ids":["A16.S1"],"text":"Health premium tiers use 'hired prior to September 1, 2012' and 'hired after September 1, 2012': an employee hired exactly on September 1, 2012 is in neither tier."},
-{"id":"N12","ids":["A17.S1","APP-A.note"],"text":"401k tiers use 'hired prior to May 04, 2024' and 'hired after May 04, 2024' (a hire exactly on May 4, 2024 is in neither). Several items start 'after ratification' but the ratification date is not written in the Agreement."},
-{"id":"N13","ids":["LOU","A9.S7","A9.S8"],"text":"The Letter of Understanding cites Article 9, Section 8 for the 12-hour Maintenance schedule; the 12-hour schedule is authorized in Article 9, Section 7. Section 7 says 12-hour day shifts start between 6:00 and 8:00 A.M.; the Letter says 6:00 A.M."},
-{"id":"N14","ids":["A15.S2"],"text":"Article 15 Section 2 counts jury time as time worked for 'Section 2 and Section 3 of Article 9'; Section 3 is the no-pyramiding rule and daily overtime is in Section 1, so the reference looks wrong."},
-{"id":"N15","ids":["APP-E.2"],"text":"Appendix E refers to the posted overtime list 'as set forth in Appendix C'; the overtime procedure is in Appendix B (Appendix C only has short notes on overtime lists)."},
-{"id":"N16","ids":["A12.S2"],"text":"Article 12 Section 2 limits time on official union business to sixteen weeks for vacation eligibility and then, in the same sentence, counts it with no limit."},
-{"id":"N17","ids":["A9.S7","A9.S4"],"text":"Article 9 Section 7 lists two 15-minute breaks for the first and second eight-hour shifts but not for the third shift; Section 4 permits 15-minute rest periods for all employees."},
-{"id":"N18","ids":["A9.S8"],"text":"The hold-over procedure only describes how to fill the first two hours."},
-{"id":"N19","ids":["A23.S3","A23.S5","A23.S7","A24.S4"],"text":"Grievance time limits are in 'work days', but arbitration uses '45 days' and the discharge appeal uses '5 days' without saying work days or calendar days. Section 7 does not say what happens if the Company misses its own deadline."},
-{"id":"N20","ids":["A21.S4"],"text":"Article 21 Section 4 says termination is 'in the sole discretion of the Company for just cause', two standards that do not fit together."},
-{"id":"N21","ids":["A20","A9.S7"],"text":"The 30-minute paid lunch is part of the shift in Article 9 Section 7, but Article 20 lists it as a benefit continued subject to the Company's discretion."},
-{"id":"N22","ids":["A30"],"text":"Article 30 cites the Universal Military Training and Service Act, an old statute; current federal re-employment rights are in USERRA."},
-{"id":"N23","ids":["A16.S1","CONTACTS"],"text":"Two names appear for the health fund: 'UFCW Health and Welfare Fund of the Northeastern Pennsylvania' (Article 16) and 'UFCW Local 1776 KS and Participating Employers Health and Welfare Fund' (contact page)."},
-{"id":"N24","ids":["APP-A.p33"],"text":"Maintenance rates are marked effective May 6, 2024, while the other rates are effective 5/5/2024."}
+ {
+  "id": "N1",
+  "ids": [
+   "A22.S13",
+   "APP-E.1"
+  ],
+  "text": "Use this note only when the QUESTION asks about losing seniority. Article 22 Section 13(i) says seniority is lost at twelve (12) occurrences without the doctor's statement, while Appendix E terminates at fifteen (15) occurrences. For a question about how many attendance points or occurrences lead to termination or being fired, this note does not apply: answer from Appendix E alone (15 occurrences; meeting at 5, warning letter at 8, second written warning at 11, final warning at 14) with status \"answered\", and do not mention or cite Article 22."
+ },
+ {
+  "id": "N2",
+  "ids": [
+   "A24.S4"
+  ],
+  "text": "Article 24 Section 4 says both that the Company has the burden of proving just cause and that the Union has the burden of proving lack of cause."
+ },
+ {
+  "id": "N3",
+  "ids": [
+   "A12.S11"
+  ],
+  "text": "Article 12 Section 11(1) gives two different notice periods in the same sentence for cancelling a single vacation day: twenty-four hours and forty-eight (48) hours."
+ },
+ {
+  "id": "N4",
+  "ids": [
+   "A13.S7",
+   "A12.S12"
+  ],
+  "text": "The holiday start time is stated two ways: from the start of the employee's scheduled shift (Article 13 Section 7a, first sentence) and from 8:00 A.M. for eight-hour shifts (same section and Article 12 Section 12)."
+ },
+ {
+  "id": "N5",
+  "ids": [
+   "A13.S1"
+  ],
+  "text": "Personal holiday in the year of hire: one sentence excludes employees hired after January 15th; the next excludes every employee during the calendar year of hire. Employees hired January 1-15 are unclear."
+ },
+ {
+  "id": "N6",
+  "ids": [
+   "APP-A.p33"
+  ],
+  "text": "Department 53 Stock Shipper shows 20.38, 22.04, 21.67. The 2025 figure looks like a typing error (3.25% on 20.38 is 21.04), because otherwise the rate would drop in 2026."
+ },
+ {
+  "id": "N7",
+  "ids": [
+   "A22.S6",
+   "A22.S8"
+  ],
+  "text": "Bid freeze lengths differ: Section 6(g) sets six months (three months only for leaving PMO training), Section 6(k) refers to 'the three (3) month freeze', and Section 8(c) refers to 'the twelve (12) month freeze', which is not defined anywhere."
+ },
+ {
+  "id": "N8",
+  "ids": [
+   "A22.S4",
+   "A22.S13"
+  ],
+  "text": "Recall notice is by telephone or certified mail in Section 4(g) but by phone or registered mail in Section 13(c)."
+ },
+ {
+  "id": "N9",
+  "ids": [
+   "A3.S3",
+   "A22.S7"
+  ],
+  "text": "Flex Crew: Article 3 Section 3(b) makes them Union members who pay dues, while Article 22 Section 7 says they are not employees as defined in Article 3 Section 3, are not otherwise subject to the contract and get no negotiated benefits."
+ },
+ {
+  "id": "N10",
+  "ids": [
+   "APP-A.p31",
+   "APP-A.p32",
+   "A6.S3"
+  ],
+  "text": "PMOA premium: the text says an additional $0.30 per hour for two or more continuous hours, but the PMOA table rate is already exactly $0.30 above the PMO rate, so it is unclear whether the premium is already included. The Deep River sentence appears only under Department 01. Article 6 Section 3 pays a higher classification after 30 minutes, not two hours."
+ },
+ {
+  "id": "N11",
+  "ids": [
+   "A16.S1"
+  ],
+  "text": "Health premium tiers use 'hired prior to September 1, 2012' and 'hired after September 1, 2012': an employee hired exactly on September 1, 2012 is in neither tier."
+ },
+ {
+  "id": "N12",
+  "ids": [
+   "A17.S1",
+   "APP-A.note"
+  ],
+  "text": "401k tiers use 'hired prior to May 04, 2024' and 'hired after May 04, 2024' (a hire exactly on May 4, 2024 is in neither). Several items start 'after ratification' but the ratification date is not written in the Agreement."
+ },
+ {
+  "id": "N13",
+  "ids": [
+   "LOU",
+   "A9.S7",
+   "A9.S8"
+  ],
+  "text": "The Letter of Understanding cites Article 9, Section 8 for the 12-hour Maintenance schedule; the 12-hour schedule is authorized in Article 9, Section 7. Section 7 says 12-hour day shifts start between 6:00 and 8:00 A.M.; the Letter says 6:00 A.M."
+ },
+ {
+  "id": "N14",
+  "ids": [
+   "A15.S2"
+  ],
+  "text": "Article 15 Section 2 counts jury time as time worked for 'Section 2 and Section 3 of Article 9'; Section 3 is the no-pyramiding rule and daily overtime is in Section 1, so the reference looks wrong."
+ },
+ {
+  "id": "N15",
+  "ids": [
+   "APP-E.2"
+  ],
+  "text": "Appendix E refers to the posted overtime list 'as set forth in Appendix C'; the overtime procedure is in Appendix B (Appendix C only has short notes on overtime lists)."
+ },
+ {
+  "id": "N16",
+  "ids": [
+   "A12.S2"
+  ],
+  "text": "Article 12 Section 2 limits time on official union business to sixteen weeks for vacation eligibility and then, in the same sentence, counts it with no limit."
+ },
+ {
+  "id": "N17",
+  "ids": [
+   "A9.S7",
+   "A9.S4"
+  ],
+  "text": "Article 9 Section 7 lists two 15-minute breaks for the first and second eight-hour shifts but not for the third shift; Section 4 permits 15-minute rest periods for all employees."
+ },
+ {
+  "id": "N18",
+  "ids": [
+   "A9.S8"
+  ],
+  "text": "The hold-over procedure only describes how to fill the first two hours."
+ },
+ {
+  "id": "N19",
+  "ids": [
+   "A23.S3",
+   "A23.S5",
+   "A23.S7",
+   "A24.S4"
+  ],
+  "text": "Grievance time limits are in 'work days', but arbitration uses '45 days' and the discharge appeal uses '5 days' without saying work days or calendar days. Section 7 does not say what happens if the Company misses its own deadline."
+ },
+ {
+  "id": "N20",
+  "ids": [
+   "A21.S4"
+  ],
+  "text": "Article 21 Section 4 says termination is 'in the sole discretion of the Company for just cause', two standards that do not fit together."
+ },
+ {
+  "id": "N21",
+  "ids": [
+   "A20",
+   "A9.S7"
+  ],
+  "text": "The 30-minute paid lunch is part of the shift in Article 9 Section 7, but Article 20 lists it as a benefit continued subject to the Company's discretion."
+ },
+ {
+  "id": "N22",
+  "ids": [
+   "A30"
+  ],
+  "text": "Article 30 cites the Universal Military Training and Service Act, an old statute; current federal re-employment rights are in USERRA."
+ },
+ {
+  "id": "N23",
+  "ids": [
+   "A16.S1",
+   "CONTACTS"
+  ],
+  "text": "Two names appear for the health fund: 'UFCW Health and Welfare Fund of the Northeastern Pennsylvania' (Article 16) and 'UFCW Local 1776 KS and Participating Employers Health and Welfare Fund' (contact page)."
+ },
+ {
+  "id": "N24",
+  "ids": [
+   "APP-A.p33"
+  ],
+  "text": "Maintenance rates are marked effective May 6, 2024, while the other rates are effective 5/5/2024."
+ }
 ]
