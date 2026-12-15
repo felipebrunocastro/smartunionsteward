@@ -1,3 +1,4 @@
+import { cookieOk } from '../../../lib/admin.js';
 // Admin check: runs part of the test set against the live assistant and scores it.
 // Only answers on the protected *.vercel.app address, never on the public domain.
 import { readFileSync } from 'node:fs';
@@ -41,7 +42,9 @@ export async function GET(req) {
   const url = new URL(req.url);
   const from = Math.max(0, Number(url.searchParams.get('from') || 0));
   const n = Math.min(10, Math.max(1, Number(url.searchParams.get('n') || 8)));
-  const gate = await allow('evals', { bucket: 'ev:', perPerson: 30 });
+  // Our own test runs: no limit when signed in as administrator; otherwise only a high
+  // safety ceiling, because the vercel.app address is public.
+  const gate = cookieOk(req) ? { ok: true } : await allow('evals', { bucket: 'ev:', perPerson: Number(process.env.SUS_EVAL_DAILY || 500) });
   if (!gate.ok) return Response.json({ error: 'limit' }, { status: 429 });
   const slug = url.searchParams.get('slug') || 'wise-foods-berwick';
   const pack = getPack(slug); const evals = EVALS[slug];
