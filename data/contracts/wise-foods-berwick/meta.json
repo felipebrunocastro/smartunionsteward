@@ -1,0 +1,18 @@
+{
+  "slug": "wise-foods-berwick",
+  "employer": "Wise Foods, Inc.",
+  "location": "Berwick, PA",
+  "state": "PA",
+  "union": "UFCW Local 1776 KS",
+  "unit": "Production and Maintenance",
+  "effective": "2024-05-05",
+  "expires": "2027-05-01",
+  "pagesInDocument": 48,
+  "analysis": { "by": "Claude", "date": "2026-12-15", "approved": true },
+  "repPhone": "(570) 655-6886",
+  "suggestions": {
+    "en": ["How many attendance points until termination?", "How many weeks of vacation do I get?", "What is the deadline to file a grievance?", "When do I get overtime pay?", "Which holidays are paid?"],
+    "es": ["¿Cuántos puntos de asistencia llevan al despido?", "¿Cuántas semanas de vacaciones me tocan?", "¿Cuál es el plazo para presentar una queja (grievance)?", "¿Cuándo me pagan tiempo y medio?", "¿Qué días festivos se pagan?"],
+    "pt": ["Com quantos pontos de falta sou demitido?", "Quantas semanas de férias eu tenho?", "Qual é o prazo para abrir um grievance?", "Quando recebo hora extra?", "Quais feriados são pagos?"]
+  }
+}
