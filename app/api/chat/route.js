@@ -1,6 +1,8 @@
+import { after } from 'next/server';
 import { getPack } from '../../../lib/packs.js';
 import { answerQuestion } from '../../../lib/steward.js';
-import { allow } from '../../../lib/limits.js';
+import { allow, clientIp } from '../../../lib/limits.js';
+import { hasDb, rpc } from '../../../lib/db.js';
 
 export const runtime = 'nodejs';
 export const maxDuration = 30;
@@ -15,11 +17,16 @@ export async function POST(req) {
   const history = (Array.isArray(body?.history) ? body.history : []).slice(-6)
     .filter((m) => m && (m.role === 'user' || m.role === 'bot') && typeof m.text === 'string')
     .map((m) => ({ role: m.role, text: m.text.slice(0, 1200) }));
-  const ip = (req.headers.get('x-forwarded-for') || 'local').split(',')[0].trim();
-  const gate = allow(ip);
+  const gate = await allow(clientIp(req));
   if (!gate.ok) return Response.json({ error: 'limit', reason: gate.reason }, { status: 429 });
+  const started = Date.now();
   try {
     const result = await answerQuestion(pack, question, history, String(body?.uiLang || 'en'));
+    if (hasDb()) {
+      // The question text is kept only when the site could not answer it properly.
+      const missed = result.status === 'not_in_contract' || result.mode === 'search' || result.unverified;
+      after(() => rpc('sus_log_question', { p_slug: pack.meta.slug, p_lang: result.lang, p_status: result.unverified ? 'unverified' : result.status, p_mode: result.mode, p_ms: Date.now() - started, p_question: missed ? question : null }).catch((e) => console.error('log failed', e?.message)));
+    }
     return Response.json(result, { headers: { 'Cache-Control': 'no-store' } });
   } catch (e) {
     console.error('chat failed', e?.message);

@@ -2,6 +2,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useLang } from './Lang.jsx';
 import { Header } from './Chrome.jsx';
+import Tools from './Tools.jsx';
+import Faq from './Faq.jsx';
 
 const fmt = (iso, lang) => new Date(`${iso}T12:00:00`).toLocaleDateString(lang, { year: 'numeric', month: 'long', day: 'numeric' });
 
@@ -42,6 +44,7 @@ function AnswerText({ text }) {
 function SourceSheet({ slug, cite, withNotes, onClose }) {
   const { t } = useLang();
   const [data, setData] = useState(null);
+  const [shown, setShown] = useState({});
   const markRef = useRef(null);
   useEffect(() => {
     let live = true; setData(null);
@@ -75,6 +78,8 @@ function SourceSheet({ slug, cite, withNotes, onClose }) {
             {data.segs.map((seg, i) => (
               <div key={i} className="seg">
                 {seg.page ? <span className="pg">{t.pageLong} {seg.page}</span> : null}
+                {seg.image ? <button type="button" className="src" onClick={() => setShown((x) => ({ ...x, [i]: !x[i] }))}>{shown[i] ? t.hidePage : t.viewPage}</button> : null}
+                {seg.image && shown[i] ? <img className="scan" src={seg.image} alt={`${t.pageLong} ${seg.page}`} loading="lazy" /> : null}
                 <pre>{renderSeg(seg)}</pre>
               </div>
             ))}
@@ -86,9 +91,32 @@ function SourceSheet({ slug, cite, withNotes, onClose }) {
   );
 }
 
-function Chat({ meta, onCite }) {
+function Feedback({ meta, msg, question }) {
+  const { t } = useLang();
+  const [sent, setSent] = useState(false);
+  const send = (rating) => {
+    setSent(true);
+    fetch('/api/feedback', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ slug: meta.slug, lang: msg.data.lang, rating, status: msg.data.status, question }) }).catch(() => {});
+  };
+  const share = async () => {
+    const cites = (msg.data.citations || []).map((c) => `• ${citeText(c, t)}`).join('\n');
+    const text = `${question}\n\n${msg.text}${cites ? `\n\n${t.sources}:\n${cites}` : ''}\n\nhttps://smartunionsteward.com/c/${meta.slug}`;
+    try { if (navigator.share) { await navigator.share({ text }); return; } } catch { return; }
+    window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+  };
+  return (
+    <div className="fb">
+      {sent ? <span className="muted small">{t.thanks}</span> : (<><span className="muted small">{t.wasRight}</span><button type="button" onClick={() => send(1)} aria-label={t.yes}>👍</button><button type="button" onClick={() => send(-1)} aria-label={t.no}>👎</button></>)}
+      <button type="button" className="share" onClick={share}>{t.share}</button>
+    </div>
+  );
+}
+
+function Chat({ meta, onCite, faq, inject }) {
   const { t, lang } = useLang();
   const [msgs, setMsgs] = useState([]);
+  const ready = (f) => setMsgs((m) => [...m, { role: 'user', text: f.q[lang] || f.q.en }, { role: 'bot', text: f.a[lang] || f.a.en, data: { mode: 'ready', status: f.status, lang, citations: f.citations, followUps: [], mood: f.mood } }]);
+  useEffect(() => { if (inject?.item) ready(inject.item); }, [inject]); // eslint-disable-line react-hooks/exhaustive-deps
   const [text, setText] = useState('');
   const [busy, setBusy] = useState(false);
   const endRef = useRef(null);
@@ -109,7 +137,8 @@ function Chat({ meta, onCite }) {
     } finally { setBusy(false); }
   }
   const suggestions = meta.suggestions[lang] || meta.suggestions.en;
-  const tag = (d) => (d.status === 'conflict' ? ['conflict', t.conflictTag] : d.status === 'not_in_contract' ? ['none', t.notFoundTag] : d.mode === 'search' ? ['search', t.searchTag] : null);
+  const starters = faq.length ? ['points-termination', 'vacation-weeks', 'grievance-deadline', 'weekly-ot', 'holidays'].map((id) => faq.find((f) => f.id === id)).filter(Boolean) : [];
+  const tag = (d) => (d.status === 'conflict' ? ['conflict', t.conflictTag] : d.status === 'not_in_contract' ? ['none', t.notFoundTag] : d.mode === 'search' ? ['search', t.searchTag] : d.mode === 'ready' ? ['ready', t.readyTag] : null);
 
   return (
     <div className="chat">
@@ -119,7 +148,7 @@ function Chat({ meta, onCite }) {
             <img src="/mascot/waving.webp" alt="" width="112" height="112" />
             <p className="hello">{t.heroTitle}</p>
             <p className="muted">{t.tryAsking}</p>
-            <div className="chips">{suggestions.map((s) => <button key={s} type="button" onClick={() => ask(s)}>{s}</button>)}</div>
+            <div className="chips">{starters.length ? starters.map((f) => <button key={f.id} type="button" onClick={() => ready(f)}>{f.q[lang] || f.q.en}</button>) : suggestions.map((s) => <button key={s} type="button" onClick={() => ask(s)}>{s}</button>)}</div>
           </div>
         ) : null}
         {msgs.map((m, i) => (m.role === 'user' ? (
@@ -145,6 +174,7 @@ function Chat({ meta, onCite }) {
                 <a className="rep" href={`tel:${meta.repPhone.replace(/[^0-9]/g, '')}`}>{t.callRep}: {meta.repPhone}</a>
               ) : null}
               {m.data.followUps?.length ? <div className="chips small">{m.data.followUps.map((s) => <button key={s} type="button" onClick={() => ask(s)}>{s}</button>)}</div> : null}
+              {!m.error ? <Feedback meta={meta} msg={m} question={msgs[i - 1]?.text || ''} /> : null}
             </div>
           </div>
         )))}
@@ -187,10 +217,13 @@ function Browse({ catalog, onOpen }) {
   );
 }
 
-export default function ContractApp({ meta, catalog }) {
+export default function ContractApp({ meta, catalog, faq = [], tools = null }) {
   const { t, lang } = useLang();
   const [tab, setTab] = useState('chat');
   const [open, setOpen] = useState(null);
+  const [inject, setInject] = useState(null);
+  const labels = useMemo(() => Object.fromEntries(catalog.map((c) => [c.id, c])), [catalog]);
+  const tabs = [['chat', t.tabChat], ...(faq.length ? [['faq', t.tabFaq]] : []), ...(tools ? [['tools', t.tabTools]] : []), ['browse', t.tabBrowse], ['about', t.tabAbout]];
   const [gate, setGate] = useState(false);
   useEffect(() => { try { if (!window.sessionStorage.getItem('sus-ok')) setGate(true); } catch { setGate(true); } }, []);
   const accept = () => { setGate(false); try { window.sessionStorage.setItem('sus-ok', '1'); } catch { /* storage unavailable */ } };
@@ -204,12 +237,14 @@ export default function ContractApp({ meta, catalog }) {
         <p className="ctx-term">{t.expires} {fmt(meta.expires, lang)}</p>
       </div>
       <nav className="tabs" role="tablist">
-        {[['chat', t.tabChat], ['browse', t.tabBrowse], ['about', t.tabAbout]].map(([k, label]) => (
+        {tabs.map(([k, label]) => (
           <button key={k} role="tab" type="button" aria-selected={tab === k} className={tab === k ? 'on' : ''} onClick={() => setTab(k)}>{label}</button>
         ))}
       </nav>
       <main className="panel">
-        <div hidden={tab !== 'chat'}><Chat meta={meta} onCite={onCite} /></div>
+        <div hidden={tab !== 'chat'}><Chat meta={meta} onCite={onCite} faq={faq} inject={inject} /></div>
+        {tab === 'faq' ? <Faq faq={faq} onPick={(item) => { setInject({ item, n: Date.now() }); setTab('chat'); }} /> : null}
+        {tab === 'tools' && tools ? <Tools tools={tools} onCite={onCite} labels={labels} /> : null}
         {tab === 'browse' ? <Browse catalog={catalog} onOpen={onCite} /> : null}
         {tab === 'about' ? (
           <div className="about">

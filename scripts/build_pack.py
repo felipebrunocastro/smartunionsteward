@@ -21,7 +21,13 @@ for c in chunks:
     if c['id'].endswith('.intro') and sum(len(s['text']) for s in c['segs']) < 40: continue
     out.append({'id': c['id'], 'label': c['label'], 'kind': c['kind'], 'pages': c['pages'], **cat[c['id']], 'segs': c['segs']})
 meta = json.load(open(os.path.join(d, 'meta.json'), encoding='utf-8'))
-pack = {'format': 'sus-pack/1', 'meta': meta, 'chunks': out, 'notes': notes}
+def opt(name, default):
+    f = os.path.join(d, name)
+    return json.load(open(f, encoding='utf-8')) if os.path.exists(f) else default
+faq = opt('faq.json', [])
+for item in faq:
+    for c in item['cites']: assert c['id'] in cat, (item['id'], c['id'])
+pack = {'format': 'sus-pack/2', 'meta': meta, 'chunks': out, 'notes': notes, 'faq': faq, 'tools': opt('tools.json', {})}
 json.dump(pack, open(os.path.join(d, 'pack.json'), 'w'), ensure_ascii=False)
-print('pack ok:', len(out), 'sections,', len(notes), 'notes,', os.path.getsize(os.path.join(d, 'pack.json')), 'bytes')
+print('pack ok:', len(out), 'sections,', len(notes), 'notes,', len(faq), 'faq,', os.path.getsize(os.path.join(d, 'pack.json')), 'bytes')
 print('catalog chars:', sum(len(c['id']) + len(c['title']) + len(c['summary']) for c in out))

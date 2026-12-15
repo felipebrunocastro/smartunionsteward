@@ -1,6 +1,9 @@
 'use client';
 import { createContext, useContext, useEffect, useState } from 'react';
-import { STR, LANGS } from './strings.js';
+import { STR as BASE, LANGS } from './strings.js';
+import { EXTRA } from './strings2.js';
+
+const STR = Object.fromEntries(Object.keys(BASE).map((l) => [l, { ...BASE[l], ...EXTRA[l] }]));
 
 const Ctx = createContext({ lang: 'en', setLang: () => {}, t: STR.en });
 export const useLang = () => useContext(Ctx);

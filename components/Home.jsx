@@ -55,7 +55,12 @@ export default function Home({ contracts }) {
 
         <section className="add">
           <img src="/mascot/offering.webp" alt="" width="96" height="96" />
-          <div><h2>{t.addTitle}</h2><p>{t.addText}</p></div>
+          <div><h2>{t.addTitle}</h2><p>{t.reqIntro}</p><Link className="add-btn" href="/request">{t.reqTitle} →</Link></div>
+        </section>
+
+        <section className="sharebox">
+          <img src="/qr.svg" alt="QR code: smartunionsteward.com" width="132" height="132" />
+          <div><h2>{t.shareTitle}</h2><p>{t.shareText}</p><p className="link">smartunionsteward.com</p><p className="muted small">{t.install}</p></div>
         </section>
       </main>
       <Footer />

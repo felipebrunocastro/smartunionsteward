@@ -51,3 +51,15 @@ test('keyword search works in Portuguese, Spanish and English', () => {
 test('paragraph detection stops at the section start', () => {
   assert.equal(paragraphAt('Section 2: Something here without letters', 20), null);
 });
+
+test('every ready answer cites words that are in the contract, in the section named', () => {
+  const bad = [];
+  for (const item of pack.faq) for (const c of item.cites) {
+    const hit = verifyQuote(pack, c.id, c.quote);
+    if (!hit || hit.match !== 'full' || hit.id !== c.id) bad.push(`${item.id} -> ${c.id}: ${c.quote.slice(0, 50)} (${hit ? `${hit.match} in ${hit.id}` : 'not found'})`);
+  }
+  assert.deepEqual(bad, []);
+});
+test('ready answers exist in the three languages', () => {
+  for (const item of pack.faq) for (const l of ['en', 'es', 'pt']) { assert.ok(item.q[l]?.length > 5, item.id); assert.ok(item.a[l]?.length > 20, item.id); }
+});
