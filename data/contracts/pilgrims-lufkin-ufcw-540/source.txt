@@ -1351,49 +1351,19 @@ Benefit Exhibit
 Pilgrim’s Pride Corporation
 Lufkin, TX
 
-Enrollment
-Benefit Line Up  Cost Share
-Eligibility
 Health Insurance
-Cost Share
-Medical  1st of the month  25% EE
-PPC Standard Plan  following 60 days  75% ER
-Dental  1st of the month
-100% Employee Paid
-following 60 days
-Vision  1st of the month
-100% Employee Paid
-following 60 days
+Medical, PPC Standard Plan: Enrollment Eligibility 1st of the month following 60 days. Cost Share 25% EE, 75% ER.
+Dental: Enrollment Eligibility 1st of the month following 60 days. Cost Share 100% Employee Paid.
+Vision: Enrollment Eligibility 1st of the month following 60 days. Cost Share 100% Employee Paid.
+
 Life Insurance
-Enrollment
-Cost Share  Benefit Option
-Eligibility
-Basic & AD&D
-1st of the month  1x Base Pay
-100% PPC
-following 60 days  1x Base Pay (AD&D)
+Basic & AD&D: Enrollment Eligibility 1st of the month following 60 days. Cost Share 100% PPC. Benefit Option 1x Base Pay; 1x Base Pay (AD&D).
+
 Disability Insurance
-Enrollment
-Cost Share  Benefit Option
-Short Term  Eligibility
-Disability  < 1YOS = No Benefit
-First day following
-*Must be enrolled  60% of base pay
-1 year  100% PPC
-in medical plan  1-2 YOS = up to 13 weeks
-anniversary
-2+ YOS = up to 26 weeks
+Short Term Disability (*Must be enrolled in medical plan): Enrollment Eligibility First day following 1 year anniversary. Cost Share 100% PPC. Benefit Option 60% of base pay; < 1YOS = No Benefit; 1-2 YOS = up to 13 weeks; 2+ YOS = up to 26 weeks.
+
 Retirement
-Enrollment
-Cost Share  Benefit Option
-Eligibility
-Employee can
-401(k)  First day following
-contribute up to  30% company match on
-1 year
-20% on pre-  employee’s first 6%
-anniversary
-tax basis
+401(k): Enrollment Eligibility First day following 1 year anniversary. Cost Share: Employee can contribute up to 20% on pre-tax basis. Benefit Option 30% company match on employee’s first 6%.
 
 Health Insurance coverage is available to employee and family if employee is enrolled; all other benefits
 are available for employee participation only. Any plans not listed on this chart are no longer offered.
