@@ -1,0 +1,50 @@
+{
+ "slug": "daylee-santa-fe-springs-ufcw-324",
+ "employer": "Day-Lee Foods, Inc.",
+ "location": "Santa Fe Springs, CA",
+ "state": "CA",
+ "union": "UFCW Local 324",
+ "unit": "Production employees, Santa Fe Springs plant",
+ "effective": "2025-09-29",
+ "expires": "2028-09-24",
+ "pagesInDocument": 28,
+ "analysis": {
+  "by": "Claude",
+  "date": "2026-12-15",
+  "approved": false
+ },
+ "source": "https://ufcw324.org/wp-content/uploads/2026/08/DAY-LEE-FOODS-2025_2028-CBA.pdf",
+ "suggestions": {
+  "en": [
+   "What is the deadline to file a grievance?",
+   "When do I get double time?",
+   "How much will I make after one year?",
+   "How many sick days do I get?",
+   "What does the contract say about immigration?"
+  ],
+  "es": [
+   "¿Cuál es el plazo para presentar una queja (grievance)?",
+   "¿Cuándo me pagan doble tiempo?",
+   "¿Cuánto ganaré después de un año?",
+   "¿Cuántos días de enfermedad tengo?",
+   "¿Qué dice el contrato sobre inmigración?"
+  ],
+  "pt": [
+   "Qual é o prazo para abrir um grievance?",
+   "Quando recebo hora em dobro?",
+   "Quanto vou ganhar depois de um ano?",
+   "Quantos dias de licença médica eu tenho?",
+   "O que o contrato diz sobre imigração?"
+  ]
+ },
+ "faqPublished": false,
+ "pageImages": {
+  "available": true,
+  "skip": [
+   2,
+   3,
+   24,
+   28
+  ]
+ }
+}

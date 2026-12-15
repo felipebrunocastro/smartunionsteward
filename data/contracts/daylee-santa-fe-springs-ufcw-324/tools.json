@@ -1,0 +1,167 @@
+{
+ "wages": {
+  "effective": [
+   "2025-09-29",
+   "2026-03-30",
+   "2026-09-28",
+   "2027-03-29",
+   "2027-09-27",
+   "2028-03-27"
+  ],
+  "rows": [
+   {
+    "dept": "1",
+    "deptName": "Production / Sanitation",
+    "job": "Hire to 1 year",
+    "rates": [
+     18.2,
+     18.5,
+     18.8,
+     19.1,
+     19.4,
+     19.7
+    ],
+    "section": "APP-A",
+    "page": 22
+   },
+   {
+    "dept": "1",
+    "deptName": "Production / Sanitation",
+    "job": "Junior tier (1 to under 2.5 years)",
+    "rates": [
+     19.15,
+     19.45,
+     19.75,
+     20.05,
+     20.35,
+     20.8
+    ],
+    "section": "APP-A",
+    "page": 22
+   },
+   {
+    "dept": "1",
+    "deptName": "Production / Sanitation",
+    "job": "Senior tier (2.5 to under 4 years)",
+    "rates": [
+     20.0,
+     20.35,
+     20.7,
+     21.05,
+     21.4,
+     22.0
+    ],
+    "section": "APP-A",
+    "page": 22
+   },
+   {
+    "dept": "1",
+    "deptName": "Production / Sanitation",
+    "job": "Top tier (4+ years)",
+    "rates": [
+     21.75,
+     22.2,
+     22.65,
+     23.1,
+     23.55,
+     24.5
+    ],
+    "section": "APP-A",
+    "page": 22
+   },
+   {
+    "dept": "2",
+    "deptName": "Forklift",
+    "job": "Hire to 1 year",
+    "rates": [
+     18.95,
+     19.25,
+     19.55,
+     19.85,
+     20.15,
+     20.45
+    ],
+    "section": "APP-B",
+    "page": 23
+   },
+   {
+    "dept": "2",
+    "deptName": "Forklift",
+    "job": "Junior tier (1 to under 2.5 years)",
+    "rates": [
+     19.9,
+     20.2,
+     20.5,
+     20.8,
+     21.1,
+     21.55
+    ],
+    "section": "APP-B",
+    "page": 23
+   },
+   {
+    "dept": "2",
+    "deptName": "Forklift",
+    "job": "Senior tier (2.5 to under 4 years)",
+    "rates": [
+     20.75,
+     21.1,
+     21.45,
+     21.8,
+     22.15,
+     22.75
+    ],
+    "section": "APP-B",
+    "page": 23
+   },
+   {
+    "dept": "2",
+    "deptName": "Forklift",
+    "job": "Top tier (4+ years)",
+    "rates": [
+     22.5,
+     22.95,
+     23.4,
+     23.85,
+     24.3,
+     25.25
+    ],
+    "section": "APP-B",
+    "page": 23
+   }
+  ],
+  "labels": {
+   "group": {
+    "en": "Table",
+    "es": "Tabla",
+    "pt": "Tabela"
+   },
+   "job": {
+    "en": "Wage tier",
+    "es": "Nivel de salario",
+    "pt": "Faixa salarial"
+   }
+  },
+  "note": {
+   "en": "Rates are minimums from Appendix A (Production and Sanitation) and Appendix B (Forklift, only for hours worked as forklift). You move to the next tier at the first rate date after your 1, 2.5 or 4 year anniversary. Rates from September 25, 2028 are \"TBD\". Second shift adds $0.50. The contract's table by date of hire does not match this rule for people hired on or after October 1, 2025; see the notes.",
+   "es": "Las tarifas son mínimos del Apéndice A (Producción y Sanidad) y Apéndice B (Montacargas, solo por las horas trabajadas en montacargas). Pasas al siguiente nivel en la primera fecha de tarifa después de tu aniversario de 1, 2.5 o 4 años. Las tarifas desde el 25 de septiembre de 2028 son \"TBD\". El segundo turno suma $0.50. La tabla por fecha de contratación del contrato no coincide con esta regla para quienes entraron desde el 1 de octubre de 2025; ver las notas.",
+   "pt": "As taxas são mínimos do Apêndice A (Produção e Sanitation) e Apêndice B (Empilhadeira, só pelas horas trabalhadas na empilhadeira). Você passa para a faixa seguinte na primeira data de taxa depois do aniversário de 1, 2,5 ou 4 anos. As taxas a partir de 25 de setembro de 2028 são \"TBD\". O segundo turno soma $0.50. A tabela por data de contratação do contrato não bate com essa regra para quem entrou a partir de 1º de outubro de 2025; veja as notas."
+  },
+  "noteSection": "APP-A"
+ },
+ "grievance": {
+  "days": 15,
+  "mode": "weekdays-after",
+  "section": "A13.S3",
+  "result": {
+   "en": "To be safe, have the union put it in writing by",
+   "es": "Para estar seguro, que el sindicato la ponga por escrito a más tardar el",
+   "pt": "Para ficar seguro, o sindicato deve colocar por escrito até"
+  },
+  "note": {
+   "en": "First tell your supervisor about it orally (a suspension or dismissal goes straight to writing). The Union must put the grievance in writing within fifteen (15) working days of the incident. The contract does not define working days; this counts Monday to Friday starting the day after the incident and does not skip holidays. Missing a time limit makes the grievance null and void. Do not wait for the last day: talk to your steward now.",
+   "es": "Primero díselo de palabra a tu supervisor (una suspensión o despido va directo por escrito). El Sindicato debe poner la queja por escrito dentro de quince (15) días hábiles del incidente. El contrato no define días hábiles; aquí se cuentan de lunes a viernes desde el día siguiente al incidente, sin saltar feriados. No cumplir un plazo anula la queja. No esperes al último día: habla con tu delegado ahora.",
+   "pt": "Primeiro fale com o seu supervisor (suspensão ou demissão vai direto por escrito). O Sindicato deve colocar o grievance por escrito dentro de quinze (15) dias úteis do incidente. O contrato não define dias úteis; aqui contam-se segunda a sexta a partir do dia seguinte ao incidente, sem pular feriados. Perder um prazo anula o grievance. Não espere o último dia: fale com o seu steward agora."
+  }
+ }
+}

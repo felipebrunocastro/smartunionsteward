@@ -1,0 +1,337 @@
+[
+ {
+  "q": "What is the deadline to file a grievance?",
+  "lang": "en",
+  "ids": [
+   "A10.S2"
+  ],
+  "has": [
+   "ten|10"
+  ]
+ },
+ {
+  "q": "¿Cuál es el plazo para presentar una queja?",
+  "lang": "es",
+  "ids": [
+   "A10.S2"
+  ],
+  "has": [
+   "diez|10"
+  ]
+ },
+ {
+  "q": "Qual é o prazo para abrir um grievance?",
+  "lang": "pt",
+  "ids": [
+   "A10.S2"
+  ],
+  "has": [
+   "dez|10"
+  ]
+ },
+ {
+  "q": "How long does the Union have to request arbitration?",
+  "lang": "en",
+  "ids": [
+   "A10.S4"
+  ],
+  "has": [
+   "ten|10|45"
+  ]
+ },
+ {
+  "q": "How much does Processing over 1 year pay in 2027?",
+  "lang": "en",
+  "ids": [
+   "A25.S1"
+  ],
+  "has": [
+   "29[.,]60"
+  ]
+ },
+ {
+  "q": "¿Cuánto gana Logistics de 0 a 6 meses en 2026?",
+  "lang": "es",
+  "ids": [
+   "A25.S1"
+  ],
+  "has": [
+   "22[.,]40"
+  ]
+ },
+ {
+  "q": "Quanto ganha Maintenance com mais de 1 ano em 2028?",
+  "lang": "pt",
+  "ids": [
+   "A25.S1"
+  ],
+  "has": [
+   "44[.,]01"
+  ]
+ },
+ {
+  "q": "I earn above the scale. What is my raise in January 2026?",
+  "lang": "en",
+  "ids": [
+   "A25.S2"
+  ],
+  "has": [
+   "7"
+  ]
+ },
+ {
+  "q": "How much is the night shift premium?",
+  "lang": "en",
+  "ids": [
+   "A25.S4"
+  ],
+  "has": [
+   "\\$1|1"
+  ]
+ },
+ {
+  "q": "How much is the lead premium?",
+  "lang": "en",
+  "ids": [
+   "A25.S3"
+  ],
+  "has": [
+   "1[.,]50"
+  ]
+ },
+ {
+  "q": "When do I get overtime?",
+  "lang": "en",
+  "ids": [
+   "A20.S1"
+  ],
+  "has": [
+   "40|forty"
+  ]
+ },
+ {
+  "q": "How many hours of overtime can they force me to work in a week?",
+  "lang": "en",
+  "ids": [
+   "A20.S4"
+  ],
+  "has": [
+   "60|sixty"
+  ]
+ },
+ {
+  "q": "¿Con cuánto aviso pueden cambiar mi horario?",
+  "lang": "es",
+  "ids": [
+   "A20.S2"
+  ],
+  "has": [
+   "semana|1"
+  ]
+ },
+ {
+  "q": "How long are breaks on a 12-hour shift?",
+  "lang": "en",
+  "ids": [
+   "A21.S2"
+  ],
+  "has": [
+   "20|twenty"
+  ]
+ },
+ {
+  "q": "¿Cuánto me pagan si me llaman en un día no programado?",
+  "lang": "es",
+  "ids": [
+   "A22"
+  ],
+  "has": [
+   "cuatro|4"
+  ]
+ },
+ {
+  "q": "How many vacation hours do I get in year 3?",
+  "lang": "en",
+  "ids": [
+   "A28.S1"
+  ],
+  "has": [
+   "120"
+  ]
+ },
+ {
+  "q": "¿Cuántas horas de vacaciones puedo pasar al siguiente año?",
+  "lang": "es",
+  "ids": [
+   "A28.S3"
+  ],
+  "has": [
+   "40|cuarenta"
+  ]
+ },
+ {
+  "q": "How much paid sick leave do I get?",
+  "lang": "en",
+  "ids": [
+   "A29"
+  ],
+  "has": [
+   "64|sixty-four"
+  ]
+ },
+ {
+  "q": "En qué bloques tengo que usar las horas de enfermedad?",
+  "lang": "es",
+  "ids": [
+   "A29"
+  ],
+  "has": [
+   "12|doce"
+  ]
+ },
+ {
+  "q": "How many hours of funeral leave do I get?",
+  "lang": "en",
+  "ids": [
+   "A31.S1"
+  ],
+  "has": [
+   "24|twenty-four"
+  ]
+ },
+ {
+  "q": "How many days of jury duty are paid?",
+  "lang": "en",
+  "ids": [
+   "A30.S1"
+  ],
+  "has": [
+   "10|ten"
+  ]
+ },
+ {
+  "q": "How long do warnings count?",
+  "lang": "en",
+  "ids": [
+   "A8.S2"
+  ],
+  "has": [
+   "12|twelve"
+  ]
+ },
+ {
+  "q": "How long is probation?",
+  "lang": "en",
+  "ids": [
+   "A14.S1"
+  ],
+  "has": [
+   "90|ninety"
+  ]
+ },
+ {
+  "q": "How long is a job posted?",
+  "lang": "en",
+  "ids": [
+   "A17.S2"
+  ],
+  "has": [
+   "seven|7"
+  ]
+ },
+ {
+  "q": "Can I bid if I am on a final warning?",
+  "lang": "en",
+  "ids": [
+   "A17.S3"
+  ],
+  "has": [
+   "not|no|cannot"
+  ]
+ },
+ {
+  "q": "¿Cuántos días seguidos sin avisar me hacen perder la antigüedad?",
+  "lang": "es",
+  "ids": [
+   "A15.S7"
+  ],
+  "has": [
+   "dos|2"
+  ]
+ },
+ {
+  "q": "How much severance if the plant closes?",
+  "lang": "en",
+  "ids": [
+   "A9.S1"
+  ],
+  "has": [
+   "40|400"
+  ]
+ },
+ {
+  "q": "How many stewards can there be?",
+  "lang": "en",
+  "ids": [
+   "A7.S1"
+  ],
+  "has": [
+   "16|sixteen"
+  ]
+ },
+ {
+  "q": "When does the contract expire?",
+  "lang": "en",
+  "ids": [
+   "A44"
+  ],
+  "has": [
+   "2028"
+  ]
+ },
+ {
+  "q": "How many paid holidays do we have?",
+  "lang": "en",
+  "ids": [
+   "A27.S1"
+  ],
+  "has": [
+   "seven|7"
+  ],
+  "status": "conflict"
+ },
+ {
+  "q": "Do I have to use vacation during FMLA leave?",
+  "lang": "en",
+  "ids": [
+   "A13",
+   "A28.S6"
+  ],
+  "has": [],
+  "status": "conflict"
+ },
+ {
+  "q": "Do the wages in Appendix B apply to me?",
+  "lang": "en",
+  "ids": [
+   "APP-B",
+   "A25.S1"
+  ],
+  "has": [],
+  "status": "conflict"
+ },
+ {
+  "q": "Who won the 2022 World Cup?",
+  "lang": "en",
+  "ids": [],
+  "has": [],
+  "status": "not_in_contract"
+ },
+ {
+  "q": "¿Cuál es la capital de Francia?",
+  "lang": "es",
+  "ids": [],
+  "has": [],
+  "status": "not_in_contract"
+ }
+]

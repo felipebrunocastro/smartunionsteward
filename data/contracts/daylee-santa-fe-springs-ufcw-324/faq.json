@@ -1,0 +1,511 @@
+[
+ {
+  "id": "grievance-deadline",
+  "topic": "grievance",
+  "q": {
+   "en": "What is the deadline to file a grievance?",
+   "es": "¿Cuál es el plazo para presentar una queja (grievance)?",
+   "pt": "Qual é o prazo para abrir um grievance?"
+  },
+  "a": {
+   "en": "First present it orally to your immediate supervisor, with a steward if you want (a dismissal or suspension goes straight to writing). If it is not settled, the Union must put it in writing within fifteen (15) working days of the incident, and both sides meet within a calendar week. The contract does not define working days. Missing a time limit makes the grievance null and void.",
+   "es": "Primero preséntala de palabra a tu supervisor inmediato, con un delegado si quieres (un despido o suspensión va directo por escrito). Si no se resuelve, el Sindicato debe ponerla por escrito dentro de quince (15) días hábiles del incidente, y las partes se reúnen dentro de una semana calendario. El contrato no define días hábiles. No cumplir un plazo anula la queja.",
+   "pt": "Primeiro apresente verbalmente ao seu supervisor imediato, com um steward se quiser (demissão ou suspensão vai direto por escrito). Se não resolver, o Sindicato deve colocar por escrito dentro de quinze (15) dias úteis do incidente, e as partes se reúnem em uma semana. O contrato não define dias úteis. Perder um prazo anula o grievance."
+  },
+  "cites": [
+   {
+    "id": "A13.S2",
+    "quote": "shall present it orally to their immediate supervisor for adjustments"
+   },
+   {
+    "id": "A13.S3",
+    "quote": "the Union shall reduce the grievance to writing within fifteen (15) working days of the occurrence of the incident or incidents causing the grievance"
+   },
+   {
+    "id": "A14.S1",
+    "quote": "Failure to comply with the time limits contained in this Article and/or Article XIII shall render the grievance null and void"
+   }
+  ]
+ },
+ {
+  "id": "arbitration",
+  "topic": "grievance",
+  "q": {
+   "en": "How long does the Union have to take a grievance to arbitration?",
+   "es": "¿Cuánto tiempo tiene el Sindicato para llevar una queja a arbitraje?",
+   "pt": "Quanto tempo o Sindicato tem para levar um grievance à arbitragem?"
+  },
+  "a": {
+   "en": "The written demand for arbitration must be made within fifteen (15) days of the final meeting. The arbitrator is chosen within ten (10) working days. The decision is final and binding, and costs are split equally. Back pay is limited to sixty (60) days before the grievance date (four months for a plain wage claim).",
+   "es": "La demanda escrita de arbitraje debe hacerse dentro de quince (15) días de la reunión final. El árbitro se elige dentro de diez (10) días hábiles. La decisión es final y obligatoria, y los costos se dividen por igual. El pago atrasado se limita a sesenta (60) días antes de la fecha de la queja (cuatro meses en un reclamo simple de salario).",
+   "pt": "O pedido escrito de arbitragem deve ser feito em quinze (15) dias da reunião final. O árbitro é escolhido em dez (10) dias úteis. A decisão é final e obrigatória, e os custos são divididos igualmente. O pagamento retroativo é limitado a sessenta (60) dias antes da data do grievance (quatro meses numa simples reclamação de salário)."
+  },
+  "cites": [
+   {
+    "id": "A14.S1",
+    "quote": "The written demand for arbitration must be made within fifteen (15) days from the date of occurrence of the final meeting"
+   },
+   {
+    "id": "A14.S4",
+    "quote": "The liability of the Company shall in no event go beyond sixty (60) days prior to the date on the grievance"
+   }
+  ]
+ },
+ {
+  "id": "overtime",
+  "topic": "overtime",
+  "q": {
+   "en": "When do I get overtime pay?",
+   "es": "¿Cuándo me pagan tiempo y medio?",
+   "pt": "Quando recebo hora extra?"
+  },
+  "a": {
+   "en": "Overtime is paid for hours over eight (8) in a day or over forty (40) in a week. Double time is paid over twelve (12) hours in a workday and on the seventh consecutive workday in a workweek (if there is no holiday that week). Weekday overtime is offered by company seniority within your unit and shift.",
+   "es": "Las horas extras se pagan por más de ocho (8) horas al día o más de cuarenta (40) a la semana. Se paga doble tiempo por más de doce (12) horas en un día y el séptimo día consecutivo de la semana (si no hay feriado esa semana). Las horas extras entre semana se ofrecen por antigüedad de compañía dentro de tu unidad y turno.",
+   "pt": "Hora extra é paga acima de oito (8) horas no dia ou quarenta (40) na semana. Hora em dobro é paga acima de doze (12) horas no dia e no sétimo dia consecutivo da semana (se não houver feriado na semana). A hora extra durante a semana é oferecida por antiguidade na companhia dentro da sua unidade e turno."
+  },
+  "cites": [
+   {
+    "id": "A8.S2",
+    "quote": "Overtime will be paid for all hours worked in excess of forty (40) hours per week or eight (8) hours per day"
+   },
+   {
+    "id": "A8.S3",
+    "quote": "Double the regular pay rate shall be paid for all hours worked in excess of twelve (12) hours on any workday and for all hours worked on the seventh (7th) consecutive workday in a workweek"
+   }
+  ]
+ },
+ {
+  "id": "wages",
+  "topic": "pay",
+  "q": {
+   "en": "How much will I make, and when do I get raises?",
+   "es": "¿Cuánto voy a ganar y cuándo tengo aumentos?",
+   "pt": "Quanto vou ganhar e quando tenho aumentos?"
+  },
+  "a": {
+   "en": "Production and Sanitation minimum rates go up every six months: September 29, 2025, March 30, 2026, September 28, 2026, March 29, 2027, September 27, 2027 and March 27, 2028. Hire to 1 year: $18.20 rising to $19.70. Junior tier (1 to under 2.5 years): $19.15 to $20.80. Senior tier (2.5 to under 4 years): $20.00 to $22.00. Top tier (4+ years): $21.75 to $24.50. You move up a tier at the first rate date after your 1, 2.5 or 4 year anniversary. Second shift adds $0.50. The contract's table by hire date does not follow this rule for people hired on or after October 1, 2025.",
+   "es": "Las tarifas mínimas de Producción y Sanidad suben cada seis meses: 29 de septiembre de 2025, 30 de marzo de 2026, 28 de septiembre de 2026, 29 de marzo de 2027, 27 de septiembre de 2027 y 27 de marzo de 2028. De contratación a 1 año: $18.20 subiendo a $19.70. Nivel Junior (1 a menos de 2.5 años): $19.15 a $20.80. Nivel Senior (2.5 a menos de 4 años): $20.00 a $22.00. Nivel Top (4+ años): $21.75 a $24.50. Subes de nivel en la primera fecha de tarifa después de tu aniversario de 1, 2.5 o 4 años. El segundo turno suma $0.50. La tabla por fecha de contratación del contrato no sigue esta regla para quienes entraron desde el 1 de octubre de 2025.",
+   "pt": "As taxas mínimas de Produção e Sanitation sobem a cada seis meses: 29 de setembro de 2025, 30 de março de 2026, 28 de setembro de 2026, 29 de março de 2027, 27 de setembro de 2027 e 27 de março de 2028. Da contratação a 1 ano: $18.20 subindo até $19.70. Faixa Junior (1 a menos de 2,5 anos): $19.15 a $20.80. Faixa Senior (2,5 a menos de 4 anos): $20.00 a $22.00. Faixa Top (4+ anos): $21.75 a $24.50. Você sobe de faixa na primeira data de taxa depois do aniversário de 1, 2,5 ou 4 anos. O segundo turno soma $0.50. A tabela por data de contratação do contrato não segue essa regra para quem entrou a partir de 1º de outubro de 2025."
+  },
+  "cites": [
+   {
+    "id": "APP-A",
+    "quote": "HIRE TO 1 YEAR $18.20 $18.50 $18.80 $19.10 $19.40 $19.70"
+   },
+   {
+    "id": "APP-A",
+    "quote": "following the completion of an employees one (1) year anniversary"
+   },
+   {
+    "id": "APP-A",
+    "quote": "10/1/2025 $18.20 $18.50 $18.80 $19.10 $19.40 $19.70"
+   }
+  ],
+  "conflict": true
+ },
+ {
+  "id": "forklift",
+  "topic": "pay",
+  "q": {
+   "en": "How much do forklift operators make?",
+   "es": "¿Cuánto gana un operador de montacargas?",
+   "pt": "Quanto ganha um operador de empilhadeira?"
+  },
+  "a": {
+   "en": "Forklift operators get $0.75 above the Appendix A rates, only for hours actually worked as forklift. Hire to 1 year: $18.95 rising to $20.45; Junior: $19.90 to $21.55; Senior: $20.75 to $22.75; Top: $22.50 to $25.25, on the same six dates. Forklift openings are posted for ten (10) days so production and sanitation employees can apply.",
+   "es": "Los operadores de montacargas reciben $0.75 sobre las tarifas del Apéndice A, solo por las horas realmente trabajadas en montacargas. De contratación a 1 año: $18.95 subiendo a $20.45; Junior: $19.90 a $21.55; Senior: $20.75 a $22.75; Top: $22.50 a $25.25, en las mismas seis fechas. Las vacantes se publican por diez (10) días para que empleados de producción y sanidad puedan aplicar.",
+   "pt": "Operadores de empilhadeira recebem $0.75 acima das taxas do Apêndice A, só pelas horas realmente trabalhadas na empilhadeira. Da contratação a 1 ano: $18.95 subindo até $20.45; Junior: $19.90 a $21.55; Senior: $20.75 a $22.75; Top: $22.50 a $25.25, nas mesmas seis datas. As vagas são publicadas por dez (10) dias para que funcionários de produção e sanitation possam se candidatar."
+  },
+  "cites": [
+   {
+    "id": "APP-B",
+    "quote": "Forklift operators assigned to the Forklift unit will be paid an additional seventy-five cents ($0.75) above the pay rates set forth in Appendix A of this Agreement"
+   },
+   {
+    "id": "APP-B",
+    "quote": "HIRE TO 1 YEAR $18.95 $19.25 $19.55 $19.85 $20.15 $20.45"
+   }
+  ]
+ },
+ {
+  "id": "shift-differential",
+  "topic": "pay",
+  "q": {
+   "en": "Is there extra pay for second shift?",
+   "es": "¿Hay pago extra por segundo turno?",
+   "pt": "Tem pagamento extra no segundo turno?"
+  },
+  "a": {
+   "en": "Yes, fifty cents ($0.50) per hour for employees working second shift. It depends on working the second shift, not on the time of the hours. Second shift starts between noon and 4:59 p.m.",
+   "es": "Sí, cincuenta centavos ($0.50) por hora para quienes trabajan el segundo turno. Depende de trabajar el segundo turno, no de la hora. El segundo turno empieza entre mediodía y 4:59 p.m.",
+   "pt": "Sim, cinquenta centavos ($0.50) por hora para quem trabalha no segundo turno. Depende de trabalhar no segundo turno, não do horário. O segundo turno começa entre meio-dia e 16h59."
+  },
+  "cites": [
+   {
+    "id": "A8.S13",
+    "quote": "A shift differential of an additional fifty cents ($0.50) per hour above applicable pay rates shall be paid to employees working on the second shift"
+   }
+  ]
+ },
+ {
+  "id": "breaks",
+  "topic": "hours",
+  "q": {
+   "en": "What breaks and lunch do I get?",
+   "es": "¿Qué descansos y almuerzo tengo?",
+   "pt": "Que intervalos e almoço eu tenho?"
+  },
+  "a": {
+   "en": "Two (2) paid ten-minute breaks and an unpaid lunch of at least thirty (30) minutes. If you work more than six hours, lunch must start no later than five hours after the workday begins; longer days get a second meal period.",
+   "es": "Dos (2) descansos pagados de diez minutos y un almuerzo sin pago de al menos treinta (30) minutos. Si trabajas más de seis horas, el almuerzo debe empezar a más tardar cinco horas después del inicio; los días más largos tienen un segundo período de comida.",
+   "pt": "Dois (2) intervalos pagos de dez minutos e um almoço não pago de pelo menos trinta (30) minutos. Se trabalhar mais de seis horas, o almoço deve começar no máximo cinco horas depois do início; dias mais longos têm um segundo intervalo de refeição."
+  },
+  "cites": [
+   {
+    "id": "A8.S4",
+    "quote": "Employees shall be provided two (2) paid breaks of ten (10) minutes each and an unpaid lunch period of at least thirty (30) minutes"
+   }
+  ]
+ },
+ {
+  "id": "report-pay",
+  "topic": "pay",
+  "q": {
+   "en": "What if I come to work and there is no work?",
+   "es": "¿Qué pasa si llego y no hay trabajo?",
+   "pt": "E se eu chego e não tem trabalho?"
+  },
+  "a": {
+   "en": "If you report at your regular start time and no work is available, you get four (4) hours of pay unless you were told beforehand not to come. Once you start working, you get at least four hours. This does not apply for fire, flood, equipment breakdown, power failure or other conditions beyond the Company's control. Keep your phone number current: a phone call counts as notice.",
+   "es": "Si llegas a tu hora regular y no hay trabajo, recibes cuatro (4) horas de pago salvo que te avisaran antes que no vinieras. Si empiezas a trabajar, recibes al menos cuatro horas. No aplica por incendio, inundación, avería de equipo, falla eléctrica u otras condiciones fuera del control de la Compañía. Mantén tu teléfono al día: una llamada cuenta como aviso.",
+   "pt": "Se você chega no horário normal e não tem trabalho, recebe quatro (4) horas de pagamento, a menos que tenham avisado antes para não vir. Se começar a trabalhar, recebe pelo menos quatro horas. Não vale para incêndio, enchente, quebra de equipamento, falta de energia ou outras condições fora do controle da Companhia. Mantenha o telefone atualizado: uma ligação conta como aviso."
+  },
+  "cites": [
+   {
+    "id": "A8.S8",
+    "quote": "shall receive pay for four (4) hours at the rate of pay then applicable for such work for so reporting unless they have been notified prior to the beginning of their regular shift not to report"
+   }
+  ]
+ },
+ {
+  "id": "sick",
+  "topic": "leave",
+  "q": {
+   "en": "How many sick days do I get?",
+   "es": "¿Cuántos días de enfermedad tengo?",
+   "pt": "Quantos dias de licença médica eu tenho?"
+  },
+  "a": {
+   "en": "Five (5) days of sick pay a year, six (6) from your fourth anniversary, usable after ninety (90) days of employment, also to care for family. The first five days a year can be taken in two-hour pieces; after that, full days. Unused sick leave is not paid out. No doctor's note is needed for the first five sick days in a year.",
+   "es": "Cinco (5) días de pago por enfermedad al año, seis (6) desde tu cuarto aniversario, que puedes usar después de noventa (90) días de empleo, también para cuidar a familiares. Los primeros cinco días del año se pueden tomar en bloques de dos horas; después, días completos. Lo no usado no se paga. No se necesita nota médica para los primeros cinco días del año.",
+   "pt": "Cinco (5) dias de licença médica paga por ano, seis (6) a partir do quarto aniversário, que podem ser usados depois de noventa (90) dias de emprego, também para cuidar da família. Os primeiros cinco dias do ano podem ser tirados em blocos de duas horas; depois, dias inteiros. O que não usar não é pago. Não precisa de atestado nos primeiros cinco dias do ano."
+  },
+  "cites": [
+   {
+    "id": "A8.S15",
+    "quote": "Employees shall be entitled to five (5) days of sick pay per year"
+   },
+   {
+    "id": "A8.S15",
+    "quote": "Beginning on an employee’s fourth (4th) anniversary, employees shall be entitled to six (6) days of sick pay per year"
+   },
+   {
+    "id": "A8.S12",
+    "quote": "Employees are not required to provide the Company with a doctor’s note for the first five (5) days of sick leave taken per year"
+   }
+  ]
+ },
+ {
+  "id": "holidays",
+  "topic": "holidays",
+  "q": {
+   "en": "Which holidays are paid?",
+   "es": "¿Qué días festivos se pagan?",
+   "pt": "Quais feriados são pagos?"
+  },
+  "a": {
+   "en": "Ten: New Year's Day, Martin Luther King Day, Presidents' Day, Memorial Day, Independence Day, Labor Day, Thanksgiving, the day after Thanksgiving, Christmas and a Floating Holiday (the Company gives 30 days notice). A weekend holiday is observed the following Monday. You get eight (8) hours of holiday pay; work on a holiday is paid time and one half plus the holiday pay.",
+   "es": "Diez: Año Nuevo, Día de Martin Luther King, Día de los Presidentes, Memorial Day, Día de la Independencia, Labor Day, Acción de Gracias, el día después de Acción de Gracias, Navidad y un Feriado Flotante (la Compañía avisa con 30 días). Un feriado en fin de semana se observa el lunes siguiente. Recibes ocho (8) horas de pago; trabajar un feriado se paga a tiempo y medio más el pago del feriado.",
+   "pt": "Dez: Ano Novo, Dia de Martin Luther King, Dia dos Presidentes, Memorial Day, Dia da Independência, Labor Day, Ação de Graças, o dia seguinte à Ação de Graças, Natal e um Feriado Flutuante (a Companhia avisa com 30 dias). Feriado no fim de semana é observado na segunda seguinte. Você recebe oito (8) horas; trabalhar no feriado paga uma vez e meia mais o pagamento do feriado."
+  },
+  "cites": [
+   {
+    "id": "A10.S1",
+    "quote": "The Company agrees to recognize the following paid holidays"
+   },
+   {
+    "id": "A10.S4",
+    "quote": "All eligible employees will be paid for eight (8) hours at their regular straight-time hourly rate for a designated holiday not worked"
+   }
+  ]
+ },
+ {
+  "id": "holiday-qualify",
+  "topic": "holidays",
+  "q": {
+   "en": "What do I need to get holiday pay?",
+   "es": "¿Qué necesito para cobrar el feriado?",
+   "pt": "O que preciso para receber o feriado?"
+  },
+  "a": {
+   "en": "You must have finished your probationary period before the holiday and worked your full schedule on the workday before and the workday after, unless the Company expressly allowed the absence.",
+   "es": "Debes haber terminado tu período de prueba antes del feriado y trabajado tu horario completo el día laboral anterior y el siguiente, salvo que la Compañía haya permitido expresamente la ausencia.",
+   "pt": "Você precisa ter terminado a experiência antes do feriado e trabalhado o horário completo no dia útil anterior e no seguinte, a menos que a Companhia tenha permitido expressamente a ausência."
+  },
+  "cites": [
+   {
+    "id": "A10.S5",
+    "quote": "the employee must have completed their probationary period prior to the day of the holiday"
+   }
+  ]
+ },
+ {
+  "id": "vacation",
+  "topic": "vacation",
+  "q": {
+   "en": "How much vacation do I get?",
+   "es": "¿Cuántas vacaciones me tocan?",
+   "pt": "Quantas férias eu tenho?"
+  },
+  "a": {
+   "en": "One (1) week for 1 to 3 years of service, two (2) weeks for 4 to 8 years, three (3) weeks at 9 years. Full vacation needs 1,600 straight-time hours in the year; with fewer, you get one-twelfth for each month with 133 or more hours. Vacation does not carry over, and request it at least thirty (30) days ahead.",
+   "es": "Una (1) semana de 1 a 3 años de servicio, dos (2) semanas de 4 a 8 años, tres (3) semanas a los 9 años. Las vacaciones completas requieren 1,600 horas regulares en el año; con menos, recibes una doceava parte por cada mes con 133 horas o más. Las vacaciones no se acumulan, y se piden con al menos treinta (30) días.",
+   "pt": "Uma (1) semana de 1 a 3 anos de serviço, duas (2) semanas de 4 a 8 anos, três (3) semanas aos 9 anos. Férias completas exigem 1.600 horas normais no ano; com menos, você recebe um doze avos por mês com 133 horas ou mais. Férias não acumulam, e devem ser pedidas com pelo menos trinta (30) dias."
+  },
+  "cites": [
+   {
+    "id": "A11.S1",
+    "quote": "1 week (5 days) 1 - 3 years 2 weeks (10 days) 4 - 8 years 3 weeks (15 days) 9 years"
+   },
+   {
+    "id": "A11.S2",
+    "quote": "has worked a minimum of sixteen hundred (1,600) straight-time hours during said twelve (12) month period"
+   },
+   {
+    "id": "A11.S3",
+    "quote": "Vacations cannot be accumulated from one year to another"
+   }
+  ]
+ },
+ {
+  "id": "bereavement",
+  "topic": "leave",
+  "q": {
+   "en": "How many days do I get for a death in the family?",
+   "es": "¿Cuántos días me dan por una muerte en la familia?",
+   "pt": "Quantos dias tenho por morte na família?"
+  },
+  "a": {
+   "en": "With more than one year: three (3) paid days and two (2) unpaid days. From thirty days to less than one year: up to five (5) unpaid days. Under thirty days: none. Covered family: father, mother, sister, brother, spouse, registered domestic partner, child, grandchild, grandparent, mother- and father-in-law, and stepchildren. Paid bereavement is capped at six (6) days per rolling year.",
+   "es": "Con más de un año: tres (3) días pagados y dos (2) sin pago. De treinta días a menos de un año: hasta cinco (5) días sin pago. Menos de treinta días: nada. Familia cubierta: padre, madre, hermana, hermano, cónyuge, pareja de hecho registrada, hijo, nieto, abuelo, suegros e hijastros. El luto pagado tiene un tope de seis (6) días por año móvil.",
+   "pt": "Com mais de um ano: três (3) dias pagos e dois (2) não pagos. De trinta dias a menos de um ano: até cinco (5) dias não pagos. Menos de trinta dias: nada. Família coberta: pai, mãe, irmã, irmão, cônjuge, companheiro registrado, filho, neto, avô, sogros e enteados. O luto pago tem limite de seis (6) dias por ano móvel."
+  },
+  "cites": [
+   {
+    "id": "A12.S9",
+    "quote": "An employee who has been employed for more than one year will be allowed up to three (3) regularly scheduled working days of bereavement leave with pay and two (2) regularly scheduled working days of unpaid bereavement leave upon the death of a qualifying family member"
+   },
+   {
+    "id": "A12.S9",
+    "quote": "The total number of paid bereavement leave is limited to six (6) days for each employee per rolling calendar year"
+   }
+  ]
+ },
+ {
+  "id": "probation",
+  "topic": "seniority",
+  "q": {
+   "en": "How long is the probationary period?",
+   "es": "¿Cuánto dura el período de prueba?",
+   "pt": "Quanto tempo dura a experiência?"
+  },
+  "a": {
+   "en": "Ninety (90) days from your last hire date. Each day you are absent from a scheduled shift adds one day, unless there was no work. During probation you can be discharged for any reason without the grievance procedure, and you do not get the contract benefits.",
+   "es": "Noventa (90) días desde tu última fecha de contratación. Cada día que faltas a un turno programado suma un día, salvo que no hubiera trabajo. Durante la prueba te pueden despedir por cualquier razón sin el procedimiento de quejas, y no tienes los beneficios del contrato.",
+   "pt": "Noventa (90) dias desde a última data de contratação. Cada dia de falta num turno programado soma um dia, a menos que não houvesse trabalho. Durante a experiência você pode ser demitido por qualquer motivo sem o procedimento de grievance, e não tem os benefícios do contrato."
+  },
+  "cites": [
+   {
+    "id": "A6.S1",
+    "quote": "Newly hired employees shall be on probation for a period of ninety (90) days from their last date of hire"
+   },
+   {
+    "id": "A6.S2",
+    "quote": "Probationary employees are not entitled to the benefits set forth in this Agreement"
+   }
+  ]
+ },
+ {
+  "id": "seniority-lost",
+  "topic": "seniority",
+  "q": {
+   "en": "How can I lose my seniority?",
+   "es": "¿Cómo puedo perder mi antigüedad?",
+   "pt": "Como posso perder minha antiguidade?"
+  },
+  "a": {
+   "en": "By discharge for cause; quitting; no call, no show for three (3) consecutive workdays (or repeated shorter no call, no shows); a layoff of three (3) months if you have less than one year, or six (6) months if you have one year or more; not returning from a leave on time; or a non-work illness or injury absence over three (3) months, subject to law. If recalled, report within four (4) business days.",
+   "es": "Por despido con causa; renuncia; no llamar ni presentarse tres (3) días laborales seguidos (o varias faltas más cortas sin aviso); un layoff de tres (3) meses si tienes menos de un año, o seis (6) meses si tienes un año o más; no regresar a tiempo de una licencia; o una ausencia por enfermedad o lesión no laboral de más de tres (3) meses, según la ley. Si te llaman de vuelta, preséntate en cuatro (4) días hábiles.",
+   "pt": "Por demissão por justa causa; pedir demissão; faltar sem avisar três (3) dias seguidos (ou várias faltas curtas sem aviso); layoff de três (3) meses se tiver menos de um ano, ou seis (6) meses se tiver um ano ou mais; não voltar de uma licença a tempo; ou ausência por doença ou lesão fora do trabalho de mais de três (3) meses, conforme a lei. Se for chamado de volta, apresente-se em quatro (4) dias úteis."
+  },
+  "cites": [
+   {
+    "id": "A7.S1",
+    "quote": "no call, no show for three (3) consecutive workdays"
+   },
+   {
+    "id": "A7.S5",
+    "quote": "Employees recalled from layoff shall have a reasonable time, not to exceed four (4) business days, to report for work"
+   }
+  ]
+ },
+ {
+  "id": "discipline",
+  "topic": "discipline",
+  "q": {
+   "en": "Do I get warnings before being fired? How long do they count?",
+   "es": "¿Me dan advertencias antes de despedirme? ¿Cuánto duran?",
+   "pt": "Recebo advertências antes de ser demitido? Quanto tempo valem?"
+  },
+  "a": {
+   "en": "Except for the offenses that mean immediate discharge (such as falsifying records, theft, fighting, drugs or alcohol, insubordination, sleeping on the job, weapons or harassment), you must first get one documented verbal warning and one written warning for the same offense. Warnings are issued within seven (7) working days of the violation and become void after twelve (12) months, except a no call, no show, which never does. You can ask for a steward in an interview that could lead to discipline.",
+   "es": "Salvo las faltas de despido inmediato (como falsificar registros, robo, peleas, drogas o alcohol, insubordinación, dormir en el trabajo, armas o acoso), primero debes recibir una advertencia verbal documentada y una escrita por la misma falta. Las advertencias se dan dentro de siete (7) días hábiles de la falta y quedan sin efecto a los doce (12) meses, excepto un no call, no show, que nunca vence. Puedes pedir un delegado en una entrevista que pueda llevar a disciplina.",
+   "pt": "Exceto nas faltas de demissão imediata (como falsificar registros, roubo, brigas, drogas ou álcool, insubordinação, dormir no trabalho, armas ou assédio), primeiro você deve receber uma advertência verbal documentada e uma escrita pela mesma falta. As advertências são dadas em sete (7) dias úteis da falta e perdem efeito em doze (12) meses, exceto um no call, no show, que nunca vence. Você pode pedir um steward numa entrevista que possa levar a disciplina."
+  },
+  "cites": [
+   {
+    "id": "A5.S1",
+    "quote": "will be discharged without having first received one (1) documented verbal warning and one written warning for the same offense"
+   },
+   {
+    "id": "A5.S2",
+    "quote": "After the passage of twelve (12) months, a warning notice shall be considered null and void for the foregoing purposes"
+   },
+   {
+    "id": "A3.S2",
+    "quote": "the employee has the right to be represented by a Steward during disciplinary actions or interviews which could lead to discipline if requested by the employee"
+   }
+  ]
+ },
+ {
+  "id": "health",
+  "topic": "benefits",
+  "q": {
+   "en": "What health insurance do we have?",
+   "es": "¿Qué seguro médico tenemos?",
+   "pt": "Que plano de saúde nós temos?"
+  },
+  "a": {
+   "en": "The Union's Allied Trust Fund C Plan, for employees who worked or were paid 100 hours or more in the month, after the 90-day probation (the Company may extend the wait to 120 days where the law allows). The Company pays $730 a month per eligible employee in 2025, 2026 and 2027; the 2028 rate is to be determined. You can also join the Company 401(k) on the same basis as other employees.",
+   "es": "El Allied Trust Fund C Plan del Sindicato, para quienes trabajaron o cobraron 100 horas o más en el mes, después de los 90 días de prueba (la Compañía puede extender la espera a 120 días si la ley lo permite). La Compañía paga $730 al mes por empleado elegible en 2025, 2026 y 2027; la tarifa de 2028 está por definirse. También puedes entrar al 401(k) de la Compañía igual que los demás empleados.",
+   "pt": "O Allied Trust Fund C Plan do Sindicato, para quem trabalhou ou recebeu 100 horas ou mais no mês, depois dos 90 dias de experiência (a Companhia pode estender a espera para 120 dias se a lei permitir). A Companhia paga $730 por mês por funcionário elegível em 2025, 2026 e 2027; a taxa de 2028 será definida. Você também pode entrar no 401(k) da Companhia nas mesmas condições dos outros funcionários."
+  },
+  "cites": [
+   {
+    "id": "A21.S1",
+    "quote": "will remain the Health & Welfare Plan offered to the unit employees who have worked or been paid for one hundred (100) hours or more during the applicable month"
+   },
+   {
+    "id": "A21.S1",
+    "quote": "September 28, 2025 $730"
+   },
+   {
+    "id": "A22",
+    "quote": "shall have the right to participate on the same basis as non-bargaining unit employees in the Company’s 401(k) Plan"
+   }
+  ]
+ },
+ {
+  "id": "immigration",
+  "topic": "other",
+  "q": {
+   "en": "What does the contract say about immigration and ICE?",
+   "es": "¿Qué dice el contrato sobre inmigración e ICE?",
+   "pt": "O que o contrato diz sobre imigração e ICE?"
+  },
+  "a": {
+   "en": "The Company must promptly tell the stewards and the Union if DHS or ICE contacts it or presents a warrant or subpoena. It will refuse ICE or DHS agents entry to non-public areas without a valid warrant signed by a federal judge or magistrate, and will not reveal employees' names, addresses or status without a valid warrant or subpoena. A Social Security no-match letter alone does not lead to firing or new paperwork. If your work permit expires and you applied to renew it three months ahead, you get up to three months of unpaid leave instead of termination.",
+   "es": "La Compañía debe avisar pronto a los delegados y al Sindicato si DHS o ICE la contacta o presenta una orden o citación. Negará a agentes de ICE o DHS la entrada a áreas no públicas sin una orden válida firmada por un juez o magistrado federal, y no revelará nombres, direcciones ni estatus sin orden o citación válida. Una carta de no-match del Seguro Social por sí sola no lleva a despido ni a nuevos papeles. Si tu permiso de trabajo vence y pediste la renovación tres meses antes, recibes hasta tres meses de licencia sin pago en lugar de despido.",
+   "pt": "A Companhia deve avisar logo os stewards e o Sindicato se DHS ou ICE a contatar ou apresentar mandado ou intimação. Ela recusará a entrada de agentes do ICE ou DHS em áreas não públicas sem mandado válido assinado por juiz ou magistrado federal, e não revelará nomes, endereços ou status sem mandado ou intimação válidos. Uma carta de no-match do Seguro Social sozinha não leva a demissão nem a nova papelada. Se sua autorização de trabalho vencer e você pediu a renovação três meses antes, recebe até três meses de licença não paga em vez de demissão."
+  },
+  "cites": [
+   {
+    "id": "A16.S2",
+    "quote": "Refuse admittance to non-public areas of any agents of DHS or ICE who do not possess a valid warrant signed by a federal judge or magistrate"
+   },
+   {
+    "id": "A16.S5",
+    "quote": "The Company will not take any adverse action against any employee listed on the notice"
+   },
+   {
+    "id": "A16.S7",
+    "quote": "the Company shall place the employee on unpaid leave of absence up to three (3) months after the expiration date, rather than terminating employment"
+   }
+  ]
+ },
+ {
+  "id": "agency-workers",
+  "topic": "other",
+  "q": {
+   "en": "What are the rules for temp agency workers?",
+   "es": "¿Cuáles son las reglas para los trabajadores de agencia?",
+   "pt": "Quais são as regras para trabalhadores de agência?"
+  },
+  "a": {
+   "en": "Agency workers cannot reduce union jobs' hours. One who works thirty (30) working days or 240 hours in a rolling year must be hired by the Company. No more than ten (10) per day, none during a layoff, and union employees get overtime first. They are not in the bargaining unit and get no contract benefits.",
+   "es": "Los trabajadores de agencia no pueden reducir las horas de los puestos sindicales. Quien trabaje treinta (30) días laborales o 240 horas en un año móvil debe ser contratado por la Compañía. No más de diez (10) por día, ninguno durante un layoff, y los empleados sindicales tienen prioridad en horas extras. No están en la unidad y no tienen beneficios del contrato.",
+   "pt": "Trabalhadores de agência não podem reduzir as horas dos cargos sindicais. Quem trabalhar trinta (30) dias úteis ou 240 horas num ano móvel deve ser contratado pela Companhia. No máximo dez (10) por dia, nenhum durante layoff, e os funcionários sindicalizados têm prioridade na hora extra. Eles não estão na unidade e não têm benefícios do contrato."
+  },
+  "cites": [
+   {
+    "id": "A4.S3",
+    "quote": "The Company shall maintain a workforce of Agency Employees not to exceed a maximum of ten (10) per day"
+   },
+   {
+    "id": "A4.S3",
+    "quote": "No agency Employees will be working for the Company during Layoff"
+   }
+  ]
+ },
+ {
+  "id": "work-injury",
+  "topic": "safety",
+  "q": {
+   "en": "Am I paid on the day I get hurt at work?",
+   "es": "¿Me pagan el día que me lastimo en el trabajo?",
+   "pt": "Sou pago no dia em que me machuco no trabalho?"
+  },
+  "a": {
+   "en": "Yes. If a medical exam says you cannot finish the day, you are paid the scheduled workday up to eight (8) hours. You are also paid for up to two follow-up doctor visits of up to two hours each, if you are back at work and cannot schedule them outside work hours.",
+   "es": "Sí. Si un examen médico dice que no puedes terminar el día, te pagan el día programado hasta ocho (8) horas. También te pagan hasta dos visitas de seguimiento al médico de hasta dos horas cada una, si ya regresaste al trabajo y no puedes programarlas fuera del horario.",
+   "pt": "Sim. Se um exame médico disser que você não pode terminar o dia, recebe o dia programado até oito (8) horas. Também recebe até duas consultas de acompanhamento de até duas horas cada, se já voltou ao trabalho e não consegue marcar fora do horário."
+  },
+  "cites": [
+   {
+    "id": "A8.S9",
+    "quote": "will receive pay for the scheduled workday not to exceed eight (8) hours"
+   }
+  ]
+ },
+ {
+  "id": "duration",
+  "topic": "other",
+  "q": {
+   "en": "When does the contract expire?",
+   "es": "¿Cuándo vence el contrato?",
+   "pt": "Quando o contrato vence?"
+  },
+  "a": {
+   "en": "It is effective September 29, 2025 and remains in effect until September 24, 2028, then from year to year unless either side gives written notice by certified mail at least sixty (60) days before.",
+   "es": "Rige desde el 29 de septiembre de 2025 hasta el 24 de septiembre de 2028, y luego de año en año salvo que una parte avise por escrito por correo certificado con al menos sesenta (60) días.",
+   "pt": "Vale de 29 de setembro de 2025 até 24 de setembro de 2028, e depois de ano em ano, a menos que uma das partes avise por escrito por correio certificado com pelo menos sessenta (60) dias."
+  },
+  "cites": [
+   {
+    "id": "A23",
+    "quote": "This Agreement shall be effective as of September 29, 2025 and shall remain in effect until September 24, 2028 and from year to year thereafter"
+   }
+  ]
+ }
+]

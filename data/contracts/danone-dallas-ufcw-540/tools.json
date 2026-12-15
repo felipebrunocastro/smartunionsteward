@@ -1,0 +1,325 @@
+{
+ "wages": {
+  "effective": [
+   "2026-01-01",
+   "2027-01-01",
+   "2028-01-01"
+  ],
+  "effectiveText": [
+   {
+    "en": "the 1st full pay period in January 2026",
+    "es": "el 1er período de pago completo de enero de 2026",
+    "pt": "o 1º período de pagamento completo de janeiro de 2026"
+   },
+   {
+    "en": "the 1st full pay period in January 2027",
+    "es": "el 1er período de pago completo de enero de 2027",
+    "pt": "o 1º período de pagamento completo de janeiro de 2027"
+   },
+   {
+    "en": "the 1st full pay period in January 2028",
+    "es": "el 1er período de pago completo de enero de 2028",
+    "pt": "o 1º período de pagamento completo de janeiro de 2028"
+   }
+  ],
+  "rows": [
+   {
+    "dept": "1",
+    "deptName": "Logistics",
+    "job": "0-6 Months",
+    "rates": [
+     22.4,
+     23.02,
+     23.65
+    ],
+    "section": "A25.S1",
+    "page": 24
+   },
+   {
+    "dept": "1",
+    "deptName": "Logistics",
+    "job": "6-12 Months",
+    "rates": [
+     23.1,
+     23.74,
+     24.39
+    ],
+    "section": "A25.S1",
+    "page": 24
+   },
+   {
+    "dept": "1",
+    "deptName": "Logistics",
+    "job": "Over 1 Year",
+    "rates": [
+     23.82,
+     24.48,
+     25.15
+    ],
+    "section": "A25.S1",
+    "page": 24
+   },
+   {
+    "dept": "2",
+    "deptName": "Senior Logistics",
+    "job": "Over 2 Years",
+    "rates": [
+     25.82,
+     26.48,
+     27.15
+    ],
+    "section": "A25.S1",
+    "page": 24
+   },
+   {
+    "dept": "3",
+    "deptName": "Sanitation",
+    "job": "0-6 Months",
+    "rates": [
+     23.82,
+     24.48,
+     25.15
+    ],
+    "section": "A25.S1",
+    "page": 24
+   },
+   {
+    "dept": "3",
+    "deptName": "Sanitation",
+    "job": "6-12 Months",
+    "rates": [
+     24.53,
+     25.19,
+     25.88
+    ],
+    "section": "A25.S1",
+    "page": 24
+   },
+   {
+    "dept": "3",
+    "deptName": "Sanitation",
+    "job": "Over 1 Year",
+    "rates": [
+     25.24,
+     25.93,
+     26.64
+    ],
+    "section": "A25.S1",
+    "page": 24
+   },
+   {
+    "dept": "4",
+    "deptName": "Packaging",
+    "job": "0-6 Months",
+    "rates": [
+     24.55,
+     25.23,
+     25.92
+    ],
+    "section": "A25.S1",
+    "page": 24
+   },
+   {
+    "dept": "4",
+    "deptName": "Packaging",
+    "job": "6-12 Months",
+    "rates": [
+     25.28,
+     25.98,
+     26.69
+    ],
+    "section": "A25.S1",
+    "page": 24
+   },
+   {
+    "dept": "4",
+    "deptName": "Packaging",
+    "job": "Over 1 Year",
+    "rates": [
+     26.04,
+     26.77,
+     27.51
+    ],
+    "section": "A25.S1",
+    "page": 24
+   },
+   {
+    "dept": "5",
+    "deptName": "Processing",
+    "job": "0-6 Months",
+    "rates": [
+     27.38,
+     28.13,
+     28.89
+    ],
+    "section": "A25.S1",
+    "page": 24
+   },
+   {
+    "dept": "5",
+    "deptName": "Processing",
+    "job": "6-12 Months",
+    "rates": [
+     28.09,
+     28.86,
+     29.64
+    ],
+    "section": "A25.S1",
+    "page": 24
+   },
+   {
+    "dept": "5",
+    "deptName": "Processing",
+    "job": "Over 1 Year",
+    "rates": [
+     28.81,
+     29.6,
+     30.41
+    ],
+    "section": "A25.S1",
+    "page": 24
+   },
+   {
+    "dept": "6",
+    "deptName": "Maintenance",
+    "job": "0-6 Months",
+    "rates": [
+     37.49,
+     38.52,
+     39.58
+    ],
+    "section": "A25.S1",
+    "page": 24
+   },
+   {
+    "dept": "6",
+    "deptName": "Maintenance",
+    "job": "6-12 Months",
+    "rates": [
+     39.58,
+     40.67,
+     41.79
+    ],
+    "section": "A25.S1",
+    "page": 24
+   },
+   {
+    "dept": "6",
+    "deptName": "Maintenance",
+    "job": "Over 1 Year",
+    "rates": [
+     41.67,
+     42.83,
+     44.01
+    ],
+    "section": "A25.S1",
+    "page": 24
+   },
+   {
+    "dept": "7",
+    "deptName": "Infrastructure",
+    "job": "0-6 Months",
+    "rates": [
+     39.97,
+     41.07,
+     42.2
+    ],
+    "section": "A25.S1",
+    "page": 24
+   },
+   {
+    "dept": "7",
+    "deptName": "Infrastructure",
+    "job": "6-12 Months",
+    "rates": [
+     42.19,
+     43.35,
+     44.53
+    ],
+    "section": "A25.S1",
+    "page": 24
+   },
+   {
+    "dept": "7",
+    "deptName": "Infrastructure",
+    "job": "Over 1 Year",
+    "rates": [
+     44.39,
+     45.61,
+     46.87
+    ],
+    "section": "A25.S1",
+    "page": 24
+   },
+   {
+    "dept": "8",
+    "deptName": "Control Techs",
+    "job": "0-6 Months",
+    "rates": [
+     45.56,
+     46.81,
+     48.1
+    ],
+    "section": "A25.S1",
+    "page": 24
+   },
+   {
+    "dept": "8",
+    "deptName": "Control Techs",
+    "job": "6-12 Months",
+    "rates": [
+     48.11,
+     49.43,
+     50.79
+    ],
+    "section": "A25.S1",
+    "page": 24
+   },
+   {
+    "dept": "8",
+    "deptName": "Control Techs",
+    "job": "Over 1 Year",
+    "rates": [
+     50.64,
+     52.03,
+     53.45
+    ],
+    "section": "A25.S1",
+    "page": 24
+   }
+  ],
+  "labels": {
+   "group": {
+    "en": "Classification",
+    "es": "Clasificación",
+    "pt": "Classificação"
+   },
+   "job": {
+    "en": "Time in classification",
+    "es": "Tiempo en la clasificación",
+    "pt": "Tempo na classificação"
+   }
+  },
+  "note": {
+   "en": "Article 25 rates are minimums and start with the 1st full pay period of each January; the exact first day depends on the pay calendar, so dates in early January may show the old rate. The contract prints no scale for May 12, 2025 to January 2026. Employees already above the scale get 7%, 2.25% and 2.25% instead. The $1.50 lead/trainer and $1 night premiums are not included. Appendices A to D carry other wage tables; see the notes.",
+   "es": "Las tarifas del Artículo 25 son mínimos y empiezan con el 1er período de pago completo de cada enero; el primer día exacto depende del calendario de pago, así que fechas a inicios de enero pueden mostrar la tarifa anterior. El contrato no imprime escala del 12 de mayo de 2025 a enero de 2026. Quien ya gana por encima de la escala recibe 7%, 2.25% y 2.25%. No incluye la prima de $1.50 de líder/entrenador ni la de $1 nocturna. Los Apéndices A a D traen otras tablas; ver las notas.",
+   "pt": "As taxas do Artigo 25 são mínimos e começam no 1º período de pagamento completo de cada janeiro; o primeiro dia exato depende do calendário de pagamento, então datas no início de janeiro podem mostrar a taxa anterior. O contrato não imprime escala de 12 de maio de 2025 a janeiro de 2026. Quem já ganha acima da escala recebe 7%, 2,25% e 2,25%. Não inclui o adicional de $1.50 de líder/treinador nem o de $1 noturno. Os Apêndices A a D trazem outras tabelas; veja as notas."
+  },
+  "noteSection": "A25.S2"
+ },
+ "grievance": {
+  "days": 10,
+  "mode": "calendar-after",
+  "section": "A10.S2",
+  "result": {
+   "en": "Take it to your supervisor and put it in writing by",
+   "es": "Llévala a tu supervisor y ponla por escrito a más tardar el",
+   "pt": "Leve ao seu supervisor e coloque por escrito até"
+  },
+  "note": {
+   "en": "The contract says the dispute goes to the supervisor within ten (10) calendar days after the incident, and the written grievance within ten (10) calendar days of the incident. This counts ten calendar days starting the day after the incident. Time limits can be extended only by agreement of the Company and the Union. Do not wait for the last day: talk to your steward now.",
+   "es": "El contrato dice que el problema se lleva al supervisor dentro de diez (10) días calendario después del incidente, y la queja escrita dentro de diez (10) días calendario del incidente. Aquí se cuentan diez días calendario a partir del día siguiente al incidente. Los plazos solo se extienden por acuerdo de la Compañía y el Sindicato. No esperes al último día: habla con tu delegado ahora.",
+   "pt": "O contrato diz que o problema vai ao supervisor dentro de dez (10) dias corridos depois do incidente, e o grievance escrito dentro de dez (10) dias corridos do incidente. Aqui contam-se dez dias corridos a partir do dia seguinte ao incidente. Os prazos só se estendem por acordo da Companhia e do Sindicato. Não espere o último dia: fale com o seu steward agora."
+  }
+ }
+}

@@ -65,7 +65,7 @@ test('ready answers exist in the three languages', () => {
 });
 
 // ---- every pack in the registry ----
-const SLUGS = ['wise-foods-berwick', 'pa-wine-spirits-ufcw', 'pilgrims-lufkin-ufcw-540'];
+const SLUGS = ['wise-foods-berwick', 'pa-wine-spirits-ufcw', 'pilgrims-lufkin-ufcw-540', 'tyson-carthage-ufcw-540', 'danone-dallas-ufcw-540', 'daylee-santa-fe-springs-ufcw-324'];
 const load = (slug) => JSON.parse(readFileSync(new URL(`../data/contracts/${slug}/pack.json`, import.meta.url)));
 const cite = (pk, id, q) => { const h = verifyQuote(pk, id, q); return h && { id: h.id, para: h.para, page: h.printed, match: h.match }; };
 

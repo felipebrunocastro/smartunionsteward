@@ -9,8 +9,11 @@ import { allow } from '../../../lib/limits.js';
 import wiseEvals from '../../../data/contracts/wise-foods-berwick/evals.json';
 import paWineEvals from '../../../data/contracts/pa-wine-spirits-ufcw/evals.json';
 import pilgrimsEvals from '../../../data/contracts/pilgrims-lufkin-ufcw-540/evals.json';
+import tysonEvals from '../../../data/contracts/tyson-carthage-ufcw-540/evals.json';
+import danoneEvals from '../../../data/contracts/danone-dallas-ufcw-540/evals.json';
+import dayleeEvals from '../../../data/contracts/daylee-santa-fe-springs-ufcw-324/evals.json';
 
-const EVALS = { 'wise-foods-berwick': wiseEvals, 'pa-wine-spirits-ufcw': paWineEvals, 'pilgrims-lufkin-ufcw-540': pilgrimsEvals };
+const EVALS = { 'wise-foods-berwick': wiseEvals, 'pa-wine-spirits-ufcw': paWineEvals, 'pilgrims-lufkin-ufcw-540': pilgrimsEvals, 'tyson-carthage-ufcw-540': tysonEvals, 'danone-dallas-ufcw-540': danoneEvals, 'daylee-santa-fe-springs-ufcw-324': dayleeEvals };
 
 export const runtime = 'nodejs';
 export const maxDuration = 60;

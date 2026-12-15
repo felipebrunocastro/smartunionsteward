@@ -1,0 +1,101 @@
+# id | short title | plain-English summary | extra search words (PT/ES)
+PRE | Cover page and parties | Agreement between Day-Lee Foods, Inc. and UFCW Local 324, effective September 29, 2025 through September 24, 2028. | contrato, convenio, partes, vigencia
+A1.S1 | Who is covered | All production employees (curing, fabricating, portion, forming, cooking, packing, noodle room, sanitation, chicken department, line leaders) at 13055 East Molette Street, Santa Fe Springs, California. Not covered: R&D, QC, sales, warehouse, shipping and receiving, maintenance, clerical, drivers, guards, supervisors. | quién está cubierto, unidad
+A1.S2 | Supervisors may do any work | Supervisors or others may perform any duties needed for the business. | supervisor trabajando
+A2.S1 | Union shop | Paying union dues and fees is a condition of employment starting the thirty-first (31st) day after hire. | cuotas, obligatorio
+A2.S2 | New hire information | The Company tells the Union monthly about new hires. | nuevos
+A2.S3 | Dues deduction | With written authorization, dues are deducted the first pay period each month after thirty (30) days of employment and sent by the 25th of the next month. | cuotas, descuento
+A2.S4 | Indemnification | The Union holds the Company harmless for this article. | indemnización
+A3.S1 | Stewards | Two (2) stewards per shift. Stewards investigate and present grievances and may leave their work after getting supervisor permission and relief. | delegado, steward
+A3.S2 | Right to a steward in discipline | An employee may ask for a steward during discipline or interviews that could lead to discipline. | representante, Weingarten, entrevista
+A4.S1 | Management rights | The Company keeps the right to manage, hire, set staffing, abolish jobs, decide where work is done, subcontract decisions and close operations, among others. | derechos de la empresa
+A4.S2 | Rights are still grievable | Management rights issues can go to grievance and arbitration, but an arbitrator cannot overturn them. | queja
+A4.S3 | Agency (temp) workers | Agency workers cannot cut union hours. One who works thirty (30) working days or two hundred forty (240) hours in a rolling year must be hired. Maximum ten (10) agency workers per day; no agency workers during layoffs; union employees get overtime first; agency workers get no contract benefits. | temporales, agencia, staffing
+A5.S1 | Just cause and warnings | No discipline without just cause. Before discharge: one documented verbal warning and one written warning for the same offense, except immediate discharge for listed offenses (falsifying records, theft, damage, fighting, drugs or alcohol, insubordination, punching another's card, sleeping, weapons, safety violations, harassment, food safety violations, restricting production). | despido, causa justa, advertencia, warning
+A5.S2 | Warnings: 7 days to issue, void after 12 months | Warnings are issued within seven (7) working days of the violation. After twelve (12) months a warning is void, except a no call, no show, which never becomes void. | advertencia, vence, no call no show
+A5.S3 | Lesser discipline is not a precedent | Choosing lesser discipline does not set a precedent. | disciplina
+A6.S1 | Probation: 90 days | New hires are on probation for ninety (90) days; each absence extends it one day (unless no work was available). Probationers can be fired for any reason. | período de prueba, probatorio, experiência
+A6.S2 | No benefits on probation | Probationary employees are not entitled to the contract benefits. | beneficios
+A7.S1 | Seniority and how it is lost | Seniority is continuous service since last hire. Lost by: discharge for cause; quitting; no call, no show three (3) consecutive workdays or multiple two-day no call no shows; layoff of three (3) months (under one year of seniority) or six (6) months (one year or more); not returning from leave; non-industrial absence over three (3) months. | antigüedad, perder, layoff, faltas
+A7.S2 | Returning to the unit from a promotion | Former unit employees promoted out regain seniority after six (6) months back, once only. | promoción
+A7.S3 | Layoffs by department seniority | Least senior in the department is laid off first (Forklift per Appendix B). Employees may bump back to a former classification using total company seniority. | layoff, bumping
+A7.S4 | Not bumping counts as quitting | Not using the chance to bump into a former classification is a voluntary quit. | bumping
+A7.S5 | Recall: report within 4 business days | Recalled employees must report within four (4) business days of receiving the certified letter or personal notice, or it counts as a quit. | recall
+A7.S6 | Overtime by seniority | Six units (Fabrication, Forming/Gyoza, Forming/Other, RTE, Packing, Forklift). Weekday overtime goes by company seniority within the unit and shift; weekend overtime by department seniority by shift. | horas extras, reparto, sábado
+A7.S7 | Sanitation first shift Saturdays off | On non-production Saturdays up to four (4) first-shift sanitation employees may be off, chosen by department seniority from a preference list. | sábado libre, sanitación
+A7.S8 | First shift openings | First shift openings go first to second shift employees by seniority and ability. | cambio de turno
+A8.S1 | Normal workday and shift choice | Eight (8) hours a day, five (5) days a week; Sundays and holidays are days off. The Company may use 4x10 schedules. Shifts are chosen by seniority. | horario, turno, 4x10
+A8.S2 | Overtime: over 8 a day or 40 a week | Overtime is paid for hours over forty (40) a week or eight (8) a day. No pyramiding. | horas extras, tiempo y medio, overtime
+A8.S3 | Double time | Double time over twelve (12) hours a day and on the seventh (7th) consecutive workday (if no holiday that week). | doble tiempo, séptimo día
+A8.S4 | Breaks and meals | Two (2) paid ten (10) minute breaks and an unpaid lunch of at least thirty (30) minutes, taken within five (5) hours of starting; second meal rules for longer days. | descanso, almuerzo, comida, break
+A8.S5 | Pay every two weeks | Wages paid bi-weekly with a detailed pay stub. | día de pago, cheque
+A8.S6 | State law incorporated | State law and wage order requirements are part of the Agreement and handled through grievances. | ley de California
+A8.S7 | Article VIII disputes are grievable | Claims under Article VIII go to grievance and arbitration. | queja
+A8.S8 | Reporting pay | Reporting at regular start time with no work: four (4) hours of pay, unless told beforehand. Not owed for fire, flood, breakdown, power failure or events beyond the Company's control. | pago por presentarse, me mandaron a casa
+A8.S9 | Pay on day of a work injury | Injured employees unable to finish are paid the scheduled day up to eight (8) hours, plus up to two (2) follow-up doctor visits of two (2) hours each. | accidente, lesión, doctor
+A8.S10 | Above-scale pay protected | Employees paid above Appendix A keep their higher rate while doing the same work. | salario
+A8.S11 | Interchangeable assignments | The Company can move employees between departments at their normal rate. | transferencia
+A8.S12 | Doctor's note rules | No doctor's note for the first five (5) sick days a year; after that, a note may be required in some cases. | nota médica, enfermedad
+A8.S13 | Second shift differential | Second shift gets fifty cents ($0.50) per hour extra. | segundo turno, diferencial
+A8.S14 | Shift definitions | First shift starts 4:00 a.m.-11:59 a.m.; second noon-4:59 p.m.; third 5:00 p.m.-3:59 a.m. | turno
+A8.S15 | Sick pay | Five (5) days of sick pay a year; six (6) from the fourth (4th) anniversary. Usable after ninety (90) days, also for family. Not paid out at year end. First five days in two-hour increments, then full days. | días por enfermedad, sick
+A9 | Clothing and equipment | The Company furnishes required clothing and equipment; lost items may be charged. | uniforme, guantes, equipo
+A10.S1 | Paid holidays | Ten paid holidays: New Year's Day, Martin Luther King Day, Presidents' Day, Memorial Day, Independence Day, Labor Day, Thanksgiving, the day after Thanksgiving, Christmas and a Floating Holiday (30 days notice). | días festivos, feriados, holidays
+A10.S2 | Weekend holidays | A holiday on Saturday or Sunday is observed the following Monday. | feriado fin de semana
+A10.S3 | Holiday counts toward overtime | Weekday holiday pay counts as hours worked for overtime if all other assigned hours were worked. | horas extras
+A10.S4 | Holiday pay and working a holiday | Eight (8) hours of holiday pay; work on a holiday is paid time and one half (1 1/2) plus the eight (8) hours of holiday pay. | trabajar feriado, tiempo y medio
+A10.S5 | Qualifying for holiday pay | Must have finished probation and worked the full schedule the workday before and after, unless excused. | requisitos feriado
+A10.S6 | Required holiday work | The Company may require work on holidays. | trabajar feriado
+A11.S1 | Vacation amounts | One (1) week for 1-3 years, two (2) weeks for 4-8 years, three (3) weeks at 9 years. | vacaciones, cuántas semanas, férias
+A11.S2 | Qualifying for vacation | Full vacation needs twelve (12) months of service and sixteen hundred (1,600) straight-time hours; otherwise one-twelfth per month with one hundred thirty-three (133) or more hours. | requisitos vacaciones, horas
+A11.S3 | No payout before a year; no carryover | No pro-rata payout if leaving before one (1) year. Vacation cannot be carried over. | acumular, pago final
+A11.S4 | Holiday during vacation | An extra day's pay or an extra paid vacation day, at the Company's option. | feriado en vacaciones
+A11.S5 | Scheduling vacation | Needs written approval; requested at least thirty (30) days ahead; seniority decides; approved vacation is not cancelled without mutual consent. | pedir vacaciones
+A11.S6 | Vacation pay before leaving | Vacation pay on the payday before vacation if approved thirty (30) days ahead and requested. | pago de vacaciones
+A11.S7 | Separate vacation check | A separate check if requested in writing two (2) weeks ahead. | cheque
+A12.S1 | Leaves under law; work injury leave | Leaves per law; workers' compensation leave lasts until release, up to one (1) year. | licencia, accidente de trabajo
+A12.S2 | Personal leave | Up to thirty (30) days at the Company's discretion, plus thirty (30) more. | permiso personal
+A12.S3 | FMLA and CFRA | FMLA/CFRA leave for eligible employees who request it in writing. | FMLA, CFRA, licencia médica
+A12.S4 | Not returning from leave | Not returning on time may mean termination. | regreso
+A12.S5 | No benefits during leave | No contract benefits such as holiday pay during leave unless law requires. | beneficios
+A12.S6 | No other work during leave | Working elsewhere during leave means termination. | otro trabajo
+A12.S7 | Returning from medical leave | Return to the regular job with release from the Company's physician. | alta médica
+A12.S8 | Union leave | Up to one (1) year unpaid for union employment, one employee at a time. | permiso sindical
+A12.S9 | Bereavement leave | Under thirty (30) days: none. Thirty days to one year: up to five (5) unpaid days. Over one year: three (3) paid days and two (2) unpaid days. Family: parents, siblings, spouse or domestic partner, child, grandchild, grandparent, parents-in-law, stepchildren. Paid bereavement capped at six (6) days per rolling year. | funeral, luto, fallecimiento, muerte
+A13.S1 | What can be grieved | Disputes about the Agreement, working conditions, statutes or regulations are settled by this procedure. | queja
+A13.S2 | First step: oral to supervisor | Present the grievance orally to the immediate supervisor first, with a steward if wanted. Dismissal and suspension grievances start in writing. | queja, supervisor, despido
+A13.S3 | Written grievance: 15 working days | If not settled, the Union puts it in writing within fifteen (15) working days of the incident; the parties meet within a calendar week. | queja, plazo, prazo, 15 días hábiles
+A14.S1 | Arbitration demand: 15 days | Written arbitration demand within fifteen (15) days of the final meeting. Missing time limits voids the grievance. | arbitraje, plazo
+A14.S2 | Choosing an arbitrator | Select within ten (10) working days; FMCS list of fifteen (15) if no agreement. | árbitro
+A14.S3 | Arbitrator's power and costs | Decision final and binding; costs split equally. | arbitraje
+A14.S4 | Back pay limits | Company liability is limited to sixty (60) days before the grievance date; plain wage claims to four (4) months. | salarios atrasados, back pay
+A15.S1 | Report hazards | Report safety hazards to the supervisor immediately. | seguridad, peligro
+A15.S2 | Safety training | The Company provides necessary safety training. | capacitación
+A15.S3 | Fitness exams | The Company may require a physical at its expense with reasonable basis. | examen médico
+A15.S4 | Drug and alcohol testing | Reasonable-cause testing; a positive test means resign or take a thirty (30) day rehabilitation leave. | drogas, antidoping
+A15.S5 | Safety committee | Joint labor-management safety committee meets quarterly; members are paid. | comité de seguridad
+A16.S1 | Immigration: commitments | The parties address immigration and work authorization issues and partner on citizenship assistance; the Company follows I-9 rules. | inmigración, papeles, ciudadanía
+A16.S2 | Immigration enforcement at the plant | The Company tells the stewards and Union if contacted by DHS or ICE, refuses entry to non-public areas without a judicial warrant, and does not reveal employee information without a valid warrant or subpoena. | ICE, redada, DHS, inmigración
+A16.S3 | Reverification of work authorization | No reverification unless the Company has actual or constructive knowledge; the Union is told first. | permiso de trabajo
+A16.S4 | I-9 audits | Internal I-9 audits cannot be based on discriminatory criteria or anonymous tips. | auditoría I-9
+A16.S5 | Social Security no-match letters | No adverse action, no new I-9 and no questioning because of a no-match letter. | seguro social, no-match
+A16.S6 | Name or SSN changes | Employees may update their name or SSN without losing seniority or benefits. | cambio de nombre
+A16.S7 | Expired work authorization | If renewal was filed three (3) months before expiration, unpaid leave up to three (3) months and reinstatement without loss of seniority. | permiso vencido
+A17 | No strike, no lockout | No strikes or lockouts. No discipline for refusing to cross a sanctioned picket line at another location. | huelga, piquete
+A18.S1 | Union visits | Union representatives may visit with notice. | visita sindical
+A18.S2 | Bulletin board | A bulletin board for union notices. | tablero
+A19.S1 | Non-discrimination | No discrimination by race, color, religion, sex, gender, national origin, disability, age, medical condition, marital status, military service, sexual orientation or union activity. | discriminación
+A19.S2 | No limiting opportunities | The Company will not limit or segregate employees on protected grounds. | discriminación
+A19.S3 | Union does not discriminate | The Union does not discriminate. | discriminación
+A19.S4 | Union membership practices | The Union will not limit opportunities on protected grounds. | discriminación
+A19.S5 | No causing discrimination | The Union will not cause the Company to discriminate. | discriminación
+A19.S6 | Legal violations are grievable | Workplace law violations go through grievance and arbitration. | queja
+A20 | Scope of agreement | The Agreement is the complete bargain. | acuerdo completo
+A21.S1 | Health insurance | Union Allied Trust Fund C Plan for employees with one hundred (100) or more hours in the month, after ninety (90) days probation. Company rate $730 per month in 2025, 2026 and 2027; 2028 to be determined. The waiting period may be extended to one hundred twenty (120) days. | seguro médico, salud, aseguranza
+A21.S2 | Plan changes | Trustees may modify or end the plan if reserves fall too low. | seguro
+A21.S3 | Where payments go | Payments go to National Employee Benefit Administrators by the 20th of the following month. | pagos
+A22 | 401(k) | Unit employees can join the Company 401(k) on the same basis as others; the Company can change it plan-wide. | 401k, retiro, jubilación
+A23 | Duration | Effective September 29, 2025 until September 24, 2028, then year to year unless sixty (60) days written notice by certified mail. | vencimiento, cuándo vence, duración
+APP-A | Appendix A: wage tiers | Production and Sanitation minimum rates on 9/29/2025, 3/30/2026, 9/28/2026, 3/29/2027, 9/27/2027, 3/27/2028: Hire to 1 year $18.20 / 18.50 / 18.80 / 19.10 / 19.40 / 19.70; Junior (1 to under 2.5 years) $19.15 / 19.45 / 19.75 / 20.05 / 20.35 / 20.80; Senior (2.5 to under 4) $20.00 / 20.35 / 20.70 / 21.05 / 21.40 / 22.00; Top (4+) $21.75 / 22.20 / 22.65 / 23.10 / 23.55 / 24.50. Tier moves happen at the next 6-month date after the anniversary. Also a table by date of hire. Second shift +$0.50. | salario, tabla, cuánto pagan, aumento, raise
+APP-B | Appendix B: forklift | Forklift openings posted ten (10) days. Separate forklift seniority list. Forklift pay is $0.75 above Appendix A: Hire to 1 year $18.95 to $20.45; Junior $19.90 to $21.55; Senior $20.75 to $22.75; Top $22.50 to $25.25 (same six dates). Second shift +$0.50. | montacargas, forklift, salario
+SIDE | Side letter: third shift sanitation subcontracting | The Company subcontracts night sanitation; first and second shift sanitation is not subcontracted. Ends September 24, 2028. | subcontratación, sanitación nocturna

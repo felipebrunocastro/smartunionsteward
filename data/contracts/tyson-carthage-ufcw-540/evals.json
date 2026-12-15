@@ -1,0 +1,349 @@
+[
+ {
+  "q": "What is the deadline to file a grievance?",
+  "lang": "en",
+  "ids": [
+   "A6.S1",
+   "A6.S3"
+  ],
+  "has": [
+   "seven|7"
+  ]
+ },
+ {
+  "q": "¿Cuál es el plazo para presentar una queja?",
+  "lang": "es",
+  "ids": [
+   "A6.S1",
+   "A6.S3"
+  ],
+  "has": [
+   "siete|7"
+  ]
+ },
+ {
+  "q": "Qual é o prazo para abrir um grievance?",
+  "lang": "pt",
+  "ids": [
+   "A6.S1",
+   "A6.S3"
+  ],
+  "has": [
+   "sete|7"
+  ]
+ },
+ {
+  "q": "Do working days include Saturday?",
+  "lang": "en",
+  "ids": [
+   "A6.S3"
+  ],
+  "has": [
+   "Monday|Friday"
+  ]
+ },
+ {
+  "q": "I was fired. At what step does my grievance start?",
+  "lang": "en",
+  "ids": [
+   "A6.S4"
+  ],
+  "has": [
+   "3|Three"
+  ]
+ },
+ {
+  "q": "When do I get overtime?",
+  "lang": "en",
+  "ids": [
+   "A10.S9"
+  ],
+  "has": [
+   "40|forty"
+  ]
+ },
+ {
+  "q": "¿Me pagan tiempo y medio el sexto día?",
+  "lang": "es",
+  "ids": [
+   "A10.S14"
+  ],
+  "has": [
+   "sexto|6|séptimo"
+  ]
+ },
+ {
+  "q": "How long is the lunch break?",
+  "lang": "en",
+  "ids": [
+   "A10.S3"
+  ],
+  "has": [
+   "one|1|hour"
+  ]
+ },
+ {
+  "q": "¿Cuánto me pagan si me mandan a casa al llegar?",
+  "lang": "es",
+  "ids": [
+   "A10.S2"
+  ],
+  "has": [
+   "cuatro|4"
+  ]
+ },
+ {
+  "q": "How much is the second shift premium?",
+  "lang": "en",
+  "ids": [
+   "A18.S4"
+  ],
+  "has": [
+   "1\\.00|\\$1|one dollar"
+  ]
+ },
+ {
+  "q": "How much does PR01U pay at the start?",
+  "lang": "en",
+  "ids": [
+   "EXH-1"
+  ],
+  "has": [
+   "16[.,]05"
+  ]
+ },
+ {
+  "q": "¿Cuánto es el aumento de marzo de 2026?",
+  "lang": "es",
+  "ids": [
+   "A18.S1"
+  ],
+  "has": [
+   "Seguin|0[.,]25|veinticinco"
+  ]
+ },
+ {
+  "q": "How many weeks of vacation after three years?",
+  "lang": "en",
+  "ids": [
+   "A12.S2"
+  ],
+  "has": [
+   "two|2"
+  ]
+ },
+ {
+  "q": "¿Cuántas semanas de vacaciones a los diez años?",
+  "lang": "es",
+  "ids": [
+   "A12.S2"
+  ],
+  "has": [
+   "cuatro|4"
+  ]
+ },
+ {
+  "q": "Posso tirar férias de um dia?",
+  "lang": "pt",
+  "ids": [
+   "A12.S4"
+  ],
+  "has": [
+   "dez|10"
+  ]
+ },
+ {
+  "q": "Can I carry vacation over to next year?",
+  "lang": "en",
+  "ids": [
+   "A12.S5"
+  ],
+  "has": [
+   "no|lost|not"
+  ]
+ },
+ {
+  "q": "Which holidays are paid?",
+  "lang": "en",
+  "ids": [
+   "A13.S1"
+  ],
+  "has": [
+   "Christmas Eve"
+  ]
+ },
+ {
+  "q": "¿Qué pasa si falto el día antes del feriado?",
+  "lang": "es",
+  "ids": [
+   "A13.S2"
+  ],
+  "has": []
+ },
+ {
+  "q": "How long is probation?",
+  "lang": "en",
+  "ids": [
+   "A4.S1"
+  ],
+  "has": [
+   "90|ninety"
+  ]
+ },
+ {
+  "q": "¿Cómo pierdo mi antigüedad?",
+  "lang": "es",
+  "ids": [
+   "A5.S2"
+  ],
+  "has": [
+   "doce|12|tres|3"
+  ]
+ },
+ {
+  "q": "How long is a job posted?",
+  "lang": "en",
+  "ids": [
+   "A8.S2"
+  ],
+  "has": [
+   "five|5"
+  ]
+ },
+ {
+  "q": "How many attendance points can I have to bid on a discretionary job?",
+  "lang": "en",
+  "ids": [
+   "A8.S3"
+  ],
+  "has": [
+   "7[.,]0|7"
+  ]
+ },
+ {
+  "q": "Can I have a steward in a disciplinary interview?",
+  "lang": "en",
+  "ids": [
+   "A11.S1"
+  ],
+  "has": [
+   "steward"
+  ]
+ },
+ {
+  "q": "¿Una cita médica es ausencia justificada?",
+  "lang": "es",
+  "ids": [
+   "A11.S4"
+  ],
+  "has": [
+   "FMLA"
+  ]
+ },
+ {
+  "q": "How many bereavement days do I get?",
+  "lang": "en",
+  "ids": [
+   "A15.S6"
+  ],
+  "has": [
+   "five|5"
+  ]
+ },
+ {
+  "q": "Quantos dias de júri são pagos?",
+  "lang": "pt",
+  "ids": [
+   "A15.S5"
+  ],
+  "has": [
+   "25|vinte e cinco"
+  ]
+ },
+ {
+  "q": "What is the 401k match?",
+  "lang": "en",
+  "ids": [
+   "A14.S14.5"
+  ],
+  "has": [
+   "3|three"
+  ]
+ },
+ {
+  "q": "Do I pay for my boots?",
+  "lang": "en",
+  "ids": [
+   "A16.S8"
+  ],
+  "has": [
+   "footwear|boots|not"
+  ]
+ },
+ {
+  "q": "When is payday?",
+  "lang": "en",
+  "ids": [
+   "A16.S11"
+  ],
+  "has": [
+   "Friday"
+  ]
+ },
+ {
+  "q": "When does the contract expire?",
+  "lang": "en",
+  "ids": [
+   "A25"
+  ],
+  "has": [
+   "2029"
+  ]
+ },
+ {
+  "q": "¿Qué pasa si llega inmigración (Homeland Security)?",
+  "lang": "es",
+  "ids": [
+   "A16.S14"
+  ],
+  "has": [
+   "540|Sindicato|sindicato"
+  ]
+ },
+ {
+  "q": "How many weeks of vacation do I get after six months?",
+  "lang": "en",
+  "ids": [
+   "A12.S2",
+   "A12.S1"
+  ],
+  "has": [
+   "one|1"
+  ],
+  "status": "conflict"
+ },
+ {
+  "q": "Does the steward get paid for grievance time?",
+  "lang": "en",
+  "ids": [
+   "A22.S1",
+   "A6.S1"
+  ],
+  "has": [],
+  "status": "conflict"
+ },
+ {
+  "q": "Who won the 2022 World Cup?",
+  "lang": "en",
+  "ids": [],
+  "has": [],
+  "status": "not_in_contract"
+ },
+ {
+  "q": "¿Cuál es la capital de Francia?",
+  "lang": "es",
+  "ids": [],
+  "has": [],
+  "status": "not_in_contract"
+ }
+]

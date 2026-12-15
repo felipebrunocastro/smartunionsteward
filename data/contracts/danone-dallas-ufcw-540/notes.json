@@ -1,0 +1,77 @@
+[
+ {
+  "id": "N1",
+  "ids": [
+   "APP-A",
+   "APP-B",
+   "APP-C",
+   "APP-D",
+   "A25.S1"
+  ],
+  "text": "Appendices A to D are wage tables for job codes and jobs (PR01U to PR06U, General Labor, Stuffer, Slicer, Grinder, Oven, maintenance and refrigeration levels) that do not appear in Article 25, which lists Logistics, Sanitation, Packaging, Processing, Maintenance, Infrastructure and Control Techs. Appendix D is headed \"North Richland Hills\", not Dallas. No article refers to these appendices, and their dates (March 2024, March 2025, March 2026) differ from the January raise dates in Article 25. They appear to belong to a different plant or agreement."
+ },
+ {
+  "id": "N2",
+  "ids": [
+   "A25.S1",
+   "A25.S2",
+   "A44"
+  ],
+  "text": "Article 25 prints rates only from the 1st full pay period in January 2026. The Agreement starts May 12, 2025 (Article 44 says \"upon ratification\"), and no wage scale is printed for May 2025 to January 2026."
+ },
+ {
+  "id": "N3",
+  "ids": [
+   "A25.S2"
+  ],
+  "text": "Article 25 Section 2 gives over-scale raises of 7%, 2.25% and 2.25%, but its worked example uses a 2.5% scale increase and a 2.0% over-scale increase. The example only shows the method; the percentages in the list above it are the ones stated for each year."
+ },
+ {
+  "id": "N4",
+  "ids": [
+   "A27.S1"
+  ],
+  "text": "Article 27 Section 1 says \"seven (7) paid holidays\" but lists six named holidays plus a Birthday Holiday and two (2) Floating Holidays, nine days in all, plus extra floaters by shift length (one more for 10-hour shifts, three more for 8-hour shifts)."
+ },
+ {
+  "id": "N5",
+  "ids": [
+   "A13",
+   "A28.S6"
+  ],
+  "text": "Article 13 says an employee may be required to use accrued vacation, in weeklong segments, during weeklong FMLA leave. Article 28 Section 6 says vacation may be used for FMLA leave \"but is not required\"."
+ },
+ {
+  "id": "N6",
+  "ids": [
+   "A17.S8"
+  ],
+  "text": "Article 17 Section 8 says \"For purposes of this Article 15\" although it is in Article 17 (Job Postings). Article 15 is Seniority."
+ },
+ {
+  "id": "N7",
+  "ids": [
+   "A10.S2",
+   "A10.S3",
+   "A10.S4"
+  ],
+  "text": "The grievance steps count calendar days (ten (10) calendar days each), but the arbitration request is due within ten (10) working days of the last answer, extendable to no more than forty-five (45) days. \"Working days\" is not defined."
+ },
+ {
+  "id": "N8",
+  "ids": [
+   "A29"
+  ],
+  "text": "Article 29 says the first sixty (60) hours of Paid Sick Leave must be used in twelve (12) hour increments. For an employee on 8-hour or 10-hour shifts this is longer than one shift; the Article does not say how that works."
+ },
+ {
+  "id": "N9",
+  "ids": [
+   "A1",
+   "A26.S3",
+   "A30.S1",
+   "A8.S2"
+  ],
+  "text": "Typos in the printed text: Article 1 ends a list with \"and, but excluding\"; Article 26 Section 3 says \"by or direct deposit\"; Article 30 says \"ten (10) day\"; Article 8 Section 2 ends with a stray quotation mark; Appendix page numbers 40 and 41 appear twice."
+ }
+]

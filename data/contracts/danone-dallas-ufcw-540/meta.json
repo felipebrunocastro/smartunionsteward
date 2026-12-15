@@ -1,0 +1,53 @@
+{
+ "slug": "danone-dallas-ufcw-540",
+ "employer": "Danone North America PBC",
+ "location": "Dallas, TX",
+ "state": "TX",
+ "union": "UFCW Local 540",
+ "unit": "Production, maintenance and warehouse, Dallas plant",
+ "effective": "2025-05-12",
+ "expires": "2028-05-12",
+ "pagesInDocument": 46,
+ "analysis": {
+  "by": "Claude",
+  "date": "2026-12-15",
+  "approved": false
+ },
+ "source": "https://ufcw540.org/wp-content/uploads/2025/10/Danone-Dallas-TX.pdf",
+ "suggestions": {
+  "en": [
+   "What is the deadline to file a grievance?",
+   "How much does Processing pay in 2027?",
+   "How much paid sick leave do I get?",
+   "How many vacation hours do I get?",
+   "How much overtime can they make me work?"
+  ],
+  "es": [
+   "¿Cuál es el plazo para presentar una queja (grievance)?",
+   "¿Cuánto paga Processing en 2027?",
+   "¿Cuántas horas de enfermedad pagadas tengo?",
+   "¿Cuántas horas de vacaciones me tocan?",
+   "¿Cuántas horas extras me pueden obligar a trabajar?"
+  ],
+  "pt": [
+   "Qual é o prazo para abrir um grievance?",
+   "Quanto paga Processing em 2027?",
+   "Quantas horas de licença médica paga eu tenho?",
+   "Quantas horas de férias eu tenho?",
+   "Quantas horas extras podem me obrigar a fazer?"
+  ]
+ },
+ "faqPublished": false,
+ "pageImages": {
+  "available": true,
+  "skip": [
+   2,
+   35,
+   36,
+   37,
+   38,
+   39,
+   46
+  ]
+ }
+}

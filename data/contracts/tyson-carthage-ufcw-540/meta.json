@@ -1,0 +1,48 @@
+{
+ "slug": "tyson-carthage-ufcw-540",
+ "employer": "Tyson Foods, Inc.",
+ "location": "Carthage, TX",
+ "state": "TX",
+ "union": "UFCW Local 540",
+ "unit": "Production employees, Carthage poultry plant",
+ "effective": "2025-02-23",
+ "expires": "2029-02-24",
+ "pagesInDocument": 32,
+ "analysis": {
+  "by": "Claude",
+  "date": "2026-12-15",
+  "approved": false
+ },
+ "source": "https://ufcw540.org/wp-content/uploads/2025/12/Tyson-Carthage-2025-English.pdf",
+ "suggestions": {
+  "en": [
+   "What is the deadline to file a grievance?",
+   "When do I get overtime pay?",
+   "How many weeks of vacation do I get?",
+   "Which holidays are paid?",
+   "How does job bidding work?"
+  ],
+  "es": [
+   "¿Cuál es el plazo para presentar una queja (grievance)?",
+   "¿Cuándo me pagan tiempo y medio?",
+   "¿Cuántas semanas de vacaciones me tocan?",
+   "¿Qué días festivos se pagan?",
+   "¿Cómo funciona la puja de puestos (bid)?"
+  ],
+  "pt": [
+   "Qual é o prazo para abrir um grievance?",
+   "Quando recebo hora extra?",
+   "Quantas semanas de férias eu tenho?",
+   "Quais feriados são pagos?",
+   "Como funciona o bid de vagas?"
+  ]
+ },
+ "faqPublished": false,
+ "pageImages": {
+  "available": true,
+  "skip": [
+   2,
+   31
+  ]
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "grievance": {
+  "days": 7,
+  "mode": "weekdays-after",
+  "section": "A6.S1",
+  "result": {
+   "en": "Put it in writing on the union form by",
+   "es": "Ponla por escrito en el formulario del sindicato a más tardar el",
+   "pt": "Coloque por escrito no formulário do sindicato até"
+  },
+  "note": {
+   "en": "The contract gives seven (7) working days and defines them as Monday through Friday only, with the first day being the day after the event (Article 6 Section 3). Holidays are not excluded by the contract, so this count does not skip them. A termination grievance starts at Step 3. Do not wait for the last day: talk to your steward now.",
+   "es": "El contrato da siete (7) días hábiles y los define como lunes a viernes solamente, y el primer día es el día después del hecho (Artículo 6 Sección 3). El contrato no excluye los feriados, así que esta cuenta no los salta. Una queja por despido empieza en el Paso 3. No esperes al último día: habla con tu delegado ahora.",
+   "pt": "O contrato dá sete (7) dias úteis e define como segunda a sexta apenas, e o primeiro dia é o dia seguinte ao ocorrido (Artigo 6 Seção 3). O contrato não exclui feriados, então esta conta não os pula. Um grievance de demissão começa no Passo 3. Não espere o último dia: fale com o seu steward agora."
+  }
+ }
+}

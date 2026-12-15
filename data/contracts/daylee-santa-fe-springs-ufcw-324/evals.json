@@ -1,0 +1,335 @@
+[
+ {
+  "q": "What is the deadline to file a grievance?",
+  "lang": "en",
+  "ids": [
+   "A13.S3"
+  ],
+  "has": [
+   "15|fifteen"
+  ]
+ },
+ {
+  "q": "¿Cuál es el plazo para presentar una queja?",
+  "lang": "es",
+  "ids": [
+   "A13.S3"
+  ],
+  "has": [
+   "15|quince"
+  ]
+ },
+ {
+  "q": "Qual é o prazo para abrir um grievance?",
+  "lang": "pt",
+  "ids": [
+   "A13.S3"
+  ],
+  "has": [
+   "15|quinze"
+  ]
+ },
+ {
+  "q": "Who do I tell first about a grievance?",
+  "lang": "en",
+  "ids": [
+   "A13.S2"
+  ],
+  "has": [
+   "supervisor"
+  ]
+ },
+ {
+  "q": "How long to demand arbitration?",
+  "lang": "en",
+  "ids": [
+   "A14.S1"
+  ],
+  "has": [
+   "15|fifteen"
+  ]
+ },
+ {
+  "q": "When do I get overtime?",
+  "lang": "en",
+  "ids": [
+   "A8.S2"
+  ],
+  "has": [
+   "8|eight|40"
+  ]
+ },
+ {
+  "q": "¿Cuándo me pagan doble?",
+  "lang": "es",
+  "ids": [
+   "A8.S3"
+  ],
+  "has": [
+   "12|doce|séptimo|7"
+  ]
+ },
+ {
+  "q": "How much does the top tier pay in March 2028?",
+  "lang": "en",
+  "ids": [
+   "APP-A"
+  ],
+  "has": [
+   "24[.,]50"
+  ]
+ },
+ {
+  "q": "¿Cuánto se gana en el primer año en marzo de 2026?",
+  "lang": "es",
+  "ids": [
+   "APP-A"
+  ],
+  "has": [
+   "18[.,]50"
+  ]
+ },
+ {
+  "q": "Quanto ganha um operador de empilhadeira no nível Senior em setembro de 2026?",
+  "lang": "pt",
+  "ids": [
+   "APP-B"
+  ],
+  "has": [
+   "21[.,]45"
+  ]
+ },
+ {
+  "q": "When do I move to the Junior tier?",
+  "lang": "en",
+  "ids": [
+   "APP-A"
+  ],
+  "has": [
+   "one|1"
+  ]
+ },
+ {
+  "q": "How much is the second shift differential?",
+  "lang": "en",
+  "ids": [
+   "A8.S13",
+   "APP-A"
+  ],
+  "has": [
+   "0?[.,]50|fifty"
+  ]
+ },
+ {
+  "q": "How many breaks do I get?",
+  "lang": "en",
+  "ids": [
+   "A8.S4"
+  ],
+  "has": [
+   "two|2|ten|10"
+  ]
+ },
+ {
+  "q": "¿Cuánto me pagan si llego y no hay trabajo?",
+  "lang": "es",
+  "ids": [
+   "A8.S8"
+  ],
+  "has": [
+   "cuatro|4"
+  ]
+ },
+ {
+  "q": "How many sick days do I get?",
+  "lang": "en",
+  "ids": [
+   "A8.S15"
+  ],
+  "has": [
+   "five|5"
+  ]
+ },
+ {
+  "q": "Do I need a doctor note for a sick day?",
+  "lang": "en",
+  "ids": [
+   "A8.S12"
+  ],
+  "has": [
+   "five|5"
+  ]
+ },
+ {
+  "q": "Which holidays are paid?",
+  "lang": "en",
+  "ids": [
+   "A10.S1"
+  ],
+  "has": [
+   "Thanksgiving"
+  ]
+ },
+ {
+  "q": "How much is holiday work paid?",
+  "lang": "en",
+  "ids": [
+   "A10.S4"
+  ],
+  "has": [
+   "one half|1 ½|1.5|one and one-half|time and a half|time and one"
+  ]
+ },
+ {
+  "q": "How much vacation after five years?",
+  "lang": "en",
+  "ids": [
+   "A11.S1"
+  ],
+  "has": [
+   "two|2"
+  ]
+ },
+ {
+  "q": "¿Cuántas horas necesito para vacaciones completas?",
+  "lang": "es",
+  "ids": [
+   "A11.S2"
+  ],
+  "has": [
+   "1,600|1600|1.600"
+  ]
+ },
+ {
+  "q": "Can I carry vacation over?",
+  "lang": "en",
+  "ids": [
+   "A11.S3"
+  ],
+  "has": [
+   "no|not|cannot"
+  ]
+ },
+ {
+  "q": "How long is probation?",
+  "lang": "en",
+  "ids": [
+   "A6.S1"
+  ],
+  "has": [
+   "90|ninety"
+  ]
+ },
+ {
+  "q": "How long do warnings stay on my record?",
+  "lang": "en",
+  "ids": [
+   "A5.S2"
+  ],
+  "has": [
+   "12|twelve"
+  ]
+ },
+ {
+  "q": "Can I have a steward in a disciplinary meeting?",
+  "lang": "en",
+  "ids": [
+   "A3.S2"
+  ],
+  "has": [
+   "steward|Steward"
+  ]
+ },
+ {
+  "q": "¿En cuántos días tengo que volver si me llaman del layoff?",
+  "lang": "es",
+  "ids": [
+   "A7.S5"
+  ],
+  "has": [
+   "cuatro|4"
+  ]
+ },
+ {
+  "q": "What happens if ICE comes to the plant?",
+  "lang": "en",
+  "ids": [
+   "A16.S2"
+  ],
+  "has": [
+   "warrant"
+  ]
+ },
+ {
+  "q": "How many agency workers can they use per day?",
+  "lang": "en",
+  "ids": [
+   "A4.S3"
+  ],
+  "has": [
+   "10|ten"
+  ]
+ },
+ {
+  "q": "How much does the Company pay for health insurance?",
+  "lang": "en",
+  "ids": [
+   "A21.S1"
+  ],
+  "has": [
+   "730"
+  ]
+ },
+ {
+  "q": "Can I get paid leave if my work permit expires?",
+  "lang": "en",
+  "ids": [
+   "A16.S7"
+  ],
+  "has": [
+   "three|3"
+  ]
+ },
+ {
+  "q": "When does the contract expire?",
+  "lang": "en",
+  "ids": [
+   "A23"
+  ],
+  "has": [
+   "2028"
+  ]
+ },
+ {
+  "q": "I was hired October 1, 2025. What will I earn on March 29, 2027?",
+  "lang": "en",
+  "ids": [
+   "APP-A"
+  ],
+  "has": [],
+  "status": "conflict"
+ },
+ {
+  "q": "How many bereavement days do I get with exactly one year?",
+  "lang": "en",
+  "ids": [
+   "A12.S9"
+  ],
+  "has": [],
+  "status": "conflict"
+ },
+ {
+  "q": "Who won the 2022 World Cup?",
+  "lang": "en",
+  "ids": [],
+  "has": [],
+  "status": "not_in_contract"
+ },
+ {
+  "q": "¿Cuál es la capital de Francia?",
+  "lang": "es",
+  "ids": [],
+  "has": [],
+  "status": "not_in_contract"
+ }
+]

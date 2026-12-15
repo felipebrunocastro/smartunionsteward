@@ -19,5 +19,5 @@ export default async function Page({ params }) {
     const citations = resolveCites(pack, f.cites); const status = f.conflict ? 'conflict' : 'answered';
     return { id: f.id, topic: f.topic, q: f.q, a: f.a, status, citations, mood: moodFor(status, citations) };
   }) : [];
-  return <ContractApp meta={pack.meta} catalog={catalog} faq={faq} tools={pack.tools?.wages ? pack.tools : null} />;
+  return <ContractApp meta={pack.meta} catalog={catalog} faq={faq} tools={pack.tools && (pack.tools.wages || pack.tools.grievance || pack.tools.attendance) ? pack.tools : null} />;
 }
