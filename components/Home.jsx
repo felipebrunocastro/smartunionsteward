@@ -1,6 +1,7 @@
 'use client';
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
+import { isExpired } from './expired.js';
 import { useLang } from './Lang.jsx';
 import { Header, Footer } from './Chrome.jsx';
 
@@ -9,6 +10,8 @@ const fmt = (iso, lang) => new Date(`${iso}T12:00:00`).toLocaleDateString(lang, 
 export default function Home({ contracts }) {
   const { t, lang } = useLang();
   const [q, setQ] = useState('');
+  const [today, setToday] = useState(null);
+  useEffect(() => { setToday(new Date()); }, []);
   const shown = useMemo(() => {
     const s = q.trim().toLowerCase();
     return s ? contracts.filter((c) => `${c.employer} ${c.union} ${c.location} ${c.state} ${c.unit}`.toLowerCase().includes(s)) : contracts;
@@ -39,7 +42,7 @@ export default function Home({ contracts }) {
               <p className="card-union">{c.union}</p>
               <dl>
                 <div><dt>{t.unit}</dt><dd>{c.unit} · {c.location}</dd></div>
-                <div><dt>{t.term}</dt><dd>{fmt(c.effective, lang)} {t.to} {fmt(c.expires, lang)}</dd></div>
+                <div><dt>{t.term}</dt><dd>{fmt(c.effective, lang)} {t.to} {fmt(c.expires, lang)}{today && isExpired(c.expires, today) ? <span className="expired-tag">{t.expiredTag}</span> : null}</dd></div>
               </dl>
               <span className="card-go">{t.open} →</span>
             </Link>

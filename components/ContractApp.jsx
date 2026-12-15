@@ -4,6 +4,7 @@ import { useLang } from './Lang.jsx';
 import { Header } from './Chrome.jsx';
 import Tools from './Tools.jsx';
 import Faq from './Faq.jsx';
+import { useExpired } from './expired.js';
 
 const fmt = (iso, lang) => new Date(`${iso}T12:00:00`).toLocaleDateString(lang, { year: 'numeric', month: 'long', day: 'numeric' });
 
@@ -222,6 +223,7 @@ export default function ContractApp({ meta, catalog, faq = [], tools = null }) {
   const [tab, setTab] = useState('chat');
   const [open, setOpen] = useState(null);
   const [inject, setInject] = useState(null);
+  const expired = useExpired(meta.expires);
   const labels = useMemo(() => Object.fromEntries(catalog.map((c) => [c.id, c])), [catalog]);
   const tabs = [['chat', t.tabChat], ...(faq.length ? [['faq', t.tabFaq]] : []), ...(tools ? [['tools', t.tabTools]] : []), ['browse', t.tabBrowse], ['about', t.tabAbout]];
   const [gate, setGate] = useState(false);
@@ -234,8 +236,9 @@ export default function ContractApp({ meta, catalog, faq = [], tools = null }) {
       <Header backHref="/" />
       <div className="ctx">
         <div><h1>{meta.employer}</h1><p>{meta.union} · {meta.unit} · {meta.location}</p></div>
-        <p className="ctx-term">{t.expires} {fmt(meta.expires, lang)}</p>
+        <p className="ctx-term">{t.expires} {fmt(meta.expires, lang)}{expired ? <span className="expired-tag">{t.expiredTag}</span> : null}</p>
       </div>
+      {expired ? <p className="expired-bar" role="status">{t.expiredBar.replace('{date}', fmt(meta.expires, lang))}</p> : null}
       {meta.analysis?.approved === false ? <p className="preview-bar">{t.preview}</p> : null}
       <nav className="tabs" role="tablist">
         {tabs.map(([k, label]) => (

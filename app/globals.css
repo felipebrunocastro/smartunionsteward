@@ -242,3 +242,5 @@ mark { background: var(--vest); color: var(--navy); padding: 1px 2px; border-rad
 .num-row select, .num-row input[type="date"] { min-width: 0; width: 62%; }
 .seg .pg { margin-right: 10px; }
 .preview-bar { background: var(--warn-bg); color: #6a3f00; border-bottom: 1px solid #ecd9a8; padding: 8px 14px; font-size: .88rem; font-weight: 700; margin: 0; }
+.expired-tag { display: inline-block; margin-left: 8px; background: #b3261e; color: #fff; font-size: .7rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; padding: 2px 8px; border-radius: 999px; vertical-align: middle; }
+.expired-bar { background: #fde8e8; color: #8a1c1c; border-bottom: 1px solid #f0a4a4; padding: 9px 14px; font-size: .9rem; font-weight: 700; margin: 0; }
