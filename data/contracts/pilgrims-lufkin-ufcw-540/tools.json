@@ -1,0 +1,115 @@
+{
+ "wages": {
+  "effective": [
+   "2024-06-08",
+   "2025-06-15",
+   "2026-06-14"
+  ],
+  "rows": [
+   {
+    "dept": "PG",
+    "deptName": "Pay grades",
+    "job": "Grade 1",
+    "rates": [
+     15.7,
+     15.95,
+     16.2
+    ],
+    "section": "A19",
+    "page": 33
+   },
+   {
+    "dept": "PG",
+    "deptName": "Pay grades",
+    "job": "Grade 2",
+    "rates": [
+     16.05,
+     16.3,
+     16.55
+    ],
+    "section": "A19",
+    "page": 33
+   },
+   {
+    "dept": "PG",
+    "deptName": "Pay grades",
+    "job": "Grade 3",
+    "rates": [
+     16.55,
+     16.8,
+     17.05
+    ],
+    "section": "A19",
+    "page": 33
+   },
+   {
+    "dept": "PG",
+    "deptName": "Pay grades",
+    "job": "Grade 4",
+    "rates": [
+     17.05,
+     17.3,
+     17.55
+    ],
+    "section": "A19",
+    "page": 33
+   },
+   {
+    "dept": "PG",
+    "deptName": "Pay grades",
+    "job": "Grade 5",
+    "rates": [
+     18.8,
+     19.05,
+     19.3
+    ],
+    "section": "A19",
+    "page": 33
+   },
+   {
+    "dept": "PG",
+    "deptName": "Pay grades",
+    "job": "Sanitation",
+    "rates": [
+     17.75,
+     18.0,
+     18.25
+    ],
+    "section": "A19",
+    "page": 33
+   }
+  ],
+  "labels": {
+   "group": {
+    "en": "Table",
+    "es": "Tabla",
+    "pt": "Tabela"
+   },
+   "job": {
+    "en": "Pay grade",
+    "es": "Grado de pago",
+    "pt": "Grau de pagamento"
+   }
+  },
+  "note": {
+   "en": "The contract prints the rates of June 8, 2024 and says each grade goes up $0.25 on June 15, 2025 and again on June 14, 2026; the later figures here are that addition. Rates are minimums. The $1.00 second shift premium and job premiums are not included.",
+   "es": "El contrato imprime las tarifas del 8 de junio de 2024 y dice que cada grado sube $0.25 el 15 de junio de 2025 y otra vez el 14 de junio de 2026; las cifras posteriores aquí son esa suma. Las tarifas son mínimos. No incluye la prima de $1.00 del segundo turno ni las primas de puesto.",
+   "pt": "O contrato imprime as taxas de 8 de junho de 2024 e diz que cada grau sobe $0.25 em 15 de junho de 2025 e de novo em 14 de junho de 2026; os valores posteriores aqui são essa soma. As taxas são mínimos. Não inclui o adicional de $1.00 do segundo turno nem os adicionais de função."
+  }
+ },
+ "grievance": {
+  "days": 5,
+  "mode": "calendar",
+  "section": "A14.STEP1",
+  "result": {
+   "en": "To be safe, present it in writing to the Company by",
+   "es": "Para estar seguro, preséntala por escrito a la Compañía a más tardar el",
+   "pt": "Para ficar seguro, apresente por escrito à Companhia até"
+  },
+  "note": {
+   "en": "The contract gives five days and does not say whether they are calendar or working days. This counts calendar days and counts the day it happened as day one, the strictest reading. A party that misses a time limit forfeits its position in the grievance. Do not wait for the last day: talk to your steward now.",
+   "es": "El contrato da cinco días y no dice si son días calendario o hábiles. Aquí se cuentan días calendario y el día en que ocurrió cuenta como el día uno, la lectura más estricta. La parte que no cumple un plazo pierde su posición en la queja. No esperes al último día: habla con tu delegado ahora.",
+   "pt": "O contrato dá cinco dias e não diz se são dias corridos ou úteis. Aqui a conta é em dias corridos e o dia do ocorrido conta como o primeiro, a leitura mais rígida. A parte que perde um prazo perde a sua posição no grievance. Não espere o último dia: fale com o seu steward agora."
+  }
+ }
+}

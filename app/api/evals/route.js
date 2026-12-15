@@ -6,7 +6,11 @@ import { getPack } from '../../../lib/packs.js';
 import { answerQuestion } from '../../../lib/steward.js';
 import { hasKey, MODEL } from '../../../lib/gemini.js';
 import { allow } from '../../../lib/limits.js';
-import evals from '../../../data/contracts/wise-foods-berwick/evals.json';
+import wiseEvals from '../../../data/contracts/wise-foods-berwick/evals.json';
+import paWineEvals from '../../../data/contracts/pa-wine-spirits-ufcw/evals.json';
+import pilgrimsEvals from '../../../data/contracts/pilgrims-lufkin-ufcw-540/evals.json';
+
+const EVALS = { 'wise-foods-berwick': wiseEvals, 'pa-wine-spirits-ufcw': paWineEvals, 'pilgrims-lufkin-ufcw-540': pilgrimsEvals };
 
 export const runtime = 'nodejs';
 export const maxDuration = 60;
@@ -35,7 +39,9 @@ export async function GET(req) {
   const n = Math.min(10, Math.max(1, Number(url.searchParams.get('n') || 8)));
   const gate = await allow('evals', { bucket: 'ev:', perPerson: 30 });
   if (!gate.ok) return Response.json({ error: 'limit' }, { status: 429 });
-  const pack = getPack('wise-foods-berwick');
+  const slug = url.searchParams.get('slug') || 'wise-foods-berwick';
+  const pack = getPack(slug); const evals = EVALS[slug];
+  if (!pack || !evals) return Response.json({ error: 'unknown_contract' }, { status: 404 });
   const batch = evals.slice(from, from + n);
   const out = await Promise.all(batch.map(async (item, i) => {
     const t = Date.now();

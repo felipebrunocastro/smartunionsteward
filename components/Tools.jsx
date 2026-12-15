@@ -29,6 +29,14 @@ export function grievanceDeadline(dateStr, workDays) {
   return null;
 }
 
+// For contracts that give the limit in plain "days": calendar days, with the day it happened as day one.
+export function calendarDeadline(dateStr, days) {
+  const d = new Date(`${dateStr}T12:00:00`);
+  if (Number.isNaN(d.getTime())) return null;
+  d.setDate(d.getDate() + days - 1);
+  return d;
+}
+
 function Num({ label, value, onChange }) {
   return (<label className="num-row"><span>{label}</span><input type="number" min="0" max="99" inputMode="numeric" value={value} onChange={(e) => onChange(Math.max(0, Math.min(99, Number(e.target.value) || 0)))} /></label>);
 }
@@ -37,12 +45,14 @@ export default function Tools({ tools, onCite, labels }) {
   const { t, lang } = useLang();
   const [p, setP] = useState({ full: 0, l1: 0, l2: 0, l3: 0, draft: 0, vol: 0 });
   const total = p.full + p.l1 * 0.25 + p.l2 * 0.5 + p.l3 + p.draft * 0.5 + p.vol;
-  const steps = tools.attendance.steps;
+  const steps = tools.attendance?.steps || [];
   const reached = [...steps].reverse().find(([n]) => total >= n);
   const next = steps.find(([n]) => total < n);
 
   const [when, setWhen] = useState('');
-  const deadline = when ? grievanceDeadline(when, tools.grievance.workDays) : null;
+  const g = tools.grievance;
+  const deadline = when && g ? (g.mode === 'calendar' ? calendarDeadline(when, g.days) : grievanceDeadline(when, g.workDays)) : null;
+  const tx = (o, fallback) => (o && (o[lang] || o.en)) || fallback;
 
   const rows = tools.wages.rows;
   const depts = useMemo(() => [...new Map(rows.map((r) => [r.dept, r.deptName])).entries()], [rows]);
@@ -58,7 +68,7 @@ export default function Tools({ tools, onCite, labels }) {
 
   return (
     <div className="tools">
-      <section className="tool">
+      {tools.attendance ? (<section className="tool">
         <h2>{t.ptsTitle}</h2><p className="muted">{t.ptsIntro}</p>
         <Num label={t.ptsFull} value={p.full} onChange={(v) => setP({ ...p, full: v })} />
         <Num label={t.ptsL1} value={p.l1} onChange={(v) => setP({ ...p, l1: v })} />
@@ -73,20 +83,20 @@ export default function Tools({ tools, onCite, labels }) {
         </div>
         <p className="muted small">{t.ptsNote}</p>
         {src(tools.attendance.section)} {src(tools.attendance.partialSection)} {src(tools.attendance.lossSection)}
-      </section>
+      </section>) : null}
 
-      <section className="tool">
+      {g ? (<section className="tool">
         <h2>{t.grvTitle}</h2>
         <label className="num-row"><span>{t.grvDate}</span><input type="date" value={when} onChange={(e) => setWhen(e.target.value)} /></label>
-        {deadline ? <div className="result"><p>{t.grvResult}</p><p className="big"><b>{deadline.toLocaleDateString(lang, { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' })}</b></p></div> : null}
-        <p className="muted small">{t.grvNote}</p>
-        {src(tools.grievance.section)}
-      </section>
+        {deadline ? <div className="result"><p>{tx(g.result, t.grvResult)}</p><p className="big"><b>{deadline.toLocaleDateString(lang, { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' })}</b></p></div> : null}
+        <p className="muted small">{tx(g.note, t.grvNote)}</p>
+        {src(g.section)}
+      </section>) : null}
 
       <section className="tool">
         <h2>{t.wageTitle}</h2>
-        <label className="num-row"><span>{t.wageDept}</span><select value={dept} onChange={(e) => { setDept(e.target.value); setJob(''); }}>{depts.map(([no, name]) => <option key={no} value={no}>{no} · {name}</option>)}</select></label>
-        <label className="num-row"><span>{t.wageJob}</span><select value={row?.job || ''} onChange={(e) => setJob(e.target.value)}>{jobs.map((r) => <option key={r.job} value={r.job}>{r.job}</option>)}</select></label>
+        <label className="num-row"><span>{tx(tools.wages.labels?.group, t.wageDept)}</span><select value={dept} onChange={(e) => { setDept(e.target.value); setJob(''); }}>{depts.map(([no, name]) => <option key={no} value={no}>{no} · {name}</option>)}</select></label>
+        <label className="num-row"><span>{tx(tools.wages.labels?.job, t.wageJob)}</span><select value={row?.job || ''} onChange={(e) => setJob(e.target.value)}>{jobs.map((r) => <option key={r.job} value={r.job}>{r.job}</option>)}</select></label>
         <label className="num-row"><span>{t.wageDate}</span><input type="date" value={date} onChange={(e) => setDate(e.target.value)} /></label>
         {row ? (
           <div className="result">
@@ -95,8 +105,8 @@ export default function Tools({ tools, onCite, labels }) {
             {row.maintenance ? <p className="muted small">{t.wageMaint}</p> : null}
           </div>
         ) : null}
-        <p className="muted small">{t.wageNote}</p>
-        {row ? src(row.section) : null} {src('APP-A.note')}
+        <p className="muted small">{tx(tools.wages.note, t.wageNote)}</p>
+        {row ? src((idx >= 0 && row.sections?.[idx]) || row.section) : null} {tools.wages.noteSection ? src(tools.wages.noteSection) : (labels['APP-A.note'] ? src('APP-A.note') : null)}
       </section>
     </div>
   );

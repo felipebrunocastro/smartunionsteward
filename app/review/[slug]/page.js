@@ -11,7 +11,10 @@ export default async function Review({ params }) {
   return (
     <main className="adm">
       <h1>Respostas prontas para aprovação</h1>
-      <p>{pack.meta.employer} · {pack.meta.union}. São {pack.faq.length} respostas, cada uma em inglês, espanhol e português. Cada citação foi conferida automaticamente contra o texto do contrato. {pack.meta.faqPublished ? 'Estas respostas já estão publicadas.' : 'Elas ainda não aparecem no site.'}</p>
+      <p>{pack.meta.employer} · {pack.meta.union}. {pack.meta.analysis?.approved ? 'Contrato publicado na página inicial.' : 'Contrato em prévia: funciona neste endereço, mas ainda não aparece na página inicial.'} <a href={`/c/${pack.meta.slug}`}>Abrir o contrato</a>. São {pack.faq.length} respostas, cada uma em inglês, espanhol e português. Cada citação foi conferida automaticamente contra o texto do contrato. {pack.meta.faqPublished ? 'Estas respostas já estão publicadas.' : 'Elas ainda não aparecem no site.'}</p>
+      <h2>Contradições e erros encontrados no contrato ({pack.notes.length})</h2>
+      {pack.notes.map((n) => (<section key={n.id} className="rev"><div className="l" style={{ borderTop: 0, paddingTop: 0, marginTop: 0 }}><b>{n.id} · {n.ids.join(', ')}</b><span>{n.text}</span></div></section>))}
+      <h2>Respostas prontas ({pack.faq.length})</h2>
       {pack.faq.map((f, i) => {
         const cites = resolveCites(pack, f.cites);
         return (

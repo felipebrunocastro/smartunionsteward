@@ -6,7 +6,8 @@ import { resolveCites, moodFor } from '../../../lib/steward.js';
 export async function generateMetadata({ params }) {
   const { slug } = await params;
   const pack = getPack(slug);
-  return pack ? { title: `${pack.meta.employer} · ${pack.meta.union} | Smart Union Steward` } : {};
+  if (!pack) return {};
+  return { title: `${pack.meta.employer} · ${pack.meta.union} | Smart Union Steward`, ...(pack.meta.analysis?.approved ? {} : { robots: { index: false, follow: false } }) };
 }
 
 export default async function Page({ params }) {

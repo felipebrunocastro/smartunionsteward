@@ -1,0 +1,394 @@
+[
+ {
+  "q": "¿Cuál es el plazo para presentar una queja?",
+  "lang": "es",
+  "ids": [
+   "A14.STEP1"
+  ],
+  "has": [
+   "cinco|5"
+  ]
+ },
+ {
+  "q": "¿Cuándo me pagan tiempo y medio?",
+  "lang": "es",
+  "ids": [
+   "A18.S3"
+  ],
+  "has": [
+   "40|cuarenta"
+  ]
+ },
+ {
+  "q": "¿Cuánto paga el Grado 3?",
+  "lang": "es",
+  "ids": [
+   "A19"
+  ],
+  "has": [
+   "16[.,]55"
+  ]
+ },
+ {
+  "q": "¿Cuánto es la prima del segundo turno?",
+  "lang": "es",
+  "ids": [
+   "A19"
+  ],
+  "has": [
+   "1[.,]00|un d[oó]lar|\\$1"
+  ]
+ },
+ {
+  "q": "¿Cuántas semanas de vacaciones después de 10 años?",
+  "lang": "es",
+  "ids": [
+   "A20.S1"
+  ],
+  "has": [
+   "tres|3"
+  ]
+ },
+ {
+  "q": "¿Qué días festivos se pagan?",
+  "lang": "es",
+  "ids": [
+   "A21.S1"
+  ],
+  "has": [
+   "cumplea"
+  ]
+ },
+ {
+  "q": "murió mi abuela, ¿cuántos días me pagan?",
+  "lang": "es",
+  "ids": [
+   "A16.S7"
+  ],
+  "has": [
+   "un|1"
+  ]
+ },
+ {
+  "q": "murió mi papá, ¿cuántos días me pagan?",
+  "lang": "es",
+  "ids": [
+   "A16.S7"
+  ],
+  "has": [
+   "tres|3"
+  ]
+ },
+ {
+  "q": "¿Cuánto tiempo dura una advertencia escrita?",
+  "lang": "es",
+  "ids": [
+   "A7.S7"
+  ],
+  "has": [
+   "doce|12"
+  ]
+ },
+ {
+  "q": "¿Cuántos descansos tengo en el turno?",
+  "lang": "es",
+  "ids": [
+   "A18.S7"
+  ],
+  "has": [
+   "30|treinta"
+  ]
+ },
+ {
+  "q": "me presenté y me mandaron a casa, ¿me pagan?",
+  "lang": "es",
+  "ids": [
+   "A18.S5"
+  ],
+  "has": [
+   "cuatro|4"
+  ]
+ },
+ {
+  "q": "¿Me pueden obligar a trabajar el sábado?",
+  "lang": "es",
+  "ids": [
+   "A18.S6"
+  ],
+  "has": []
+ },
+ {
+  "q": "¿Cuánto pago por el seguro médico?",
+  "lang": "es",
+  "ids": [
+   "A23.S5"
+  ],
+  "has": [
+   "25|veinticinco"
+  ]
+ },
+ {
+  "q": "¿Cuándo empieza mi seguro?",
+  "lang": "es",
+  "ids": [
+   "A23.S1",
+   "EXH"
+  ],
+  "has": [
+   "60|sesenta"
+  ],
+  "status": "conflict"
+ },
+ {
+  "q": "¿El pago de funeral cuenta para el tiempo extra?",
+  "lang": "es",
+  "ids": [
+   "A18.S12",
+   "A18.S4"
+  ],
+  "has": [],
+  "status": "conflict"
+ },
+ {
+  "q": "¿Cuánto dura el período de prueba?",
+  "lang": "es",
+  "ids": [
+   "A13.S3"
+  ],
+  "has": [
+   "90|noventa"
+  ]
+ },
+ {
+  "q": "falté tres días sin avisar, ¿qué pasa?",
+  "lang": "es",
+  "ids": [
+   "A13.S4"
+  ],
+  "has": [
+   "antig"
+  ]
+ },
+ {
+  "q": "¿Tengo que comprar mis botas?",
+  "lang": "es",
+  "ids": [
+   "A26"
+  ],
+  "has": []
+ },
+ {
+  "q": "¿Cuánto es el seguro de vida?",
+  "lang": "es",
+  "ids": [
+   "A23.S7"
+  ],
+  "has": [
+   "100"
+  ]
+ },
+ {
+  "q": "¿Hay match en el 401k?",
+  "lang": "es",
+  "ids": [
+   "EXH"
+  ],
+  "has": [
+   "30"
+  ]
+ },
+ {
+  "q": "¿Cuántos días seguidos me pueden hacer trabajar?",
+  "lang": "es",
+  "ids": [
+   "A18.S10"
+  ],
+  "has": [
+   "14|catorce"
+  ]
+ },
+ {
+  "q": "¿Puedo tomar mi cumpleaños otro día?",
+  "lang": "es",
+  "ids": [
+   "A21.S1"
+  ],
+  "has": [
+   "30|treinta"
+  ]
+ },
+ {
+  "q": "¿Cuándo vence el contrato?",
+  "lang": "es",
+  "ids": [
+   "A27"
+  ],
+  "has": [
+   "2027"
+  ]
+ },
+ {
+  "q": "¿Quién ganó el mundial de 2022?",
+  "lang": "es",
+  "ids": [],
+  "has": [],
+  "status": "not_in_contract"
+ },
+ {
+  "q": "What is the deadline to file a grievance?",
+  "lang": "en",
+  "ids": [
+   "A14.STEP1"
+  ],
+  "has": [
+   "five|5"
+  ]
+ },
+ {
+  "q": "How long do I have to appeal to Step II?",
+  "lang": "en",
+  "ids": [
+   "A14.STEP2"
+  ],
+  "has": [
+   "three|3"
+  ]
+ },
+ {
+  "q": "Is there daily overtime?",
+  "lang": "en",
+  "ids": [
+   "A18.S3"
+  ],
+  "has": [
+   "ten|10"
+  ]
+ },
+ {
+  "q": "How much is short term disability and for how long?",
+  "lang": "en",
+  "ids": [
+   "A23.S6"
+  ],
+  "has": [
+   "60"
+  ]
+ },
+ {
+  "q": "Does the company carry Texas workers' compensation?",
+  "lang": "en",
+  "ids": [
+   "A25"
+  ],
+  "has": []
+ },
+ {
+  "q": "How many temp workers can the company use?",
+  "lang": "en",
+  "ids": [
+   "A11.S7"
+  ],
+  "has": [
+   "five|5"
+  ]
+ },
+ {
+  "q": "How long is the trial period after winning a bid?",
+  "lang": "en",
+  "ids": [
+   "A13.S5"
+  ],
+  "has": [
+   "thirty|30"
+  ]
+ },
+ {
+  "q": "How long do I have to return after a recall notice?",
+  "lang": "en",
+  "ids": [
+   "A13.S2",
+   "A13.S4"
+  ],
+  "has": [
+   "seven|7"
+  ]
+ },
+ {
+  "q": "How many hours of jury duty pay per year?",
+  "lang": "en",
+  "ids": [
+   "A16.S6"
+  ],
+  "has": [
+   "40"
+  ]
+ },
+ {
+  "q": "Is tuition reimbursement available?",
+  "lang": "en",
+  "ids": [
+   "A22"
+  ],
+  "has": [
+   "suspend"
+  ]
+ },
+ {
+  "q": "Who is covered by this contract?",
+  "lang": "en",
+  "ids": [
+   "A3"
+  ],
+  "has": []
+ },
+ {
+  "q": "Quanto paga o Grau 5 em 2026?",
+  "lang": "pt",
+  "ids": [
+   "A19"
+  ],
+  "has": [
+   "19[.,]30|18[.,]80"
+  ]
+ },
+ {
+  "q": "Qual é o prazo para abrir um grievance?",
+  "lang": "pt",
+  "ids": [
+   "A14.STEP1"
+  ],
+  "has": [
+   "cinco|5"
+  ]
+ },
+ {
+  "q": "Quantas horas seguidas podem me fazer trabalhar?",
+  "lang": "pt",
+  "ids": [
+   "A18.S11"
+  ],
+  "has": [
+   "doze|12"
+  ]
+ },
+ {
+  "q": "Posso ter um representante da union na reunião de investigação?",
+  "lang": "pt",
+  "ids": [
+   "A7.S5"
+  ],
+  "has": [
+   "24"
+  ]
+ },
+ {
+  "q": "Quantas semanas de férias com 3 anos?",
+  "lang": "pt",
+  "ids": [
+   "A20.S1"
+  ],
+  "has": [
+   "duas|2"
+  ]
+ }
+]

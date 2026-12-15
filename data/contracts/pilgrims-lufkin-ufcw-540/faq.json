@@ -1,0 +1,640 @@
+[
+ {
+  "id": "wages",
+  "topic": "pay",
+  "q": {
+   "en": "What are the pay rates and raises?",
+   "es": "¿Cuáles son las tarifas de pago y los aumentos?",
+   "pt": "Quais são as taxas de pagamento e os aumentos?"
+  },
+  "a": {
+   "en": "From June 8, 2024: Grade 1 $15.70, Grade 2 $16.05, Grade 3 $16.55, Grade 4 $17.05, Grade 5 $18.80 and Sanitation $17.75 per hour. Each grade goes up $0.25 on June 15, 2025 and another $0.25 on June 14, 2026. These rates are minimums, and after the probationary period everyone is paid at least Grade 1.",
+   "es": "Desde el 8 de junio de 2024: Grado 1 $15.70, Grado 2 $16.05, Grado 3 $16.55, Grado 4 $17.05, Grado 5 $18.80 y Sanidad (Sanitation) $17.75 por hora. Cada grado sube $0.25 el 15 de junio de 2025 y otros $0.25 el 14 de junio de 2026. Estas tarifas son mínimos, y después del período de prueba a todos se les paga al menos Grado 1.",
+   "pt": "Desde 8 de junho de 2024: Grau 1 $15.70, Grau 2 $16.05, Grau 3 $16.55, Grau 4 $17.05, Grau 5 $18.80 e Sanitation $17.75 por hora. Cada grau sobe $0.25 em 15 de junho de 2025 e mais $0.25 em 14 de junho de 2026. Essas taxas são mínimos, e depois da experiência todos recebem pelo menos o Grau 1."
+  },
+  "cites": [
+   {
+    "id": "A19",
+    "quote": "Effective on June 8, 2024 the below pay grade structure shall be increased to"
+   },
+   {
+    "id": "A19",
+    "quote": "Effective June 15, 2025, the job grades listed above shall be increased twenty five"
+   },
+   {
+    "id": "A19",
+    "quote": "Following the probationary period all employees shall be paid at least"
+   }
+  ]
+ },
+ {
+  "id": "second-shift",
+  "topic": "pay",
+  "q": {
+   "en": "Is there extra pay for second shift?",
+   "es": "¿Hay pago extra por el segundo turno?",
+   "pt": "Tem adicional no segundo turno?"
+  },
+  "a": {
+   "en": "Yes. Production employees assigned to the second shift get a premium of $1.00 per hour for all hours worked.",
+   "es": "Sí. Los empleados de producción asignados al segundo turno reciben una prima de $1.00 por hora por todas las horas trabajadas.",
+   "pt": "Sim. Empregados de produção escalados no segundo turno recebem um adicional de $1.00 por hora em todas as horas trabalhadas."
+  },
+  "cites": [
+   {
+    "id": "A19",
+    "quote": "All production employees assigned to the second (2nd) shift shall receive a premium of"
+   }
+  ]
+ },
+ {
+  "id": "payday",
+  "topic": "pay",
+  "q": {
+   "en": "When and how am I paid?",
+   "es": "¿Cuándo y cómo me pagan?",
+   "pt": "Quando e como eu recebo?"
+  },
+  "a": {
+   "en": "Weekly. The pay week runs from 12:01 a.m. Sunday to midnight Saturday, and pay for that week is available the following Friday. The Company can pay by paycheck, cash, direct deposit, pay card or debit card, and you choose your own bank for direct deposit.",
+   "es": "Cada semana. La semana de pago va de las 12:01 a.m. del domingo a la medianoche del sábado, y el pago de esa semana está disponible el viernes siguiente. La Compañía puede pagar con cheque, efectivo, depósito directo, tarjeta de pago o tarjeta de débito, y tú eliges tu banco para el depósito directo.",
+   "pt": "Toda semana. A semana de pagamento vai de 12:01 a.m. de domingo até a meia-noite de sábado, e o pagamento dessa semana fica disponível na sexta-feira seguinte. A Companhia pode pagar com cheque, dinheiro, depósito direto, cartão de pagamento ou cartão de débito, e você escolhe o seu banco para o depósito direto."
+  },
+  "cites": [
+   {
+    "id": "A18.S2",
+    "quote": "Pay for all hours worked during such week shall be available on the following Friday"
+   },
+   {
+    "id": "A11.S6",
+    "quote": "It is understood and agreed that the employees shall be paid on a weekly"
+   }
+  ]
+ },
+ {
+  "id": "overtime",
+  "topic": "hours",
+  "q": {
+   "en": "When do I get overtime pay?",
+   "es": "¿Cuándo me pagan tiempo y medio?",
+   "pt": "Quando recebo hora extra?"
+  },
+  "a": {
+   "en": "Time and one-half for all hours over forty (40) in a work week. You also get time and one-half for hours over ten (10) in one workday, but only if you work all scheduled hours that week; if not, overtime is figured only on hours over forty. You are not paid both daily and weekly overtime for the same hours.",
+   "es": "Tiempo y medio por todas las horas que pasen de cuarenta (40) en la semana. También tiempo y medio por las horas que pasen de diez (10) en un día, pero solo si trabajas todas las horas programadas esa semana; si no, el tiempo extra se calcula solo sobre las horas que pasen de cuarenta. No se paga tiempo extra diario y semanal por las mismas horas.",
+   "pt": "Uma vez e meia por todas as horas acima de quarenta (40) na semana. Também uma vez e meia pelas horas acima de dez (10) no dia, mas só se você trabalhar todas as horas escaladas naquela semana; se não, a hora extra é calculada só sobre as horas acima de quarenta. Não se paga hora extra diária e semanal pelas mesmas horas."
+  },
+  "cites": [
+   {
+    "id": "A18.S3",
+    "quote": "shall be paid for all hours worked in excess of forty (40) in"
+   },
+   {
+    "id": "A18.S3",
+    "quote": "provided however, that the employee works all scheduled hours in the"
+   },
+   {
+    "id": "A18.S4",
+    "quote": "There shall be no pyramiding of overtime"
+   }
+  ]
+ },
+ {
+  "id": "ot-paid-hours",
+  "topic": "hours",
+  "q": {
+   "en": "Do holiday, funeral and jury pay count toward overtime?",
+   "es": "¿El pago de feriado, funeral y jurado cuenta para el tiempo extra?",
+   "pt": "Pagamento de feriado, luto e júri conta para hora extra?"
+  },
+  "a": {
+   "en": "The contract says two things. Section 12 says jury duty, funeral pay and holiday pay count toward hours worked for weekly overtime. Section 4 says hours paid but not worked do not count, and names only paid holidays and jury duty as counted. So holidays and jury duty count under both; for funeral pay the two sections do not match.",
+   "es": "El contrato dice dos cosas. La Sección 12 dice que el servicio de jurado, el pago de funeral y el pago de feriado cuentan como horas trabajadas para el tiempo extra semanal. La Sección 4 dice que las horas pagadas pero no trabajadas no cuentan, y solo nombra los feriados pagados y el servicio de jurado como contados. Así que feriados y jurado cuentan según las dos; para el pago de funeral las dos secciones no coinciden.",
+   "pt": "O contrato diz duas coisas. A Seção 12 diz que júri, pagamento de luto e pagamento de feriado contam como horas trabalhadas para a hora extra semanal. A Seção 4 diz que horas pagas mas não trabalhadas não contam, e só cita feriado pago e júri como contados. Então feriado e júri contam pelas duas; para o pagamento de luto as duas seções não batem."
+  },
+  "cites": [
+   {
+    "id": "A18.S12",
+    "quote": "jury duty, funeral pay and holiday pay will count toward"
+   },
+   {
+    "id": "A18.S4",
+    "quote": "Hours paid but not worked shall not count as time worked in the"
+   }
+  ],
+  "conflict": true
+ },
+ {
+  "id": "breaks",
+  "topic": "hours",
+  "q": {
+   "en": "What breaks do I get?",
+   "es": "¿Qué descansos me tocan?",
+   "pt": "Quais intervalos eu tenho?"
+  },
+  "a": {
+   "en": "Two (2) thirty (30) minute unpaid breaks during each shift, or one if the shift is less than six (6) hours. If you work more than ten (10) consecutive hours you get an additional ten (10) minute break, and another every two and a half hours until the shift ends.",
+   "es": "Dos (2) descansos de treinta (30) minutos sin pago en cada turno, o uno si el turno es de menos de seis (6) horas. Si trabajas más de diez (10) horas consecutivas te toca un descanso adicional de diez (10) minutos, y otro cada dos horas y media hasta que termine el turno.",
+   "pt": "Dois (2) intervalos de trinta (30) minutos não pagos em cada turno, ou um se o turno tiver menos de seis (6) horas. Se você trabalhar mais de dez (10) horas seguidas tem direito a mais um intervalo de dez (10) minutos, e outro a cada duas horas e meia até o turno acabar."
+  },
+  "cites": [
+   {
+    "id": "A18.S7",
+    "quote": "The Company shall have two (2) thirty (30) minute unpaid breaks during each shift"
+   },
+   {
+    "id": "A18.S7",
+    "quote": "that employee shall be entitled to an additional ten (10) minute break"
+   }
+  ]
+ },
+ {
+  "id": "report-pay",
+  "topic": "hours",
+  "q": {
+   "en": "What if I show up and there is no work?",
+   "es": "¿Qué pasa si me presento y no hay trabajo?",
+   "pt": "E se eu chegar e não tiver trabalho?"
+  },
+  "a": {
+   "en": "If you report at the start of a scheduled shift and were not given notice of a schedule change, you get a minimum of four (4) hours of work or pay.",
+   "es": "Si te presentas al inicio de un turno programado y no te avisaron de un cambio de horario, te corresponden como mínimo cuatro (4) horas de trabajo o de pago.",
+   "pt": "Se você se apresenta no começo de um turno escalado e não foi avisado de mudança de escala, tem direito a no mínimo quatro (4) horas de trabalho ou de pagamento."
+  },
+  "cites": [
+   {
+    "id": "A18.S5",
+    "quote": "shall be given a minimum of four (4) hours work or pay in lieu thereof"
+   }
+  ]
+ },
+ {
+  "id": "weekend-work",
+  "topic": "hours",
+  "q": {
+   "en": "Can they make me work Saturday or Sunday?",
+   "es": "¿Me pueden obligar a trabajar sábado o domingo?",
+   "pt": "Podem me obrigar a trabalhar sábado ou domingo?"
+  },
+  "a": {
+   "en": "Yes. When business necessity requires, the Company can require work on Saturday or Sunday or the sixth and seventh days of the week. It will try to post the weekend schedule by 11:30 a.m. on Friday. No one is required to work more than fourteen (14) consecutive days without a scheduled day off, unless they volunteer.",
+   "es": "Sí. Cuando el negocio lo requiere, la Compañía puede exigir trabajo el sábado o domingo, o el sexto y séptimo día de la semana. Intentará publicar el horario del fin de semana antes de las 11:30 a.m. del viernes. Nadie está obligado a trabajar más de catorce (14) días consecutivos sin un día libre programado, salvo que sea voluntario.",
+   "pt": "Sim. Quando o negócio exige, a Companhia pode exigir trabalho no sábado ou domingo, ou no sexto e sétimo dia da semana. Ela vai tentar publicar a escala do fim de semana até 11:30 a.m. de sexta-feira. Ninguém é obrigado a trabalhar mais de catorze (14) dias seguidos sem um dia de folga marcado, a não ser que seja voluntário."
+  },
+  "cites": [
+   {
+    "id": "A18.S6",
+    "quote": "to require any of its employees to work on Saturday or Sunday"
+   },
+   {
+    "id": "A18.S10",
+    "quote": "No employee shall be required to work more than fourteen (14) consecutive days without a scheduled day off"
+   }
+  ]
+ },
+ {
+  "id": "max-hours",
+  "topic": "hours",
+  "q": {
+   "en": "How many hours in a row can they make me work?",
+   "es": "¿Cuántas horas seguidas me pueden hacer trabajar?",
+   "pt": "Quantas horas seguidas podem me fazer trabalhar?"
+  },
+  "a": {
+   "en": "Not more than twelve (12) consecutive hours, unless it is due to operational necessities or unexpected issues that affect production. Beyond twelve hours, work is voluntary.",
+   "es": "No más de doce (12) horas consecutivas, salvo por necesidades operativas o problemas inesperados que afecten la producción. Más allá de doce horas, el trabajo es voluntario.",
+   "pt": "Não mais que doze (12) horas seguidas, a não ser por necessidade operacional ou problemas inesperados que afetem a produção. Acima de doze horas, o trabalho é voluntário."
+  },
+  "cites": [
+   {
+    "id": "A18.S11",
+    "quote": "shall be permitted on a voluntary basis"
+   }
+  ]
+ },
+ {
+  "id": "vacation",
+  "topic": "timeoff",
+  "q": {
+   "en": "How many weeks of vacation do I get?",
+   "es": "¿Cuántas semanas de vacaciones me tocan?",
+   "pt": "Quantas semanas de férias eu tenho?"
+  },
+  "a": {
+   "en": "One (1) week after one year of continuous service, two (2) weeks after three years, three (3) weeks after nine years and four (4) weeks after 20 years. Continuous service means you worked in at least forty-four (44) of the fifty-two (52) weeks before your anniversary date. Vacation is taken in the following year and cannot be carried over.",
+   "es": "Una (1) semana después de un año de servicio continuo, dos (2) semanas después de tres años, tres (3) semanas después de nueve años y cuatro (4) semanas después de 20 años. Servicio continuo significa que trabajaste en al menos cuarenta y cuatro (44) de las cincuenta y dos (52) semanas antes de tu aniversario. Las vacaciones se toman en el año siguiente y no se pueden acumular.",
+   "pt": "Uma (1) semana depois de um ano de serviço contínuo, duas (2) semanas depois de três anos, três (3) semanas depois de nove anos e quatro (4) semanas depois de 20 anos. Serviço contínuo quer dizer que você trabalhou em pelo menos quarenta e quatro (44) das cinquenta e duas (52) semanas antes do seu aniversário de contratação. As férias são tiradas no ano seguinte e não acumulam."
+  },
+  "cites": [
+   {
+    "id": "A20.S1",
+    "quote": "shall be entitled to one (1) week of vacation with pay"
+   },
+   {
+    "id": "A20.S1",
+    "quote": "shall be entitled to three (3) weeks of vacation with pay"
+   },
+   {
+    "id": "A20.S2",
+    "quote": "has performed work during each of the forty-four (44) weeks"
+   }
+  ]
+ },
+ {
+  "id": "holidays",
+  "topic": "timeoff",
+  "q": {
+   "en": "Which holidays are paid?",
+   "es": "¿Qué días festivos se pagan?",
+   "pt": "Quais feriados são pagos?"
+  },
+  "a": {
+   "en": "Eight: Fourth of July, Labor Day, Christmas Day, your birthday, Thanksgiving Day, Memorial Day, New Year's Day and Dr. Martin Luther King Jr.'s Birthday. To be paid you must have been on the payroll at least thirty (30) days before the holiday and be present on the scheduled work day before and the scheduled work day after it, unless excused in writing.",
+   "es": "Ocho: 4 de julio, Labor Day, Navidad, tu cumpleaños, Thanksgiving, Memorial Day, Año Nuevo y el natalicio del Dr. Martin Luther King Jr. Para cobrar debes haber estado en nómina al menos treinta (30) días antes del feriado y presentarte el día de trabajo programado anterior y el posterior, salvo permiso por escrito.",
+   "pt": "Oito: 4 de julho, Labor Day, Natal, o seu aniversário, Thanksgiving, Memorial Day, Ano Novo e o aniversário do Dr. Martin Luther King Jr. Para receber você precisa estar na folha há pelo menos trinta (30) dias antes do feriado e comparecer no dia de trabalho escalado anterior e no seguinte, salvo dispensa por escrito."
+  },
+  "cites": [
+   {
+    "id": "A21.S1",
+    "quote": "The following holidays shall be observed by the Company"
+   },
+   {
+    "id": "A21.S2",
+    "quote": "the employee must have been on the payroll at least thirty (30) days prior to the holiday"
+   }
+  ]
+ },
+ {
+  "id": "birthday",
+  "topic": "timeoff",
+  "q": {
+   "en": "Can I take my birthday holiday on another day?",
+   "es": "¿Puedo tomar el feriado de cumpleaños otro día?",
+   "pt": "Posso tirar o feriado de aniversário em outro dia?"
+  },
+  "a": {
+   "en": "Yes. You can take it on your birthday or during the 30 calendar days after it, if you notify the Company in writing at least 48 hours before your birthday, request the other date in writing at least 48 hours ahead, and your supervisor approves. You can always take your actual birthday.",
+   "es": "Sí. Puedes tomarlo en tu cumpleaños o durante los 30 días calendario siguientes, si avisas a la Compañía por escrito al menos 48 horas antes de tu cumpleaños, pides la otra fecha por escrito con al menos 48 horas de anticipación y tu supervisor lo aprueba. Siempre puedes tomar el día de tu cumpleaños.",
+   "pt": "Sim. Você pode tirar no seu aniversário ou nos 30 dias corridos seguintes, se avisar a Companhia por escrito pelo menos 48 horas antes do aniversário, pedir a outra data por escrito com pelo menos 48 horas de antecedência e o supervisor aprovar. Você sempre pode tirar o próprio dia do aniversário."
+  },
+  "cites": [
+   {
+    "id": "A21.S1",
+    "quote": "The birthday holiday may be taken on the employee’s birthday or during the 30 calendar"
+   }
+  ]
+ },
+ {
+  "id": "funeral",
+  "topic": "leave",
+  "q": {
+   "en": "How many paid days for a death in the family?",
+   "es": "¿Cuántos días pagados por fallecimiento de un familiar?",
+   "pt": "Quantos dias pagos por morte na família?"
+  },
+  "a": {
+   "en": "After the probationary period, a full-time employee gets three (3) days of pay for a death in the immediate family (spouse, parents, children, brother, sister and step-relatives), on consecutive regular work days between the day of death and the day after the burial. For a grandparent, grandchild, brother-in-law, sister-in-law, mother-in-law or father-in-law it is one (1) day of pay. Documentation is required.",
+   "es": "Después del período de prueba, un empleado de tiempo completo recibe tres (3) días de pago por una muerte en la familia inmediata (cónyuge, padres, hijos, hermano, hermana y familiares por afinidad de segundo matrimonio), en días de trabajo regulares consecutivos entre el día de la muerte y el día siguiente al entierro. Por abuelo, nieto, cuñado, cuñada, suegra o suegro es un (1) día de pago. Se requiere documentación.",
+   "pt": "Depois da experiência, um empregado full-time recebe três (3) dias de pagamento por morte na família imediata (cônjuge, pais, filhos, irmão, irmã, padrasto, madrasta, enteados e meio-irmãos), em dias de trabalho regulares seguidos entre o dia da morte e o dia seguinte ao enterro. Por avô ou avó, neto, cunhado, cunhada, sogra ou sogro é um (1) dia de pagamento. É exigida documentação."
+  },
+  "cites": [
+   {
+    "id": "A16.S7",
+    "quote": "will receive three (3) days pay so long as days"
+   },
+   {
+    "id": "A16.S7",
+    "quote": "receive one (1) days pay if absent between the day of death and the day following the"
+   }
+  ]
+ },
+ {
+  "id": "medical-leave",
+  "topic": "leave",
+  "q": {
+   "en": "Can I take leave if I am sick or injured?",
+   "es": "¿Puedo tomar licencia si estoy enfermo o lesionado?",
+   "pt": "Posso tirar licença se estiver doente ou machucado?"
+  },
+  "a": {
+   "en": "Yes. After the probationary period, an employee who cannot work because of illness or injury, including pregnancy, is entitled to medical leave with documentation from a physician, for up to one (1) year. Seniority is protected during an approved leave of absence.",
+   "es": "Sí. Después del período de prueba, un empleado que no puede trabajar por enfermedad o lesión, incluido el embarazo, tiene derecho a licencia médica con documentación de un médico, hasta por un (1) año. La antigüedad se protege durante un permiso aprobado.",
+   "pt": "Sim. Depois da experiência, um empregado que não pode trabalhar por doença ou lesão, incluindo gravidez, tem direito a licença médica com documentação de um médico, por até um (1) ano. A antiguidade fica protegida durante uma licença aprovada."
+  },
+  "cites": [
+   {
+    "id": "A16.S4",
+    "quote": "shall be entitled to a medical leave with proper medical documentation from"
+   },
+   {
+    "id": "A16.S2",
+    "quote": "except for medical leave which shall be one (1) year for all employees who have completed their"
+   }
+  ]
+ },
+ {
+  "id": "health-cost",
+  "topic": "benefits",
+  "q": {
+   "en": "How much do I pay for health insurance?",
+   "es": "¿Cuánto pago por el seguro médico?",
+   "pt": "Quanto eu pago pelo plano de saúde?"
+  },
+  "a": {
+   "en": "Employees who enroll in the Pilgrim's Pride Standard Plan(s) pay twenty-five percent (25%) of the total cost and the Company pays seventy-five percent (75%), for the duration of the contract. Dental and vision are 100% employee paid.",
+   "es": "Los empleados que se inscriben en el Pilgrim's Pride Standard Plan pagan el veinticinco por ciento (25%) del costo total y la Compañía paga el setenta y cinco por ciento (75%), durante todo el contrato. Dental y visión son 100% pagados por el empleado.",
+   "pt": "Quem se inscreve no Pilgrim's Pride Standard Plan paga vinte e cinco por cento (25%) do custo total e a Companhia paga setenta e cinco por cento (75%), durante todo o contrato. Dental e visão são 100% pagos pelo empregado."
+  },
+  "cites": [
+   {
+    "id": "A23.S5",
+    "quote": "will contribute twenty-five percent (25%) of the total cost for the"
+   },
+   {
+    "id": "A23.S1",
+    "quote": "employee paid dental and vision coverage"
+   }
+  ]
+ },
+ {
+  "id": "health-start",
+  "topic": "benefits",
+  "q": {
+   "en": "When does my insurance start?",
+   "es": "¿Cuándo empieza mi seguro?",
+   "pt": "Quando começa o meu plano de saúde?"
+  },
+  "a": {
+   "en": "The contract gives two answers. Article 23 says you are eligible on the sixtieth (60th) day of employment from your most recent hire date. The Benefit Exhibit says enrollment is the 1st of the month following 60 days. Ask Human Resources or your steward which date applies to you.",
+   "es": "El contrato da dos respuestas. El Artículo 23 dice que eres elegible el día sesenta (60) de empleo desde tu fecha de contratación más reciente. El Anexo de Beneficios dice que la inscripción es el día 1 del mes siguiente a los 60 días. Pregunta a Recursos Humanos o a tu delegado qué fecha te aplica.",
+   "pt": "O contrato dá duas respostas. O Artigo 23 diz que você é elegível no sexagésimo (60º) dia de emprego a partir da sua contratação mais recente. O Anexo de Benefícios diz que a inscrição é no dia 1º do mês seguinte aos 60 dias. Pergunte ao RH ou ao seu steward qual data vale para você."
+  },
+  "cites": [
+   {
+    "id": "A23.S1",
+    "quote": "on the sixtieth (60th) day of employment from their most recent hire date"
+   },
+   {
+    "id": "EXH",
+    "quote": "Medical 1st of the month 25% EE"
+   }
+  ],
+  "conflict": true
+ },
+ {
+  "id": "std",
+  "topic": "benefits",
+  "q": {
+   "en": "Is there short term disability pay?",
+   "es": "¿Hay pago por incapacidad de corto plazo?",
+   "pt": "Tem pagamento por incapacidade de curto prazo?"
+  },
+  "a": {
+   "en": "Yes, after one year of service, if you are on medical leave or occupational injury leave and enrolled in a medical plan. The benefit is 60%: up to 13 weeks with 1 to 2 years of service and up to 26 weeks with 2 or more years. For an injury it starts on day 1; for an illness, after 7 days, and you may use vacation days for those 7 days.",
+   "es": "Sí, después de un año de servicio, si estás en licencia médica o por lesión de trabajo y estás inscrito en un plan médico. El beneficio es 60%: hasta 13 semanas con 1 a 2 años de servicio y hasta 26 semanas con 2 años o más. Por lesión empieza el día 1; por enfermedad, después de 7 días, y puedes usar días de vacaciones para esos 7 días.",
+   "pt": "Sim, depois de um ano de serviço, se você está em licença médica ou por lesão de trabalho e inscrito em um plano médico. O benefício é de 60%: até 13 semanas com 1 a 2 anos de serviço e até 26 semanas com 2 anos ou mais. Por lesão começa no dia 1; por doença, depois de 7 dias, e você pode usar dias de férias nesses 7 dias."
+  },
+  "cites": [
+   {
+    "id": "A23.S6",
+    "quote": "The Company will provide short term disability pay under the Company’s short"
+   },
+   {
+    "id": "A23.S6",
+    "quote": "An eligible employees may elect to use vacation days in order to receive pay during the 7"
+   }
+  ]
+ },
+ {
+  "id": "work-injury",
+  "topic": "benefits",
+  "q": {
+   "en": "What covers me if I am hurt at work?",
+   "es": "¿Qué me cubre si me lesiono en el trabajo?",
+   "pt": "O que me cobre se eu me machucar no trabalho?"
+  },
+  "a": {
+   "en": "The Company is not a subscriber to the Texas Workers' Compensation system. Bargaining unit employees are covered by the Pilgrim's Pride Corporation Employee Protection Plan for Texas employees. The Company can change that plan on its own, and matters under it are not subject to the grievance and arbitration procedure.",
+   "es": "La Compañía no está suscrita al sistema de Compensación de Trabajadores de Texas. Los empleados de la unidad están cubiertos por el Employee Protection Plan de Pilgrim's Pride para empleados de Texas. La Compañía puede cambiar ese plan por su cuenta, y los asuntos de ese plan no están sujetos al procedimiento de quejas y arbitraje.",
+   "pt": "A Companhia não é inscrita no sistema de Workers' Compensation do Texas. Os empregados da unidade são cobertos pelo Employee Protection Plan da Pilgrim's Pride para empregados do Texas. A Companhia pode mudar esse plano por conta própria, e os assuntos desse plano não passam pelo procedimento de grievance e arbitragem."
+  },
+  "cites": [
+   {
+    "id": "A25",
+    "quote": "The Company is not a subscriber to the State of Texas Worker’s Compensation"
+   },
+   {
+    "id": "A25",
+    "quote": "are not subject to the grievance/arbitration procedures of this contract"
+   }
+  ]
+ },
+ {
+  "id": "grievance-deadline",
+  "topic": "discipline",
+  "q": {
+   "en": "What is the deadline to file a grievance?",
+   "es": "¿Cuál es el plazo para presentar una queja (grievance)?",
+   "pt": "Qual é o prazo para abrir um grievance?"
+  },
+  "a": {
+   "en": "The grievance must be presented in writing to the Company within five (5) days of the event. The contract does not say whether these are calendar or working days, so do not wait. If the Company or the Union misses a time limit, that party forfeits its position in the grievance.",
+   "es": "La queja debe presentarse por escrito a la Compañía dentro de cinco (5) días del hecho. El contrato no dice si son días calendario o hábiles, así que no esperes. Si la Compañía o la Unión no cumple un plazo, esa parte pierde su posición en la queja.",
+   "pt": "O grievance tem que ser apresentado por escrito à Companhia em até cinco (5) dias do ocorrido. O contrato não diz se são dias corridos ou úteis, então não espere. Se a Companhia ou a Union perder um prazo, essa parte perde a sua posição no grievance."
+  },
+  "cites": [
+   {
+    "id": "A14.STEP1",
+    "quote": "The grievance shall be presented in writing to the Company within five (5) days of"
+   },
+   {
+    "id": "A14.D",
+    "quote": "shall constitute a forfeiture of the failing party's position in the grievance"
+   }
+  ]
+ },
+ {
+  "id": "termination-grievance",
+  "topic": "discipline",
+  "q": {
+   "en": "I was suspended or fired. How is that grievance handled?",
+   "es": "Me suspendieron o despidieron. ¿Cómo se maneja esa queja?",
+   "pt": "Fui suspenso ou demitido. Como fica o grievance?"
+  },
+  "a": {
+   "en": "For a suspension or a termination, the Union may present the grievance directly to Step III. The Company can still send it back to Step I to go through all the steps. Discipline and discharge must be for just cause.",
+   "es": "En una suspensión o un despido, la Unión puede presentar la queja directamente en el Paso III. La Compañía aún puede devolverla al Paso I para que pase por todos los pasos. La disciplina y el despido deben ser por causa justa.",
+   "pt": "Em suspensão ou demissão, a Union pode apresentar o grievance direto no Passo III. A Companhia ainda pode devolver para o Passo I para passar por todos os passos. Disciplina e demissão têm que ser por justa causa."
+  },
+  "cites": [
+   {
+    "id": "A14.G",
+    "quote": "the Union may present the grievance directly to Step III"
+   },
+   {
+    "id": "A4",
+    "quote": "to discipline and discharge employees for just cause"
+   }
+  ]
+ },
+ {
+  "id": "warnings",
+  "topic": "discipline",
+  "q": {
+   "en": "How long does a written warning count against me?",
+   "es": "¿Cuánto tiempo cuenta una advertencia escrita en mi contra?",
+   "pt": "Por quanto tempo uma advertência escrita conta contra mim?"
+  },
+  "a": {
+   "en": "Written warning notices cannot be used for progressive discipline after twelve (12) months from the date they were issued. Any discipline is to be given in the presence of a Union Steward if you ask for one, with a copy to you and to the Union.",
+   "es": "Las advertencias escritas no pueden usarse para disciplina progresiva después de doce (12) meses desde la fecha en que se dieron. Toda disciplina debe darse en presencia de un delegado de la Unión si lo pides, con copia para ti y para la Unión.",
+   "pt": "Advertências escritas não podem ser usadas para disciplina progressiva depois de doze (12) meses da data em que foram dadas. Toda disciplina deve ser dada na presença de um steward da Union, se você pedir, com cópia para você e para a Union."
+  },
+  "cites": [
+   {
+    "id": "A7.S7",
+    "quote": "Written warning notices shall not be referred to for the purpose of progressive"
+   },
+   {
+    "id": "A7.S7",
+    "quote": "shall be in the presence of a Union Steward (if requested)"
+   }
+  ]
+ },
+ {
+  "id": "union-rep",
+  "topic": "discipline",
+  "q": {
+   "en": "Can I have a union representative in an investigation meeting?",
+   "es": "¿Puedo tener un representante de la Unión en una entrevista de investigación?",
+   "pt": "Posso ter um representante da Union em uma reunião de investigação?"
+  },
+  "a": {
+   "en": "Yes. If you ask for a Local 540 representative as a witness in an investigatory interview that may lead to discipline, the representative is allowed in. It is your responsibility to contact the representative, and the Company will not delay the meeting more than 24 hours from when you asked. The Company can still take immediate disciplinary action or decide not to interview you.",
+   "es": "Sí. Si pides un representante del Local 540 como testigo en una entrevista de investigación que pueda llevar a disciplina, se le permite entrar. Es tu responsabilidad contactar al representante, y la Compañía no retrasará la reunión más de 24 horas desde que lo pediste. La Compañía aún puede tomar una medida disciplinaria inmediata o decidir no entrevistarte.",
+   "pt": "Sim. Se você pedir um representante do Local 540 como testemunha em uma entrevista de investigação que possa levar a disciplina, ele pode entrar. É sua responsabilidade contatar o representante, e a Companhia não vai atrasar a reunião mais de 24 horas depois do seu pedido. A Companhia ainda pode aplicar disciplina imediata ou decidir não entrevistar você."
+  },
+  "cites": [
+   {
+    "id": "A7.S5",
+    "quote": "shall be permitted to enter the Company’s premises to"
+   },
+   {
+    "id": "A7.S5",
+    "quote": "more than 24 hours from when the employee asked for the Local 540 Union"
+   }
+  ]
+ },
+ {
+  "id": "probation",
+  "topic": "job",
+  "q": {
+   "en": "How long is the probationary period?",
+   "es": "¿Cuánto dura el período de prueba?",
+   "pt": "Quanto tempo dura a experiência?"
+  },
+  "a": {
+   "en": "The first ninety (90) days of service. During that time the Company can dismiss you at its discretion and the Union has no recourse. After you complete it, your seniority counts from your first day of employment.",
+   "es": "Los primeros noventa (90) días de servicio. En ese tiempo la Compañía puede despedirte a su discreción y la Unión no tiene recurso. Cuando lo completas, tu antigüedad cuenta desde tu primer día de empleo.",
+   "pt": "Os primeiros noventa (90) dias de serviço. Nesse período a Companhia pode demitir você a critério dela e a Union não tem recurso. Depois que você completa, a sua antiguidade conta desde o primeiro dia de emprego."
+  },
+  "cites": [
+   {
+    "id": "A13.S3",
+    "quote": "All new employees shall be considered as probationary employees for their first"
+   }
+  ]
+ },
+ {
+  "id": "lose-seniority",
+  "topic": "job",
+  "q": {
+   "en": "How can I lose my seniority?",
+   "es": "¿Cómo puedo perder mi antigüedad?",
+   "pt": "Como eu posso perder a minha antiguidade?"
+  },
+  "a": {
+   "en": "You lose seniority and all rights under the Agreement if you quit, are dismissed for just cause, do not return within seven (7) days of a recall notice, are on layoff for 365 days or more, are absent three (3) consecutive days without a reasonable excuse, or take a supervision or management job outside the unit for more than six (6) months.",
+   "es": "Pierdes la antigüedad y todos los derechos del Convenio si renuncias, te despiden por causa justa, no regresas dentro de siete (7) días de un aviso de reintegro, estás en layoff 365 días o más, faltas tres (3) días consecutivos sin una excusa razonable, o tomas un puesto de supervisión o gerencia fuera de la unidad por más de seis (6) meses.",
+   "pt": "Você perde a antiguidade e todos os direitos do Acordo se pedir demissão, for demitido por justa causa, não voltar em até sete (7) dias de um aviso de recall, ficar em layoff por 365 dias ou mais, faltar três (3) dias seguidos sem desculpa razoável, ou assumir um cargo de supervisão ou gerência fora da unidade por mais de seis (6) meses."
+  },
+  "cites": [
+   {
+    "id": "A13.S4",
+    "quote": "an employee is absent from work three (3) consecutive days without a"
+   },
+   {
+    "id": "A13.S4",
+    "quote": "an employee is absent from the payroll due to layoff continuously for 365"
+   }
+  ]
+ },
+ {
+  "id": "job-bid",
+  "topic": "job",
+  "q": {
+   "en": "How does job bidding work?",
+   "es": "¿Cómo funciona la puja (bid) de puestos?",
+   "pt": "Como funciona o bid de vagas?"
+  },
+  "a": {
+   "en": "Premium job vacancies are posted for three (3) days. After you complete the new hire probationary period you can bid, and the bidder with the highest plant seniority gets the job if qualified or able to learn it in a reasonable time. There is a trial period of up to thirty (30) working days. After a lateral or downward bid you cannot successfully bid again for six (6) months.",
+   "es": "Las vacantes de puestos con prima se publican por tres (3) días. Después de completar el período de prueba puedes pujar, y gana quien tenga la mayor antigüedad de planta si está calificado o puede aprender el puesto en un tiempo razonable. Hay un período de prueba en el puesto de hasta treinta (30) días hábiles. Después de una puja lateral o hacia abajo no puedes ganar otra por seis (6) meses.",
+   "pt": "As vagas de funções com adicional ficam publicadas por três (3) dias. Depois de completar a experiência de novo contratado você pode dar bid, e ganha quem tem a maior antiguidade de planta, se for qualificado ou puder aprender a função em tempo razoável. Há um período de teste de até trinta (30) dias úteis. Depois de um bid lateral ou para baixo você não pode ganhar outro por seis (6) meses."
+  },
+  "cites": [
+   {
+    "id": "A13.S5",
+    "quote": "shall be posted for a period of three (3) days for bid by employees working in the plant"
+   },
+   {
+    "id": "A13.S5",
+    "quote": "Employees who successfully bid downward may not bid again for six (6) months"
+   }
+  ]
+ },
+ {
+  "id": "boots",
+  "topic": "job",
+  "q": {
+   "en": "Do I have to pay for my boots and gear?",
+   "es": "¿Tengo que pagar mis botas y equipo?",
+   "pt": "Eu tenho que pagar pelas botas e pelo equipamento?"
+  },
+  "a": {
+   "en": "New hires and rehires get the first issue of needed work apparel at no cost, such as hair net, gloves, apron, smock, hearing protection, sleeves, safety glasses and bump cap, depending on the work area. Rubber boots are the employee's responsibility and are sold at the Company's cost. The Company furnishes the safety and personal protective equipment it requires, and can charge you for items lost or maliciously damaged.",
+   "es": "Los nuevos y recontratados reciben sin costo la primera entrega de ropa de trabajo necesaria, como red para el cabello, guantes, delantal, bata, protección auditiva, mangas, lentes de seguridad y casco ligero, según el área. Las botas de hule son responsabilidad del empleado y se venden al costo de la Compañía. La Compañía entrega el equipo de seguridad y protección personal que exige, y puede cobrarte lo que pierdas o dañes con malicia.",
+   "pt": "Novos e recontratados recebem sem custo a primeira entrega da roupa de trabalho necessária, como touca, luvas, avental, jaleco, protetor auricular, mangas, óculos de segurança e capacete leve, conforme a área. As botas de borracha são responsabilidade do empregado e são vendidas a preço de custo da Companhia. A Companhia fornece o equipamento de segurança e proteção individual que exige, e pode cobrar o que você perder ou estragar de propósito."
+  },
+  "cites": [
+   {
+    "id": "A26",
+    "quote": "All employees will be responsible for the purchase of rubber boots"
+   },
+   {
+    "id": "A8",
+    "quote": "The Company will furnish, at its expense, all safety and personal protective equipment"
+   }
+  ]
+ },
+ {
+  "id": "contract-end",
+  "topic": "job",
+  "q": {
+   "en": "When does the contract end?",
+   "es": "¿Cuándo vence el contrato?",
+   "pt": "Quando o contrato vence?"
+  },
+  "a": {
+   "en": "It took effect on June 8, 2024 and stays in force until midnight June 8, 2027.",
+   "es": "Entró en vigor el 8 de junio de 2024 y sigue vigente hasta la medianoche del 8 de junio de 2027.",
+   "pt": "Entrou em vigor em 8 de junho de 2024 e vale até a meia-noite de 8 de junho de 2027."
+  },
+  "cites": [
+   {
+    "id": "A27",
+    "quote": "shall continue in full force and effect until midnight June 8, 2027"
+   }
+  ]
+ }
+]

@@ -1,0 +1,1014 @@
+{
+ "wages": {
+  "effective": [
+   "2023-07-01",
+   "2024-07-01",
+   "2025-07-01",
+   "2026-07-01"
+  ],
+  "rows": [
+   {
+    "dept": "LS02",
+    "deptName": "Liquor Store Clerk 1 / Intermittent Liquor Store Clerk",
+    "job": "Level A",
+    "rates": [
+     16.67,
+     17.0,
+     17.38,
+     17.73
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS02",
+    "deptName": "Liquor Store Clerk 1 / Intermittent Liquor Store Clerk",
+    "job": "Level B",
+    "rates": [
+     17.04,
+     17.38,
+     17.77,
+     18.13
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS02",
+    "deptName": "Liquor Store Clerk 1 / Intermittent Liquor Store Clerk",
+    "job": "Level C",
+    "rates": [
+     17.49,
+     17.84,
+     18.24,
+     18.6
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS02",
+    "deptName": "Liquor Store Clerk 1 / Intermittent Liquor Store Clerk",
+    "job": "Level D",
+    "rates": [
+     18.06,
+     18.42,
+     18.83,
+     19.21
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS02",
+    "deptName": "Liquor Store Clerk 1 / Intermittent Liquor Store Clerk",
+    "job": "Level E",
+    "rates": [
+     18.47,
+     18.84,
+     19.26,
+     19.65
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS02",
+    "deptName": "Liquor Store Clerk 1 / Intermittent Liquor Store Clerk",
+    "job": "Level F",
+    "rates": [
+     18.96,
+     19.34,
+     19.78,
+     20.18
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS02",
+    "deptName": "Liquor Store Clerk 1 / Intermittent Liquor Store Clerk",
+    "job": "Level G",
+    "rates": [
+     19.46,
+     19.85,
+     20.3,
+     20.71
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS02",
+    "deptName": "Liquor Store Clerk 1 / Intermittent Liquor Store Clerk",
+    "job": "Level H",
+    "rates": [
+     19.9,
+     20.3,
+     20.76,
+     21.18
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS02",
+    "deptName": "Liquor Store Clerk 1 / Intermittent Liquor Store Clerk",
+    "job": "Level I",
+    "rates": [
+     20.46,
+     20.87,
+     21.34,
+     21.77
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS02",
+    "deptName": "Liquor Store Clerk 1 / Intermittent Liquor Store Clerk",
+    "job": "Level J",
+    "rates": [
+     20.93,
+     21.35,
+     21.83,
+     22.27
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS02",
+    "deptName": "Liquor Store Clerk 1 / Intermittent Liquor Store Clerk",
+    "job": "Level K",
+    "rates": [
+     21.56,
+     21.99,
+     22.48,
+     22.93
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS02",
+    "deptName": "Liquor Store Clerk 1 / Intermittent Liquor Store Clerk",
+    "job": "Level L",
+    "rates": [
+     22.14,
+     22.58,
+     23.09,
+     23.55
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS02",
+    "deptName": "Liquor Store Clerk 1 / Intermittent Liquor Store Clerk",
+    "job": "Level M",
+    "rates": [
+     22.7,
+     23.15,
+     23.67,
+     24.14
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS02",
+    "deptName": "Liquor Store Clerk 1 / Intermittent Liquor Store Clerk",
+    "job": "Level N",
+    "rates": [
+     23.31,
+     23.78,
+     24.32,
+     24.81
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS02",
+    "deptName": "Liquor Store Clerk 1 / Intermittent Liquor Store Clerk",
+    "job": "Level O",
+    "rates": [
+     23.93,
+     24.41,
+     24.96,
+     25.46
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS02",
+    "deptName": "Liquor Store Clerk 1 / Intermittent Liquor Store Clerk",
+    "job": "Level P",
+    "rates": [
+     24.74,
+     25.23,
+     25.8,
+     26.32
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS02",
+    "deptName": "Liquor Store Clerk 1 / Intermittent Liquor Store Clerk",
+    "job": "Level Q",
+    "rates": [
+     25.4,
+     25.91,
+     26.49,
+     27.02
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS07",
+    "deptName": "Liquor Store Clerk 2",
+    "job": "Level A",
+    "rates": [
+     19.0,
+     19.38,
+     19.82,
+     20.22
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS07",
+    "deptName": "Liquor Store Clerk 2",
+    "job": "Level B",
+    "rates": [
+     19.46,
+     19.85,
+     20.3,
+     20.71
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS07",
+    "deptName": "Liquor Store Clerk 2",
+    "job": "Level C",
+    "rates": [
+     19.9,
+     20.3,
+     20.76,
+     21.18
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS07",
+    "deptName": "Liquor Store Clerk 2",
+    "job": "Level D",
+    "rates": [
+     20.53,
+     20.94,
+     21.41,
+     21.84
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS07",
+    "deptName": "Liquor Store Clerk 2",
+    "job": "Level E",
+    "rates": [
+     20.99,
+     21.41,
+     21.89,
+     22.33
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS07",
+    "deptName": "Liquor Store Clerk 2",
+    "job": "Level F",
+    "rates": [
+     21.63,
+     22.06,
+     22.56,
+     23.01
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS07",
+    "deptName": "Liquor Store Clerk 2",
+    "job": "Level G",
+    "rates": [
+     22.21,
+     22.65,
+     23.16,
+     23.62
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS07",
+    "deptName": "Liquor Store Clerk 2",
+    "job": "Level H",
+    "rates": [
+     22.81,
+     23.27,
+     23.79,
+     24.27
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS07",
+    "deptName": "Liquor Store Clerk 2",
+    "job": "Level I",
+    "rates": [
+     23.42,
+     23.89,
+     24.43,
+     24.92
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS07",
+    "deptName": "Liquor Store Clerk 2",
+    "job": "Level J",
+    "rates": [
+     24.0,
+     24.48,
+     25.03,
+     25.53
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS07",
+    "deptName": "Liquor Store Clerk 2",
+    "job": "Level K",
+    "rates": [
+     24.64,
+     25.13,
+     25.7,
+     26.21
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS07",
+    "deptName": "Liquor Store Clerk 2",
+    "job": "Level L",
+    "rates": [
+     25.27,
+     25.78,
+     26.36,
+     26.89
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS07",
+    "deptName": "Liquor Store Clerk 2",
+    "job": "Level M",
+    "rates": [
+     25.85,
+     26.37,
+     26.96,
+     27.5
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS07",
+    "deptName": "Liquor Store Clerk 2",
+    "job": "Level N",
+    "rates": [
+     26.41,
+     26.94,
+     27.55,
+     28.1
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS07",
+    "deptName": "Liquor Store Clerk 2",
+    "job": "Level O",
+    "rates": [
+     26.98,
+     27.52,
+     28.14,
+     28.7
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS07",
+    "deptName": "Liquor Store Clerk 2",
+    "job": "Level P",
+    "rates": [
+     27.54,
+     28.09,
+     28.72,
+     29.29
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS07",
+    "deptName": "Liquor Store Clerk 2",
+    "job": "Level Q",
+    "rates": [
+     28.28,
+     28.85,
+     29.5,
+     30.09
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS04",
+    "deptName": "Retail Wine Specialist",
+    "job": "Level A",
+    "rates": [
+     24.35,
+     24.84,
+     25.4,
+     25.91
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS04",
+    "deptName": "Retail Wine Specialist",
+    "job": "Level B",
+    "rates": [
+     24.89,
+     25.39,
+     25.96,
+     26.48
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS04",
+    "deptName": "Retail Wine Specialist",
+    "job": "Level C",
+    "rates": [
+     25.45,
+     25.96,
+     26.54,
+     27.07
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS04",
+    "deptName": "Retail Wine Specialist",
+    "job": "Level D",
+    "rates": [
+     26.01,
+     26.53,
+     27.13,
+     27.67
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS04",
+    "deptName": "Retail Wine Specialist",
+    "job": "Level E",
+    "rates": [
+     26.58,
+     27.11,
+     27.72,
+     28.27
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS04",
+    "deptName": "Retail Wine Specialist",
+    "job": "Level F",
+    "rates": [
+     27.16,
+     27.7,
+     28.32,
+     28.89
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS04",
+    "deptName": "Retail Wine Specialist",
+    "job": "Level G",
+    "rates": [
+     27.75,
+     28.31,
+     28.95,
+     29.53
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS04",
+    "deptName": "Retail Wine Specialist",
+    "job": "Level H",
+    "rates": [
+     28.39,
+     28.96,
+     29.61,
+     30.2
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS04",
+    "deptName": "Retail Wine Specialist",
+    "job": "Level I",
+    "rates": [
+     29.0,
+     29.58,
+     30.25,
+     30.86
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS04",
+    "deptName": "Retail Wine Specialist",
+    "job": "Level J",
+    "rates": [
+     29.64,
+     30.23,
+     30.91,
+     31.53
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS04",
+    "deptName": "Retail Wine Specialist",
+    "job": "Level K",
+    "rates": [
+     30.29,
+     30.9,
+     31.6,
+     32.23
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS04",
+    "deptName": "Retail Wine Specialist",
+    "job": "Level L",
+    "rates": [
+     30.96,
+     31.58,
+     32.29,
+     32.94
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS04",
+    "deptName": "Retail Wine Specialist",
+    "job": "Level M",
+    "rates": [
+     31.63,
+     32.26,
+     32.99,
+     33.65
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS04",
+    "deptName": "Retail Wine Specialist",
+    "job": "Level N",
+    "rates": [
+     32.32,
+     32.97,
+     33.71,
+     34.38
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS04",
+    "deptName": "Retail Wine Specialist",
+    "job": "Level O",
+    "rates": [
+     33.08,
+     33.74,
+     34.5,
+     35.19
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS04",
+    "deptName": "Retail Wine Specialist",
+    "job": "Level P",
+    "rates": [
+     33.82,
+     34.5,
+     35.28,
+     35.99
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   },
+   {
+    "dept": "LS04",
+    "deptName": "Retail Wine Specialist",
+    "job": "Level Q",
+    "rates": [
+     34.52,
+     35.21,
+     36.0,
+     36.72
+    ],
+    "section": "ADD-M",
+    "sections": [
+     "ADD-J",
+     "ADD-K",
+     "ADD-L",
+     "ADD-M"
+    ],
+    "page": 81
+   }
+  ],
+  "labels": {
+   "group": {
+    "en": "Pay scale group",
+    "es": "Grupo de escala",
+    "pt": "Grupo da escala"
+   },
+   "job": {
+    "en": "Pay scale level",
+    "es": "Nivel",
+    "pt": "Nível"
+   }
+  },
+  "noteSection": "A11.SE",
+  "note": {
+   "en": "Hourly rates from the pay schedules in Addenda J to M. Your level is your step on the scale; eligible employees move up one level each January. Sunday premium, night differential and overtime are not included.",
+   "es": "Tarifas por hora de las tablas de los Anexos (Addenda) J a M. Tu nivel es tu escalón en la escala; quienes cumplen los requisitos suben un nivel cada enero. No incluye prima de domingo, diferencial nocturno ni horas extras.",
+   "pt": "Taxas por hora das tabelas dos Adendos J a M. O seu nível é o seu degrau na escala; quem cumpre os requisitos sobe um nível todo janeiro. Não inclui adicional de domingo, adicional noturno nem hora extra."
+  }
+ },
+ "grievance": {
+  "days": 7,
+  "mode": "calendar",
+  "section": "A7.SD",
+  "result": {
+   "en": "To be safe, present it to the Regional Manager by",
+   "es": "Para estar seguro, preséntala al Gerente Regional a más tardar el",
+   "pt": "Para ficar seguro, apresente ao Gerente Regional até"
+  },
+  "note": {
+   "en": "The contract gives seven days and does not say whether they are calendar or working days. This counts calendar days and counts the day it happened as day one, the strictest reading. A demotion, suspension or discharge is appealed at the second step, also within seven days. Do not wait for the last day: talk to your steward now.",
+   "es": "El contrato da siete días y no dice si son días calendario o hábiles. Aquí se cuentan días calendario y el día en que ocurrió cuenta como el día uno, la lectura más estricta. Un descenso, suspensión o despido se apela en el segundo paso, también dentro de siete días. No esperes al último día: habla con tu delegado ahora.",
+   "pt": "O contrato dá sete dias e não diz se são dias corridos ou úteis. Aqui a conta é em dias corridos e o dia do ocorrido conta como o primeiro, a leitura mais rígida. Rebaixamento, suspensão ou demissão se recorre no segundo passo, também em sete dias. Não espere o último dia: fale com o seu steward agora."
+  }
+ }
+}

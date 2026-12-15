@@ -1,0 +1,391 @@
+[
+ {
+  "q": "Qual é o prazo para abrir um grievance?",
+  "lang": "pt",
+  "ids": [
+   "A7.SD"
+  ],
+  "has": [
+   "sete|7"
+  ]
+ },
+ {
+  "q": "fui suspenso, quanto tempo tenho pra recorrer?",
+  "lang": "pt",
+  "ids": [
+   "A7.SE"
+  ],
+  "has": [
+   "sete|7"
+  ]
+ },
+ {
+  "q": "quanto paga o domingo pra quem entrou em 2010?",
+  "lang": "pt",
+  "ids": [
+   "A12.SE"
+  ],
+  "has": [
+   "3"
+  ]
+ },
+ {
+  "q": "entrei em 2020, ganho adicional no domingo?",
+  "lang": "pt",
+  "ids": [
+   "A12.SE"
+  ],
+  "has": [
+   "2016"
+  ]
+ },
+ {
+  "q": "quantas horas no mínimo um part-time trabalha por semana?",
+  "lang": "pt",
+  "ids": [
+   "A12.SA"
+  ],
+  "has": [
+   "13"
+  ]
+ },
+ {
+  "q": "com quanto tempo de antecedência sai a escala?",
+  "lang": "pt",
+  "ids": [
+   "A12.SC"
+  ],
+  "has": [
+   "nove|9"
+  ]
+ },
+ {
+  "q": "quanto descanso tem que ter entre um turno e outro?",
+  "lang": "pt",
+  "ids": [
+   "A12.SB"
+  ],
+  "has": [
+   "oito|8"
+  ]
+ },
+ {
+  "q": "quais feriados são pagos?",
+  "lang": "pt",
+  "ids": [
+   "A15.SA"
+  ],
+  "has": [
+   "Juneteenth"
+  ]
+ },
+ {
+  "q": "quanto ganha um Liquor Store Clerk 1 no nível A em 2026?",
+  "lang": "pt",
+  "ids": [
+   "ADD-M"
+  ],
+  "has": [
+   "17[.,]73"
+  ]
+ },
+ {
+  "q": "de quanto é o aumento de julho de 2025?",
+  "lang": "pt",
+  "ids": [
+   "A11.SC"
+  ],
+  "has": [
+   "2[.,]25"
+  ]
+ },
+ {
+  "q": "quantos dias de férias depois de 5 anos?",
+  "lang": "pt",
+  "ids": [
+   "A17.SA"
+  ],
+  "has": [
+   "150|20"
+  ]
+ },
+ {
+  "q": "preciso de atestado com quantos dias de doença?",
+  "lang": "pt",
+  "ids": [
+   "A18.SC"
+  ],
+  "has": [
+   "tr[eê]s|3"
+  ]
+ },
+ {
+  "q": "minha mãe morreu, quantos dias eu tenho?",
+  "lang": "pt",
+  "ids": [
+   "A18.SF"
+  ],
+  "has": [
+   "cinco|5"
+  ]
+ },
+ {
+  "q": "quanto eu pago de plano de saúde?",
+  "lang": "pt",
+  "ids": [
+   "A20.SC"
+  ],
+  "has": [
+   "2[.,]75"
+  ]
+ },
+ {
+  "q": "o caixa deu falta, eu tenho que pagar?",
+  "lang": "pt",
+  "ids": [
+   "A23.SB"
+  ],
+  "has": []
+ },
+ {
+  "q": "quanto tempo é a experiência?",
+  "lang": "pt",
+  "ids": [
+   "A2.SC"
+  ],
+  "has": [
+   "90"
+  ]
+ },
+ {
+  "q": "por quanto tempo a extensão da FMLA tem benefícios?",
+  "lang": "pt",
+  "ids": [
+   "A32.SA",
+   "A32.SC"
+  ],
+  "has": [
+   "13"
+  ],
+  "status": "conflict"
+ },
+ {
+  "q": "o contrato tem personal day?",
+  "lang": "pt",
+  "ids": [
+   "A16"
+  ],
+  "has": []
+ },
+ {
+  "q": "qual é a capital da França?",
+  "lang": "pt",
+  "ids": [],
+  "has": [],
+  "status": "not_in_contract"
+ },
+ {
+  "q": "¿Cuál es el plazo para presentar una queja?",
+  "lang": "es",
+  "ids": [
+   "A7.SD"
+  ],
+  "has": [
+   "siete|7"
+  ]
+ },
+ {
+  "q": "¿Cuándo me pagan tiempo extra?",
+  "lang": "es",
+  "ids": [
+   "A12.SE"
+  ],
+  "has": [
+   "40"
+  ]
+ },
+ {
+  "q": "¿Cuánto dura el período de comida?",
+  "lang": "es",
+  "ids": [
+   "A12.SF"
+  ],
+  "has": [
+   "30"
+  ]
+ },
+ {
+  "q": "¿Qué me pagan si trabajo en Navidad?",
+  "lang": "es",
+  "ids": [
+   "A15.SD"
+  ],
+  "has": [
+   "medio|1[.,]5|1 ?½"
+  ]
+ },
+ {
+  "q": "¿Cuántos días de enfermedad acumulo al año?",
+  "lang": "es",
+  "ids": [
+   "A18.SA"
+  ],
+  "has": [
+   "11|82[.,]5"
+  ]
+ },
+ {
+  "q": "¿Cuánto es el seguro de vida?",
+  "lang": "es",
+  "ids": [
+   "A21"
+  ],
+  "has": [
+   "40,?000"
+  ]
+ },
+ {
+  "q": "¿Qué pasa si me lesiono en el trabajo?",
+  "lang": "es",
+  "ids": [
+   "A22.SA"
+  ],
+  "has": []
+ },
+ {
+  "q": "¿Puedo pasar vacaciones al otro año?",
+  "lang": "es",
+  "ids": [
+   "A17.SF"
+  ],
+  "has": [
+   "45"
+  ]
+ },
+ {
+  "q": "¿Cuánto ganan los empleados de temporada?",
+  "lang": "es",
+  "ids": [
+   "A11.SK"
+  ],
+  "has": [
+   "16[.,]17"
+  ]
+ },
+ {
+  "q": "¿Me pueden dar un turno partido?",
+  "lang": "es",
+  "ids": [
+   "A12.SB"
+  ],
+  "has": []
+ },
+ {
+  "q": "¿Cuándo vence el contrato?",
+  "lang": "es",
+  "ids": [
+   "A34"
+  ],
+  "has": [
+   "2027"
+  ]
+ },
+ {
+  "q": "How many paid hours of voting leave do I get?",
+  "lang": "en",
+  "ids": [
+   "A14.SE"
+  ],
+  "has": [
+   "two|2"
+  ]
+ },
+ {
+  "q": "What is the Sunday premium if I was hired in 2014?",
+  "lang": "en",
+  "ids": [
+   "A12.SE"
+  ],
+  "has": [
+   "1"
+  ]
+ },
+ {
+  "q": "Do I get paid if I am called in when the store is closed?",
+  "lang": "en",
+  "ids": [
+   "A12.SG"
+  ],
+  "has": [
+   "three|3"
+  ]
+ },
+ {
+  "q": "How many days notice before a store closes?",
+  "lang": "en",
+  "ids": [
+   "A27"
+  ],
+  "has": [
+   "twenty|20"
+  ]
+ },
+ {
+  "q": "What is the starting hourly rate for a Retail Wine Specialist in 2025?",
+  "lang": "en",
+  "ids": [
+   "ADD-L"
+  ],
+  "has": [
+   "25[.,]40"
+  ]
+ },
+ {
+  "q": "Can a manager do my work?",
+  "lang": "en",
+  "ids": [
+   "A30"
+  ],
+  "has": []
+ },
+ {
+  "q": "How many stewards can there be statewide?",
+  "lang": "en",
+  "ids": [
+   "A24"
+  ],
+  "has": [
+   "75"
+  ]
+ },
+ {
+  "q": "Is there a night differential?",
+  "lang": "en",
+  "ids": [
+   "A12.SE"
+  ],
+  "has": [
+   "10"
+  ]
+ },
+ {
+  "q": "How do I transfer to another store?",
+  "lang": "en",
+  "ids": [
+   "A9.SF"
+  ],
+  "has": [
+   "five|5"
+  ]
+ },
+ {
+  "q": "Which addendum has the military leave rules?",
+  "lang": "en",
+  "ids": [
+   "ADD-A.1",
+   "ADD-A.2",
+   "A23.SI"
+  ],
+  "has": []
+ }
+]

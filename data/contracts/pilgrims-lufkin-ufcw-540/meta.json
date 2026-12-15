@@ -1,0 +1,48 @@
+{
+ "slug": "pilgrims-lufkin-ufcw-540",
+ "employer": "Pilgrim's Pride Corporation",
+ "location": "Lufkin, TX",
+ "state": "TX",
+ "union": "UFCW Local 540",
+ "unit": "Production, Warehouse, Shipping and Sanitation",
+ "effective": "2024-06-08",
+ "expires": "2027-06-08",
+ "pagesInDocument": 50,
+ "analysis": {
+  "by": "Claude",
+  "date": "2026-12-15",
+  "approved": false
+ },
+ "source": "https://ufcw540.org/wp-content/uploads/2025/10/Pilgrims-Lufkin-TX-English.pdf",
+ "suggestions": {
+  "en": [
+   "What is the deadline to file a grievance?",
+   "When do I get overtime pay?",
+   "How many weeks of vacation do I get?",
+   "Which holidays are paid?",
+   "How long do written warnings count?"
+  ],
+  "es": [
+   "¿Cuál es el plazo para presentar una queja (grievance)?",
+   "¿Cuándo me pagan tiempo y medio?",
+   "¿Cuántas semanas de vacaciones me tocan?",
+   "¿Qué días festivos se pagan?",
+   "¿Cuánto tiempo cuentan las advertencias escritas?"
+  ],
+  "pt": [
+   "Qual é o prazo para abrir um grievance?",
+   "Quando recebo hora extra?",
+   "Quantas semanas de férias eu tenho?",
+   "Quais feriados são pagos?",
+   "Por quanto tempo vale uma advertência escrita?"
+  ]
+ },
+ "faqPublished": false,
+ "pageImages": {
+  "available": true,
+  "skip": [
+   2,
+   50
+  ]
+ }
+}

@@ -1,0 +1,136 @@
+[
+ {
+  "id": "N1",
+  "ids": [
+   "A23.SI",
+   "ADD-A.1",
+   "ADD-B"
+  ],
+  "text": "Article 23 Section I says the military leave rules are \"set forth in Addendum B\", but the military leave rules are in Addendum A. Addendum B is the 1993 side letter on appointment above the minimum rate."
+ },
+ {
+  "id": "N2",
+  "ids": [
+   "A21",
+   "A34"
+  ],
+  "text": "Article 21 Section B.1 lists leave without pay \"in accordance with Article 13, 22, 32 and 34\". Article 34 is the Term of Agreement and has no leave provision."
+ },
+ {
+  "id": "N3",
+  "ids": [
+   "A22.SI",
+   "A16",
+   "A33.SC"
+  ],
+  "text": "Article 22 Section I refers to leave under \"Articles 16, 17, and 18\", and Article 33 Section C lets donors give \"annual and personal leave\", but Article 16 (Personal Leave) is left vacant, so the Agreement provides no personal leave."
+ },
+ {
+  "id": "N4",
+  "ids": [
+   "A32.SA",
+   "A32.SC"
+  ],
+  "text": "Article 32 Section A.3 says the FMLA extension is with benefits for the first 13 weeks (91 calendar days). Section C speaks of \"the first 14 weeks of leave as described under Section A.3\" and of 26 weeks made of 12 plus 14. The two numbers (13 and 14 weeks) do not match."
+ },
+ {
+  "id": "N5",
+  "ids": [
+   "ADD-F",
+   "A12.SA",
+   "A12.SB"
+  ],
+  "text": "Addendum F (side letter of March 24, 2004) refers to \"Article 12, Section B. 3. a. and b.\", but in this Agreement Section B.3 is the sub-warehouse work day; the part-time hours language with a. and b. is Section A.3. In addition, Article 12 Section A.3.e says its language \"will wholly replace the previous side letter on this issue dated March 24, 2004\", yet that letter is still attached as Addendum F."
+ },
+ {
+  "id": "N6",
+  "ids": [
+   "ADD-B",
+   "A11.SG"
+  ],
+  "text": "Addendum B quotes Article 11 as saying that employees appointed above the minimum \"will be frozen at that rate until they have the service required to move to the next step\". Article 11 Section G of this Agreement only says \"The Employer will be able to appoint above the minimum rate\"; the freeze sentence is not in it."
+ },
+ {
+  "id": "N7",
+  "ids": [
+   "A20.SC",
+   "A19.SA"
+  ],
+  "text": "Article 20 Section C.2 says \"In accordance with Section 1.b.\", but there is no Section 1.b. in that Section. The same Section C lists \"former Local 27\", while Article 19 Section A names former Local 72 and former Local 23."
+ },
+ {
+  "id": "N8",
+  "ids": [
+   "A33.SC",
+   "A33.SA"
+  ],
+  "text": "Article 33 Section C.4 says \"In accordance with Section 1 above\" about using donated leave as bereavement leave. That rule is in Section A of Article 33; there is no Section 1."
+ },
+ {
+  "id": "N9",
+  "ids": [
+   "ADD-A.2"
+  ],
+  "text": "In Addendum A, rule 8.135 describes Sections 8.131-8.136 as \"relating to military leaves with pay\", but those sections are under the heading Military Leave Without Pay."
+ },
+ {
+  "id": "N10",
+  "ids": [
+   "A11.SI",
+   "A11.SA"
+  ],
+  "text": "Article 11 Section I gives employees returning from inactive pay status the increases \"outlined in Sections B, C, D and E\". It does not list Section A (the 5% increase of July 1, 2023)."
+ },
+ {
+  "id": "N11",
+  "ids": [
+   "A2.SA",
+   "A11.SF",
+   "ADD-J"
+  ],
+  "text": "Article 2 covers Liquor Store Sales Cashiers and Liquor Stock Clerks, and Article 11 Section F uses both \"Liquor Stock Clerk\" and \"Liquor Store Stock Clerk (LSSC)\". The pay schedules in Addenda J to M list only Liquor Store Clerk 1 / Intermittent Liquor Store Clerk, Liquor Store Clerk 2 and Retail Wine Specialist, with no line for Sales Cashier or Stock Clerk."
+ },
+ {
+  "id": "N12",
+  "ids": [
+   "A7.SF"
+  ],
+  "text": "Article 7 Section F relies on a side letter dated August 10, 1999 on alternative forms of discipline. That letter is not among the addenda attached to this Agreement."
+ },
+ {
+  "id": "N13",
+  "ids": [
+   "A13.SC"
+  ],
+  "text": "Article 13 Section C has two rules on returning from unpaid leave: subsection 1 gives a right to the same or equivalent classification only after leave of six months or less, while subsection 2 (effective with the 2017 leave year) gives it after any approved leave. Both remain printed."
+ },
+ {
+  "id": "N14",
+  "ids": [
+   "A7.SD",
+   "A7.SE"
+  ],
+  "text": "The grievance time limits in Article 7 are stated in \"days\" (seven, 12, fifteen) without saying whether they are calendar or working days. Other articles say \"working days\" or \"calendar days\" when they mean them."
+ },
+ {
+  "id": "N15",
+  "ids": [
+   "A18.SG"
+  ],
+  "text": "Article 18 Section G.1 says the sick leave payout applies to retirement \"under the conditions set forth in Subsections a. through d.\", but only subsections a., b. and c. are listed."
+ },
+ {
+  "id": "N16",
+  "ids": [
+   "A20.SF"
+  ],
+  "text": "Article 20 Section F.4 refers to employees who retire \"under a., b., c., d. or e. below\", but only items a. through d. are listed."
+ },
+ {
+  "id": "N17",
+  "ids": [
+   "ADD-B"
+  ],
+  "text": "In the scanned 1993 letter (Addendum B) one word in the last sentence cannot be read (\"hiring above the ... rate in any county\")."
+ }
+]

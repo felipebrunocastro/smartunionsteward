@@ -236,6 +236,7 @@ export default function ContractApp({ meta, catalog, faq = [], tools = null }) {
         <div><h1>{meta.employer}</h1><p>{meta.union} · {meta.unit} · {meta.location}</p></div>
         <p className="ctx-term">{t.expires} {fmt(meta.expires, lang)}</p>
       </div>
+      {meta.analysis?.approved === false ? <p className="preview-bar">{t.preview}</p> : null}
       <nav className="tabs" role="tablist">
         {tabs.map(([k, label]) => (
           <button key={k} role="tab" type="button" aria-selected={tab === k} className={tab === k ? 'on' : ''} onClick={() => setTab(k)}>{label}</button>

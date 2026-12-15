@@ -63,3 +63,47 @@ test('every ready answer cites words that are in the contract, in the section na
 test('ready answers exist in the three languages', () => {
   for (const item of pack.faq) for (const l of ['en', 'es', 'pt']) { assert.ok(item.q[l]?.length > 5, item.id); assert.ok(item.a[l]?.length > 20, item.id); }
 });
+
+// ---- every pack in the registry ----
+const SLUGS = ['wise-foods-berwick', 'pa-wine-spirits-ufcw', 'pilgrims-lufkin-ufcw-540'];
+const load = (slug) => JSON.parse(readFileSync(new URL(`../data/contracts/${slug}/pack.json`, import.meta.url)));
+const cite = (pk, id, q) => { const h = verifyQuote(pk, id, q); return h && { id: h.id, para: h.para, page: h.printed, match: h.match }; };
+
+test('all packs: ready answers quote the contract in the section named, in three languages', () => {
+  for (const slug of SLUGS) {
+    const pk = load(slug);
+    assert.ok(pk.faq.length >= 20, `${slug} has ready answers`);
+    for (const item of pk.faq) {
+      for (const l of ['en', 'es', 'pt']) { assert.ok(item.q[l]?.length > 5, `${slug} ${item.id}`); assert.ok(item.a[l]?.length > 20, `${slug} ${item.id}`); }
+      for (const c of item.cites) { const hit = verifyQuote(pk, c.id, c.quote); assert.ok(hit && hit.match === 'full' && hit.id === c.id, `${slug} ${item.id} ${c.id}: ${c.quote}`); }
+    }
+  }
+});
+test('all packs: every section has a catalog line, a page and a lead quote; notes and test questions point to real sections', () => {
+  for (const slug of SLUGS) {
+    const pk = load(slug); const ids = new Set(pk.chunks.map((c) => c.id));
+    for (const c of pk.chunks) { assert.ok(c.title && c.summary, `${slug} ${c.id}`); assert.ok(verifyQuote(pk, c.id, leadQuote(c)), `${slug} ${c.id} lead`); }
+    for (const n of pk.notes) for (const id of n.ids) assert.ok(ids.has(id), `${slug} ${n.id} ${id}`);
+    const ev = JSON.parse(readFileSync(new URL(`../data/contracts/${slug}/evals.json`, import.meta.url)));
+    for (const e of ev) { for (const id of e.ids) assert.ok(ids.has(id), `${slug} eval ${id}`); for (const pat of e.has) new RegExp(pat, 'i'); }
+  }
+});
+test('Pennsylvania liquor stores contract: letters, steps and pages', () => {
+  const pk = load('pa-wine-spirits-ufcw');
+  assert.deepEqual(cite(pk, 'A7.SD', 'Within seven days of the alleged grievance, the employee and/or the Union'), { id: 'A7.SD', para: 'Step One', page: 7, match: 'full' });
+  assert.deepEqual(cite(pk, 'A7.SE', 'The Employer shall not demote, suspend, discharge, or take any disciplinary action'), { id: 'A7.SE', para: null, page: 8, match: 'full' });
+  assert.deepEqual(cite(pk, 'A12.SE', 'Employees hired on or after October 11, 2016 shall not be eligible for'), { id: 'A12.SE', para: '(2)', page: 24, match: 'full' });
+  assert.deepEqual(cite(pk, 'A12.SA', 'Regular part-time employees shall work a minimum of 13 hours'), { id: 'A12.SA', para: '(3)(a)', page: 21, match: 'full' });
+  assert.deepEqual(cite(pk, 'A4', 'The Employer further agrees to deduct from the wages of employees having executed'), { id: 'A4', para: '(B)', page: 5, match: 'full' });
+  assert.deepEqual(cite(pk, 'ADD-M', 'LEVEL A 17.73 1,329.75 34,680'), { id: 'ADD-M', para: null, page: 81, match: 'full' });
+  assert.equal(pk.tools.wages.rows.length, 51);
+  for (const r of pk.tools.wages.rows) assert.equal(r.rates.length, 4);
+});
+test('Pilgrim\'s Lufkin contract: sections, steps and pages', () => {
+  const pk = load('pilgrims-lufkin-ufcw-540');
+  assert.deepEqual(cite(pk, 'A14.STEP1', 'The grievance shall be presented in writing to the Company within five (5) days of'), { id: 'A14.STEP1', para: null, page: 24, match: 'full' });
+  assert.deepEqual(cite(pk, 'A18.S3', 'shall be paid for all hours worked in excess of forty (40) in'), { id: 'A18.S3', para: null, page: 31, match: 'full' });
+  assert.deepEqual(cite(pk, 'A13.S4', 'an employee is absent from work three (3) consecutive days without a'), { id: 'A13.S4', para: '(e)', page: 22, match: 'full' });
+  assert.deepEqual(cite(pk, 'A13.S5', 'Employees who successfully bid downward may not bid again for six (6) months'), { id: 'A13.S5', para: '(5e)', page: 23, match: 'full' });
+  assert.equal(JSON.stringify(pk).includes('GUTIERREZ'), false, 'named employees are not published');
+});

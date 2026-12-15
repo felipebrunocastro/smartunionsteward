@@ -1,0 +1,583 @@
+[
+ {
+  "id": "raises",
+  "topic": "pay",
+  "q": {
+   "en": "When are the raises and how much?",
+   "es": "¿Cuándo son los aumentos y de cuánto?",
+   "pt": "Quando são os aumentos e de quanto?"
+  },
+  "a": {
+   "en": "Four general pay increases: 5% on July 1, 2023; 2% on July 1, 2024; 2.25% on July 1, 2025; and 2% on July 1, 2026.",
+   "es": "Cuatro aumentos generales: 5% el 1 de julio de 2023; 2% el 1 de julio de 2024; 2.25% el 1 de julio de 2025; y 2% el 1 de julio de 2026.",
+   "pt": "Quatro aumentos gerais: 5% em 1º de julho de 2023; 2% em 1º de julho de 2024; 2,25% em 1º de julho de 2025; e 2% em 1º de julho de 2026."
+  },
+  "cites": [
+   {
+    "id": "A11.SA",
+    "quote": "general pay increase of five percent (5%)"
+   },
+   {
+    "id": "A11.SB",
+    "quote": "general pay increase of two percent (2.0%)"
+   },
+   {
+    "id": "A11.SC",
+    "quote": "general pay increase of two and one quarter percent (2.25%)"
+   },
+   {
+    "id": "A11.SD",
+    "quote": "Effective July 1, 2026, each employee who is in an active pay status shall receive a"
+   }
+  ]
+ },
+ {
+  "id": "step-increase",
+  "topic": "pay",
+  "q": {
+   "en": "Do I move up a step every year?",
+   "es": "¿Subo un escalón cada año?",
+   "pt": "Eu subo um degrau todo ano?"
+  },
+  "a": {
+   "en": "Yes, if you are below the top level. You move to the next pay scale level at the first full pay period of January, provided you have been employed continuously since January 31 of the year before. Full-time employees already at Level Q get a one-time cash payment equal to 2.25% of annual pay instead.",
+   "es": "Sí, si estás por debajo del nivel máximo. Pasas al siguiente nivel de la escala en el primer período de pago completo de enero, siempre que hayas trabajado de forma continua desde el 31 de enero del año anterior. Los empleados de tiempo completo que ya están en el Nivel Q reciben en su lugar un pago único en efectivo equivalente al 2.25% del salario anual.",
+   "pt": "Sim, se você está abaixo do nível máximo. Você passa para o próximo nível da escala no primeiro período de pagamento completo de janeiro, desde que esteja empregado de forma contínua desde 31 de janeiro do ano anterior. Quem é full-time e já está no Nível Q recebe, no lugar, um pagamento único em dinheiro equivalente a 2,25% do salário anual."
+  },
+  "cites": [
+   {
+    "id": "A11.SE",
+    "quote": "shall be eligible to move to the next pay scale level effective the beginning of the first full pay"
+   },
+   {
+    "id": "A11.SE",
+    "quote": "shall receive the annual amount of a 2.25% increase in the form of a one-time cash payment"
+   }
+  ]
+ },
+ {
+  "id": "start-rate",
+  "topic": "pay",
+  "q": {
+   "en": "What is the starting pay for a Liquor Store Clerk 1?",
+   "es": "¿Cuál es el pago inicial de un Liquor Store Clerk 1?",
+   "pt": "Qual é o salário inicial de um Liquor Store Clerk 1?"
+  },
+  "a": {
+   "en": "New hires start at pay scale Level A. For Liquor Store Clerk 1 and Intermittent Liquor Store Clerk, Level A is $16.67 an hour from July 1, 2023, $17.00 from July 1, 2024, $17.38 from July 1, 2025 and $17.73 from July 1, 2026.",
+   "es": "Los nuevos empiezan en el Nivel A de la escala. Para Liquor Store Clerk 1 e Intermittent Liquor Store Clerk, el Nivel A es $16.67 por hora desde el 1 de julio de 2023, $17.00 desde el 1 de julio de 2024, $17.38 desde el 1 de julio de 2025 y $17.73 desde el 1 de julio de 2026.",
+   "pt": "Quem é novo começa no Nível A da escala. Para Liquor Store Clerk 1 e Intermittent Liquor Store Clerk, o Nível A é $16.67 por hora desde 1º de julho de 2023, $17.00 desde 1º de julho de 2024, $17.38 desde 1º de julho de 2025 e $17.73 desde 1º de julho de 2026."
+  },
+  "cites": [
+   {
+    "id": "A11.SF",
+    "quote": "pay scale level A will be the starting rate for new"
+   },
+   {
+    "id": "ADD-M",
+    "quote": "LEVEL A 17.73 1,329.75 34,680"
+   }
+  ]
+ },
+ {
+  "id": "overtime",
+  "topic": "hours",
+  "q": {
+   "en": "When do I get overtime pay?",
+   "es": "¿Cuándo me pagan tiempo extra?",
+   "pt": "Quando recebo hora extra?"
+  },
+  "a": {
+   "en": "Overtime is paid at one and one-half times your regular rate for work over eight hours in a work day (this daily rule does not apply to Liquor Store Clerk 2 and Retail Wine Specialist), over 40 hours in a week, or on the sixth day of the work week, not counting Sundays. There is no overtime on overtime.",
+   "es": "El tiempo extra se paga a tiempo y medio de tu tarifa regular por trabajar más de ocho horas en un día (esta regla diaria no aplica a Liquor Store Clerk 2 ni a Retail Wine Specialist), más de 40 horas en la semana, o en el sexto día de la semana de trabajo, sin contar los domingos. No se paga tiempo extra sobre tiempo extra.",
+   "pt": "A hora extra é paga a uma vez e meia a sua taxa normal por trabalho acima de oito horas no dia (essa regra diária não vale para Liquor Store Clerk 2 e Retail Wine Specialist), acima de 40 horas na semana, ou no sexto dia da semana de trabalho, sem contar domingos. Não há hora extra sobre hora extra."
+  },
+  "cites": [
+   {
+    "id": "A12.SE",
+    "quote": "Overtime pay shall be at the rate of one and one-half times the employee's regular hourly rate of"
+   },
+   {
+    "id": "A12.SE",
+    "quote": "There shall be no pyramiding of overtime"
+   }
+  ]
+ },
+ {
+  "id": "sunday-pay",
+  "topic": "hours",
+  "q": {
+   "en": "How much do I get paid for working Sunday?",
+   "es": "¿Cuánto me pagan por trabajar el domingo?",
+   "pt": "Quanto recebo por trabalhar no domingo?"
+  },
+  "a": {
+   "en": "It depends on your hire date. Hired before July 1, 2003: one and one-half times your rate. Hired from July 1, 2003 to before July 1, 2012: $3.00 per hour extra. Hired from July 1, 2012 to before October 11, 2016: $1.00 per hour extra. Hired on or after October 11, 2016: your regular rate, with no premium.",
+   "es": "Depende de tu fecha de contratación. Antes del 1 de julio de 2003: tiempo y medio. Del 1 de julio de 2003 hasta antes del 1 de julio de 2012: $3.00 más por hora. Del 1 de julio de 2012 hasta antes del 11 de octubre de 2016: $1.00 más por hora. Desde el 11 de octubre de 2016 en adelante: tu tarifa regular, sin prima.",
+   "pt": "Depende da sua data de contratação. Antes de 1º de julho de 2003: uma vez e meia. De 1º de julho de 2003 até antes de 1º de julho de 2012: $3.00 a mais por hora. De 1º de julho de 2012 até antes de 11 de outubro de 2016: $1.00 a mais por hora. A partir de 11 de outubro de 2016: a taxa normal, sem adicional."
+  },
+  "cites": [
+   {
+    "id": "A12.SE",
+    "quote": "Employees hired on or after October 11, 2016 shall not be eligible for"
+   },
+   {
+    "id": "A12.SE",
+    "quote": "paid $3.00 per hour in addition to their regular hourly rate of pay"
+   }
+  ]
+ },
+ {
+  "id": "part-time-hours",
+  "topic": "hours",
+  "q": {
+   "en": "How many hours does a part-time employee get?",
+   "es": "¿Cuántas horas le tocan a un empleado de medio tiempo?",
+   "pt": "Quantas horas um empregado part-time recebe?"
+  },
+  "a": {
+   "en": "A regular part-time employee works at least 13 hours a week, if available at the times scheduled, and no more than 32, counting Sunday hours. Those hired before July 1, 2012 could choose a 20-hour minimum with full availability. Extra hours up to 32 are offered by seniority within the store.",
+   "es": "Un empleado regular de medio tiempo trabaja al menos 13 horas por semana, si está disponible en los horarios programados, y no más de 32, contando las horas del domingo. Los contratados antes del 1 de julio de 2012 podían elegir un mínimo de 20 horas con disponibilidad total. Las horas adicionales hasta 32 se ofrecen por antigüedad dentro de la tienda.",
+   "pt": "Um empregado part-time regular trabalha pelo menos 13 horas por semana, se estiver disponível nos horários marcados, e no máximo 32, contando as horas de domingo. Quem foi contratado antes de 1º de julho de 2012 podia escolher o mínimo de 20 horas com disponibilidade total. Horas a mais, até 32, são oferecidas por antiguidade dentro da loja."
+  },
+  "cites": [
+   {
+    "id": "A12.SA",
+    "quote": "Regular part-time employees shall work a minimum of 13 hours"
+   },
+   {
+    "id": "A12.SA",
+    "quote": "additional hours up to 32 per week by seniority within their store"
+   }
+  ]
+ },
+ {
+  "id": "schedule-posting",
+  "topic": "hours",
+  "q": {
+   "en": "When does my schedule have to be posted?",
+   "es": "¿Cuándo tienen que publicar mi horario?",
+   "pt": "Quando a minha escala tem que ser publicada?"
+  },
+  "a": {
+   "en": "Store schedules are posted in ink no later than 3:00 p.m. on the Friday that falls nine days before the week starts. The Employer cannot change schedules to avoid overtime, but can change them in an emergency.",
+   "es": "Los horarios de tienda se publican en tinta a más tardar a las 3:00 p.m. del viernes que cae nueve días antes de la semana. El Empleador no puede cambiar horarios para evitar tiempo extra, pero sí en una emergencia.",
+   "pt": "As escalas das lojas são publicadas a tinta até as 3:00 p.m. da sexta-feira que cai nove dias antes da semana começar. O Empregador não pode mudar a escala para evitar hora extra, mas pode em caso de emergência."
+  },
+  "cites": [
+   {
+    "id": "A12.SC",
+    "quote": "will be posted in ink no later than 3:00 p.m. on the Friday falling nine (9) days prior to the week"
+   },
+   {
+    "id": "A12.SC",
+    "quote": "The Employer will not be able to change schedules to avoid"
+   }
+  ]
+ },
+ {
+  "id": "rest-between-shifts",
+  "topic": "hours",
+  "q": {
+   "en": "How much time off between shifts? Can they give me a split shift?",
+   "es": "¿Cuánto descanso hay entre turnos? ¿Pueden darme un turno partido?",
+   "pt": "Quanto descanso entre turnos? Podem me dar turno dividido?"
+  },
+  "a": {
+   "en": "There must be at least eight hours off between scheduled shifts, and split shifts are not allowed. Regular part-time employees are scheduled for at least four hours a day.",
+   "es": "Debe haber al menos ocho horas libres entre turnos programados, y no se permiten turnos partidos. A los empleados regulares de medio tiempo se les programa al menos cuatro horas por día.",
+   "pt": "Tem que haver pelo menos oito horas de folga entre turnos marcados, e turno dividido não é permitido. Empregados part-time regulares são escalados por pelo menos quatro horas por dia."
+  },
+  "cites": [
+   {
+    "id": "A12.SB",
+    "quote": "There shall be a minimum of eight (8) hours off between scheduled shifts"
+   },
+   {
+    "id": "A12.SB",
+    "quote": "There shall be no split shifts worked by an employee"
+   }
+  ]
+ },
+ {
+  "id": "meal",
+  "topic": "hours",
+  "q": {
+   "en": "How long is the meal period?",
+   "es": "¿Cuánto dura el período de comida?",
+   "pt": "Quanto tempo é o intervalo de refeição?"
+  },
+  "a": {
+   "en": "Meal periods are 30 minutes, scheduled as close to the middle of the shift as possible. In stores with security concerns the Employer may choose not to schedule meal periods, and then that applies to everyone in the store.",
+   "es": "Los períodos de comida son de 30 minutos, programados lo más cerca posible de la mitad del turno. En tiendas con problemas de seguridad el Empleador puede decidir no programar períodos de comida, y entonces aplica a todos en la tienda.",
+   "pt": "O intervalo de refeição é de 30 minutos, marcado o mais perto possível do meio do turno. Em lojas com preocupação de segurança o Empregador pode decidir não marcar intervalo de refeição, e aí vale para todos na loja."
+  },
+  "cites": [
+   {
+    "id": "A12.SF",
+    "quote": "will be 30 minutes in length"
+   },
+   {
+    "id": "A29",
+    "quote": "the Employer may choose not to schedule employees for a meal period"
+   }
+  ]
+ },
+ {
+  "id": "call-in",
+  "topic": "hours",
+  "q": {
+   "en": "What do I get if I am called in when the store is closed?",
+   "es": "¿Qué me pagan si me llaman cuando la tienda está cerrada?",
+   "pt": "O que recebo se me chamam com a loja fechada?"
+  },
+  "a": {
+   "en": "You are paid for the hours worked or a minimum of three hours at your regular straight time rate, whichever is greater.",
+   "es": "Te pagan las horas trabajadas o un mínimo de tres horas a tu tarifa regular, lo que sea mayor.",
+   "pt": "Você recebe as horas trabalhadas ou um mínimo de três horas à sua taxa normal, o que for maior."
+  },
+  "cites": [
+   {
+    "id": "A12.SG",
+    "quote": "a minimum of three hours' pay at the employee's regular straight time hourly rate"
+   }
+  ]
+ },
+ {
+  "id": "holidays",
+  "topic": "timeoff",
+  "q": {
+   "en": "Which holidays are paid?",
+   "es": "¿Qué días festivos se pagan?",
+   "pt": "Quais feriados são pagos?"
+  },
+  "a": {
+   "en": "Nine holidays for all employees: New Year's Day, Martin Luther King Jr.'s Birthday, Memorial Day, Juneteenth, Independence Day, Labor Day, Veterans' Day, Thanksgiving Day and Christmas Day. President's Day and Indigenous Peoples' Day are also holidays for employees hired before October 11, 2016.",
+   "es": "Nueve días festivos para todos: Año Nuevo, el natalicio de Martin Luther King Jr., Memorial Day, Juneteenth, Día de la Independencia, Labor Day, Día de los Veteranos, Thanksgiving y Navidad. President's Day e Indigenous Peoples' Day también son festivos para quienes fueron contratados antes del 11 de octubre de 2016.",
+   "pt": "Nove feriados para todos: Ano Novo, aniversário de Martin Luther King Jr., Memorial Day, Juneteenth, Dia da Independência, Labor Day, Dia dos Veteranos, Thanksgiving e Natal. President's Day e Indigenous Peoples' Day também são feriados para quem foi contratado antes de 11 de outubro de 2016."
+  },
+  "cites": [
+   {
+    "id": "A15.SA",
+    "quote": "The following days shall be recognized as holidays for all employees"
+   },
+   {
+    "id": "A15.SA",
+    "quote": "also be recognized as holidays for employees hired prior to October 11, 2016"
+   }
+  ]
+ },
+ {
+  "id": "holiday-worked",
+  "topic": "timeoff",
+  "q": {
+   "en": "What do I get for working on a holiday?",
+   "es": "¿Qué me pagan por trabajar en un día festivo?",
+   "pt": "O que recebo por trabalhar no feriado?"
+  },
+  "a": {
+   "en": "One and one-half times your regular rate for all hours worked on the holiday. In addition, full-time employees hired before October 11, 2016 get holiday compensatory time (up to 7.5 hours) or pay, at the Employer's discretion. Full-time employees hired on or after that date get that extra only for New Year's Day, Labor Day, Thanksgiving Day and Christmas Day.",
+   "es": "Tiempo y medio de tu tarifa regular por todas las horas trabajadas en el festivo. Además, los empleados de tiempo completo contratados antes del 11 de octubre de 2016 reciben tiempo compensatorio de festivo (hasta 7.5 horas) o pago, a discreción del Empleador. Los contratados desde esa fecha reciben ese extra solo en Año Nuevo, Labor Day, Thanksgiving y Navidad.",
+   "pt": "Uma vez e meia a sua taxa normal por todas as horas trabalhadas no feriado. Além disso, quem é full-time e foi contratado antes de 11 de outubro de 2016 recebe folga compensatória de feriado (até 7,5 horas) ou pagamento, a critério do Empregador. Quem foi contratado a partir dessa data recebe esse extra só no Ano Novo, Labor Day, Thanksgiving e Natal."
+  },
+  "cites": [
+   {
+    "id": "A15.SD",
+    "quote": "he shall be compensated at one and one-half times his regular rate of pay for all hours worked"
+   },
+   {
+    "id": "A15.SD",
+    "quote": "Full-time employees hired on or after October 11, 2016 shall not be"
+   }
+  ]
+ },
+ {
+  "id": "vacation",
+  "topic": "timeoff",
+  "q": {
+   "en": "How much vacation do I earn?",
+   "es": "¿Cuántas vacaciones acumulo?",
+   "pt": "Quantas férias eu acumulo?"
+  },
+  "a": {
+   "en": "Full-time employees earn annual leave as a percent of regular hours paid, after 30 calendar days of service: up to 3 years, up to 82.5 hours (11 days) a year; over 3 to 15 years, 150 hours (20 days); over 15 years, 187.5 hours (25 days); over 25 years if hired before July 1, 2012, 232.5 hours (31 days). Regular part-time employees earn at lower rates after one year of service.",
+   "es": "Los empleados de tiempo completo acumulan vacaciones como porcentaje de las horas regulares pagadas, después de 30 días calendario de servicio: hasta 3 años, hasta 82.5 horas (11 días) al año; más de 3 y hasta 15 años, 150 horas (20 días); más de 15 años, 187.5 horas (25 días); más de 25 años si fue contratado antes del 1 de julio de 2012, 232.5 horas (31 días). Los empleados regulares de medio tiempo acumulan a tasas menores después de un año de servicio.",
+   "pt": "Empregados full-time acumulam férias como percentual das horas regulares pagas, depois de 30 dias corridos de serviço: até 3 anos, até 82,5 horas (11 dias) por ano; mais de 3 até 15 anos, 150 horas (20 dias); mais de 15 anos, 187,5 horas (25 dias); mais de 25 anos se contratado antes de 1º de julho de 2012, 232,5 horas (31 dias). Part-time regulares acumulam a taxas menores depois de um ano de serviço."
+  },
+  "cites": [
+   {
+    "id": "A17.SA",
+    "quote": "Full-time employees shall be eligible for annual leave after 30 calendar days"
+   },
+   {
+    "id": "A17.SH",
+    "quote": "Regular part-time employees who have one or more years of service will earn"
+   }
+  ]
+ },
+ {
+  "id": "vacation-carryover",
+  "topic": "timeoff",
+  "q": {
+   "en": "Can I carry vacation over to next year?",
+   "es": "¿Puedo pasar vacaciones al año siguiente?",
+   "pt": "Posso levar férias para o ano seguinte?"
+  },
+  "a": {
+   "en": "Yes, up to 45 days (337.5 hours). Anything above that can still be used in the first seven pay periods of the next year; what is not used by then is converted to sick leave, within the 300-day sick leave limit.",
+   "es": "Sí, hasta 45 días (337.5 horas). Lo que pase de eso todavía se puede usar en los primeros siete períodos de pago del año siguiente; lo que no se use para entonces se convierte en licencia por enfermedad, dentro del límite de 300 días.",
+   "pt": "Sim, até 45 dias (337,5 horas). O que passar disso ainda pode ser usado nos primeiros sete períodos de pagamento do ano seguinte; o que não for usado até lá vira sick leave, dentro do limite de 300 dias."
+  },
+  "cites": [
+   {
+    "id": "A17.SF",
+    "quote": "provided that in no case shall the amount thus carried over exceed 45 days (337.5 hours)"
+   },
+   {
+    "id": "A17.SF",
+    "quote": "will be converted to sick leave subject to the 300 day limitation"
+   }
+  ]
+ },
+ {
+  "id": "sick-leave",
+  "topic": "leave",
+  "q": {
+   "en": "How does sick leave work? When do I need a doctor's note?",
+   "es": "¿Cómo funciona la licencia por enfermedad? ¿Cuándo necesito nota del doctor?",
+   "pt": "Como funciona o sick leave? Quando preciso de atestado?"
+  },
+  "a": {
+   "en": "You can use sick leave after 30 calendar days of service. It is earned at 4.24% of regular hours paid, up to 82.5 hours (11 days) a year, and can accumulate up to 300 days. A doctor's certificate is required for sickness of three or more consecutive days, and can be required for shorter absences if the Employer believes sick leave is being abused. For regular part-time employees this article applies only after two years of service.",
+   "es": "Puedes usar la licencia por enfermedad después de 30 días calendario de servicio. Se acumula al 4.24% de las horas regulares pagadas, hasta 82.5 horas (11 días) al año, y puede acumularse hasta 300 días. Se exige certificado médico por enfermedad de tres o más días consecutivos, y puede exigirse por ausencias más cortas si el Empleador cree que hay abuso. Para empleados regulares de medio tiempo este artículo aplica solo después de dos años de servicio.",
+   "pt": "Você pode usar sick leave depois de 30 dias corridos de serviço. Ele é acumulado a 4,24% das horas regulares pagas, até 82,5 horas (11 dias) por ano, e pode acumular até 300 dias. Atestado médico é exigido para doença de três ou mais dias seguidos, e pode ser exigido para ausências menores se o Empregador achar que há abuso. Para part-time regulares este artigo só vale depois de dois anos de serviço."
+  },
+  "cites": [
+   {
+    "id": "A18.SA",
+    "quote": "Employees shall be eligible to use sick leave after 30 calendar days of service"
+   },
+   {
+    "id": "A18.SC",
+    "quote": "A doctor's certificate is required for an absence from work due to sickness for three or"
+   },
+   {
+    "id": "A18.SJ",
+    "quote": "until they have completed two years of service"
+   }
+  ]
+ },
+ {
+  "id": "bereavement",
+  "topic": "leave",
+  "q": {
+   "en": "How many days do I get when a family member dies?",
+   "es": "¿Cuántos días tengo cuando fallece un familiar?",
+   "pt": "Quantos dias eu tenho quando morre um familiar?"
+  },
+  "a": {
+   "en": "It comes out of your sick leave: up to five days for the death of a spouse, parent, step-parent, child or step-child, and up to three days for a foster child, brother, sister, step-brother, step-sister, grandparent, grandchild, in-laws, aunt, uncle, niece, nephew or any relative living in your household.",
+   "es": "Sale de tu licencia por enfermedad: hasta cinco días por la muerte de cónyuge, padre o madre, padrastro o madrastra, hijo o hijastro, y hasta tres días por hijo de crianza, hermano, hermana, hermanastros, abuelos, nietos, familia política, tíos, sobrinos o cualquier pariente que viva en tu hogar.",
+   "pt": "Sai do seu sick leave: até cinco dias pela morte de cônjuge, pai ou mãe, padrasto ou madrasta, filho ou enteado, e até três dias por filho de criação, irmão, irmã, meio-irmãos, avós, netos, sogros e cunhados, tios, sobrinhos ou qualquer parente que more na sua casa."
+  },
+  "cites": [
+   {
+    "id": "A18.SF",
+    "quote": "Employees may use up to five days of sick leave for the death of a spouse, parent"
+   }
+  ]
+ },
+ {
+  "id": "fmla",
+  "topic": "leave",
+  "q": {
+   "en": "How much family or medical leave can I take?",
+   "es": "¿Cuánta licencia familiar o médica puedo tomar?",
+   "pt": "Quanto de licença familiar ou médica eu posso tirar?"
+  },
+  "a": {
+   "en": "After one year of service and 1250 hours worked in the previous twelve months, up to 12 weeks of FMLA leave with benefits in a rolling year. You can ask for an extension of up to nine more months without pay. The contract says the extension is with benefits for the first 13 weeks (91 calendar days), but the re-employment section speaks of the first 14 weeks of the extension, so the two numbers do not match.",
+   "es": "Después de un año de servicio y 1250 horas trabajadas en los doce meses anteriores, hasta 12 semanas de licencia FMLA con beneficios en un año móvil. Puedes pedir una extensión de hasta nueve meses más sin pago. El contrato dice que la extensión es con beneficios durante las primeras 13 semanas (91 días calendario), pero la sección de reempleo habla de las primeras 14 semanas de la extensión, así que los dos números no coinciden.",
+   "pt": "Depois de um ano de serviço e 1250 horas trabalhadas nos doze meses anteriores, até 12 semanas de licença FMLA com benefícios em um ano móvel. Você pode pedir uma extensão de até mais nove meses sem pagamento. O contrato diz que a extensão é com benefícios nas primeiras 13 semanas (91 dias corridos), mas a seção de reemprego fala das primeiras 14 semanas da extensão, então os dois números não batem."
+  },
+  "cites": [
+   {
+    "id": "A32.SA",
+    "quote": "shall be granted up to 12 weeks of FMLA leave with benefits"
+   },
+   {
+    "id": "A32.SA",
+    "quote": "The extension shall be with benefits for the first 13 weeks (91 calendar days)"
+   },
+   {
+    "id": "A32.SC",
+    "quote": "the first 14 weeks of leave as described under Section A.3"
+   }
+  ],
+  "conflict": true
+ },
+ {
+  "id": "health-cost",
+  "topic": "benefits",
+  "q": {
+   "en": "How much do I pay for health insurance?",
+   "es": "¿Cuánto pago por el seguro médico?",
+   "pt": "Quanto eu pago pelo plano de saúde?"
+  },
+  "a": {
+   "en": "A percent of your biweekly gross base salary: 2.75% from July 2023 to June 2026 and 3.0% from July 2026 to June 2027 if you and your dependents take part in the Get Healthy Program. Without the waiver it is 5.50% and 6.0%. In your first six months you are offered single coverage in the least costly plan, with no supplemental benefits.",
+   "es": "Un porcentaje de tu salario base bruto quincenal: 2.75% de julio de 2023 a junio de 2026 y 3.0% de julio de 2026 a junio de 2027 si tú y tus dependientes participan en el programa Get Healthy. Sin esa exención es 5.50% y 6.0%. En tus primeros seis meses se te ofrece cobertura individual en el plan menos costoso, sin beneficios suplementarios.",
+   "pt": "Um percentual do seu salário-base bruto quinzenal: 2,75% de julho de 2023 a junho de 2026 e 3,0% de julho de 2026 a junho de 2027 se você e os seus dependentes participam do programa Get Healthy. Sem essa isenção é 5,50% e 6,0%. Nos seus primeiros seis meses é oferecida cobertura individual no plano mais barato, sem benefícios suplementares."
+  },
+  "cites": [
+   {
+    "id": "A20.SC",
+    "quote": "employees will contribute a percentage of their biweekly gross base salary toward the cost of coverage"
+   },
+   {
+    "id": "A20.SC",
+    "quote": "For the first six (6) months of employment, the employee will be offered single coverage in the least costly medical plan"
+   }
+  ]
+ },
+ {
+  "id": "grievance-deadline",
+  "topic": "discipline",
+  "q": {
+   "en": "What is the deadline to file a grievance?",
+   "es": "¿Cuál es el plazo para presentar una queja (grievance)?",
+   "pt": "Qual é o prazo para abrir um grievance?"
+  },
+  "a": {
+   "en": "Within seven days of the event, you or the Union representative present the grievance to the Regional Manager (Step One). The contract does not say whether these are calendar or working days, so do not wait. A demotion, suspension or discharge is appealed starting at the second step, also within seven days.",
+   "es": "Dentro de siete días del hecho, tú o el representante de la Unión presentan la queja al Gerente Regional (Paso Uno). El contrato no dice si son días calendario o hábiles, así que no esperes. Un descenso, suspensión o despido se apela desde el segundo paso, también dentro de siete días.",
+   "pt": "Em até sete dias do ocorrido, você ou o representante da Union apresentam o grievance ao Gerente Regional (Passo Um). O contrato não diz se são dias corridos ou úteis, então não espere. Rebaixamento, suspensão ou demissão se recorre a partir do segundo passo, também em sete dias."
+  },
+  "cites": [
+   {
+    "id": "A7.SD",
+    "quote": "Within seven days of the alleged grievance, the employee and/or the Union"
+   },
+   {
+    "id": "A7.SE",
+    "quote": "An employee may appeal a demotion, suspension or discharge beginning at the second step of the grievance procedure"
+   }
+  ]
+ },
+ {
+  "id": "just-cause",
+  "topic": "discipline",
+  "q": {
+   "en": "Can I be disciplined or fired without a reason?",
+   "es": "¿Me pueden disciplinar o despedir sin motivo?",
+   "pt": "Podem me punir ou demitir sem motivo?"
+  },
+  "a": {
+   "en": "No. The Employer cannot demote, suspend, discharge or discipline an employee without just cause, and the Union must be notified within five days. This protection does not apply during the probationary period. Signing a form is not an admission against you.",
+   "es": "No. El Empleador no puede descender, suspender, despedir ni disciplinar a un empleado sin causa justa, y la Unión debe ser notificada dentro de cinco días. Esta protección no aplica durante el período de prueba. Firmar un formulario no es una admisión en tu contra.",
+   "pt": "Não. O Empregador não pode rebaixar, suspender, demitir nem punir um empregado sem justa causa, e a Union tem que ser avisada em até cinco dias. Essa proteção não vale durante o período de experiência. Assinar um formulário não é admissão contra você."
+  },
+  "cites": [
+   {
+    "id": "A7.SE",
+    "quote": "The Employer shall not demote, suspend, discharge, or take any disciplinary action"
+   },
+   {
+    "id": "A23.SF",
+    "quote": "A signature on any form shall not constitute an admission against any employee's"
+   }
+  ]
+ },
+ {
+  "id": "probation",
+  "topic": "job",
+  "q": {
+   "en": "How long is the probationary period?",
+   "es": "¿Cuánto dura el período de prueba?",
+   "pt": "Quanto tempo dura o período de experiência?"
+  },
+  "a": {
+   "en": "90 working days for new and rehired employees, which can be extended another 90 working days by agreement between the Employer and the Union. For a regular part-time employee it cannot last more than six months. During probation you can be discharged for any reason with no recourse.",
+   "es": "90 días hábiles para empleados nuevos y recontratados, que pueden extenderse otros 90 días hábiles por acuerdo entre el Empleador y la Unión. Para un empleado regular de medio tiempo no puede durar más de seis meses. Durante la prueba te pueden despedir por cualquier motivo sin recurso.",
+   "pt": "90 dias úteis para empregados novos e recontratados, que podem ser estendidos por mais 90 dias úteis por acordo entre o Empregador e a Union. Para um part-time regular não pode passar de seis meses. Durante a experiência você pode ser demitido por qualquer motivo, sem recurso."
+  },
+  "cites": [
+   {
+    "id": "A2.SC",
+    "quote": "All new and rehired employees shall serve a probationary period of 90 working"
+   },
+   {
+    "id": "A2.SC",
+    "quote": "shall not exceed six months duration regardless of the number of"
+   }
+  ]
+ },
+ {
+  "id": "cash-shortage",
+  "topic": "job",
+  "q": {
+   "en": "Am I responsible if my register is short?",
+   "es": "¿Soy responsable si mi caja sale con faltante?",
+   "pt": "Sou responsável se o meu caixa der falta?"
+  },
+  "a": {
+   "en": "Only if you were given your own register till, the chance to count your cash and see the register readings at the start and close of your shift, you were the only one allowed to ring on that drawer, and you had a way to lock it. You are not financially responsible for unexplained losses or breakage of inventory.",
+   "es": "Solo si te dieron tu propia caja, la oportunidad de contar tu efectivo y ver las lecturas de la registradora al inicio y al cierre del turno, eras la única persona autorizada para marcar en esa caja y tenías cómo cerrarla con llave. No eres responsable económicamente por pérdidas inexplicadas ni roturas de inventario.",
+   "pt": "Só se você recebeu a sua própria gaveta, teve a chance de contar o dinheiro e ver as leituras do caixa no começo e no fim do turno, era a única pessoa autorizada a registrar naquela gaveta e tinha como trancá-la. Você não responde financeiramente por perdas sem explicação nem por quebra de mercadoria."
+  },
+  "cites": [
+   {
+    "id": "A23.SB",
+    "quote": "Any employee handling cash shall be held responsible for any shortage"
+   },
+   {
+    "id": "A23.SE",
+    "quote": "No employee shall be held financially responsible for unexplained losses or breakage"
+   }
+  ]
+ },
+ {
+  "id": "full-time-opening",
+  "topic": "job",
+  "q": {
+   "en": "How does a part-time clerk get a full-time position?",
+   "es": "¿Cómo pasa un empleado de medio tiempo a tiempo completo?",
+   "pt": "Como um part-time consegue uma vaga full-time?"
+  },
+  "a": {
+   "en": "When the Employer fills a Liquor Store Clerk 1 position from the Intermittent Liquor Store Clerks in the county, it posts the position in all stores in the county and you have ten calendar days to answer by email. Selection is by seniority, provided you were not suspended or demoted in the previous twelve months and had no letter of reprimand in the previous six months. The selected employee serves a thirty working day probation.",
+   "es": "Cuando el Empleador cubre un puesto de Liquor Store Clerk 1 con los Intermittent Liquor Store Clerks del condado, publica el puesto en todas las tiendas del condado y tienes diez días calendario para responder por correo electrónico. La selección es por antigüedad, siempre que no hayas sido suspendido o descendido en los doce meses anteriores ni hayas recibido una carta de reprimenda en los seis meses anteriores. El seleccionado cumple una prueba de treinta días hábiles.",
+   "pt": "Quando o Empregador preenche uma vaga de Liquor Store Clerk 1 com os Intermittent Liquor Store Clerks do condado, ele publica a vaga em todas as lojas do condado e você tem dez dias corridos para responder por e-mail. A escolha é por antiguidade, desde que você não tenha sido suspenso ou rebaixado nos doze meses anteriores nem recebido carta de repreensão nos seis meses anteriores. Quem é escolhido cumpre trinta dias úteis de experiência."
+  },
+  "cites": [
+   {
+    "id": "A9.SC",
+    "quote": "will have ten calendar days to provide written notice via email"
+   },
+   {
+    "id": "A9.SC",
+    "quote": "The selection of an eligible Intermittent Liquor Store Clerk shall be based"
+   }
+  ]
+ },
+ {
+  "id": "contract-end",
+  "topic": "job",
+  "q": {
+   "en": "When does the contract end?",
+   "es": "¿Cuándo vence el contrato?",
+   "pt": "Quando o contrato vence?"
+  },
+  "a": {
+   "en": "The Agreement is effective July 1, 2023 and stays in force up to and including June 30, 2027.",
+   "es": "El Convenio rige desde el 1 de julio de 2023 y sigue vigente hasta el 30 de junio de 2027 inclusive.",
+   "pt": "O Acordo vale desde 1º de julho de 2023 e fica em vigor até 30 de junho de 2027, inclusive."
+  },
+  "cites": [
+   {
+    "id": "A34",
+    "quote": "continue in full force and effect up to and including June 30, 2027"
+   }
+  ]
+ }
+]

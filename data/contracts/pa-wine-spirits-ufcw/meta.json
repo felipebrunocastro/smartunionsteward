@@ -1,0 +1,57 @@
+{
+ "slug": "pa-wine-spirits-ufcw",
+ "employer": "Pennsylvania Liquor Control Board",
+ "location": "Pennsylvania (statewide)",
+ "state": "PA",
+ "union": "UFCW PA Wine and Spirits Council (Local 1776)",
+ "unit": "Liquor Store Clerks and Retail Wine Specialists",
+ "effective": "2023-07-01",
+ "expires": "2027-06-30",
+ "pagesInDocument": 82,
+ "analysis": {
+  "by": "Claude",
+  "date": "2026-12-15",
+  "approved": false
+ },
+ "source": "https://www.pa.gov/content/dam/copapwp-pagov/en/hrmoa/documents/employee-relations/cba-md/documents/cba-ufcw-2023-2027.pdf",
+ "suggestions": {
+  "en": [
+   "What is the deadline to file a grievance?",
+   "How much is Sunday pay?",
+   "How many hours does a part-time clerk get?",
+   "Which holidays are paid?",
+   "How much vacation do I earn?"
+  ],
+  "es": [
+   "¿Cuál es el plazo para presentar una queja (grievance)?",
+   "¿Cuánto pagan el domingo?",
+   "¿Cuántas horas le tocan a un empleado de medio tiempo?",
+   "¿Qué días festivos se pagan?",
+   "¿Cuántas vacaciones acumulo?"
+  ],
+  "pt": [
+   "Qual é o prazo para abrir um grievance?",
+   "Quanto paga o domingo?",
+   "Quantas horas um part-time recebe?",
+   "Quais feriados são pagos?",
+   "Quantas férias eu acumulo?"
+  ]
+ },
+ "faqPublished": false,
+ "pageImages": {
+  "available": true,
+  "skip": [
+   2,
+   3,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78
+  ]
+ }
+}

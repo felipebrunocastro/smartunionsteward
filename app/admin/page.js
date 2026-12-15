@@ -55,9 +55,9 @@ export default function Admin() {
         <div className="kpi"><b>{data.db ? 'ligado' : 'desligado'}</b><span>banco de dados</span></div>
       </div>
 
-      <h2>Contratos publicados</h2>
-      <div className="tbl-wrap"><table className="tbl"><thead><tr><th>Empresa</th><th>Sindicato</th><th>Vence</th><th>Seções</th><th>Respostas prontas</th><th></th></tr></thead>
-        <tbody>{data.contracts.map((c) => (<tr key={c.slug}><td>{c.employer}</td><td>{c.union}</td><td>{c.expires}</td><td>{c.sections}</td><td>{c.faqPublished ? 'publicadas' : <a href={`/review/${c.slug}`}>aguardando a sua aprovação</a>}</td><td><a href={`/c/${c.slug}`}>abrir</a></td></tr>))}</tbody></table></div>
+      <h2>Contratos</h2>
+      <div className="tbl-wrap"><table className="tbl"><thead><tr><th>Empresa</th><th>Sindicato</th><th>Vence</th><th>Seções</th><th>Situação</th><th>Respostas prontas</th><th></th></tr></thead>
+        <tbody>{data.contracts.map((c) => (<tr key={c.slug}><td>{c.employer}</td><td>{c.union}</td><td>{c.expires}</td><td>{c.sections}</td><td>{c.approved ? 'publicado na página inicial' : 'prévia: aguardando a sua aprovação'}</td><td>{c.faqPublished ? `${c.readyAnswers} publicadas` : <a href={`/review/${c.slug}`}>{c.readyAnswers} aguardando a sua aprovação</a>}</td><td><a href={`/c/${c.slug}`}>abrir</a></td></tr>))}</tbody></table></div>
 
       <h2>Uso por dia</h2>
       <div className="tbl-wrap"><table className="tbl"><thead><tr><th>Dia</th><th>Perguntas</th><th>Com IA</th><th>Só busca</th><th>Contradição</th><th>Fora do contrato</th><th>Tempo médio</th></tr></thead>

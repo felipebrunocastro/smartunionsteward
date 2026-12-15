@@ -1,0 +1,94 @@
+[
+ {
+  "id": "N1",
+  "ids": [
+   "A18.S4",
+   "A18.S12"
+  ],
+  "text": "Article 18 Section 4 says \"Hours paid but not worked shall not count as time worked in the calculation of overtime\", and names only paid holidays and jury duty as counted. Section 12 says jury duty, funeral pay and holiday pay all count toward hours worked for weekly overtime. Funeral pay is paid but not worked, so the two sections do not match on it."
+ },
+ {
+  "id": "N2",
+  "ids": [
+   "EXH"
+  ],
+  "text": "The Benefit Exhibit is headed Lufkin, TX, but its text says the corporate health plan \"covers facilities other than the Mayfield, KY facility\". Mayfield, Kentucky is a different plant; the Agreement covers only Lufkin."
+ },
+ {
+  "id": "N3",
+  "ids": [
+   "LOU-3",
+   "A1"
+  ],
+  "text": "The red-circle Letter of Understanding says it is \"made part of the agreement dated June 13, 2021\". This Agreement is dated June 8, 2024, so the letter refers to an earlier agreement."
+ },
+ {
+  "id": "N4",
+  "ids": [
+   "A23.S1",
+   "EXH"
+  ],
+  "text": "Article 23 Section 1 says an employee is eligible for medical, dental, vision and life options \"on the sixtieth (60th) day of employment\". The Benefit Exhibit says enrollment is the \"1st of the month following 60 days\". The two dates can differ by up to a month."
+ },
+ {
+  "id": "N5",
+  "ids": [
+   "A22"
+  ],
+  "text": "Article 22 says the Tuition Reimbursement Program is suspended \"until the Plan of Reorganization (related to the bankruptcy filing) becomes effective\". The Agreement does not say whether that has happened, so the text alone does not tell whether the program is active."
+ },
+ {
+  "id": "N6",
+  "ids": [
+   "A14.ARB-A"
+  ],
+  "text": "In the arbitration clause, the parties \"must so agree within seven (7) days\" on an arbitrator, but the next sentence gives them fourteen (14) days before the demanding party must petition the Federal Mediation and Conciliation Service. The two periods (seven and fourteen days) do not match."
+ },
+ {
+  "id": "N7",
+  "ids": [
+   "A14.STEP3",
+   "A14.ARB-A"
+  ],
+  "text": "Step III says the Company's reply \"shall be mailed\" to the Union, while the ten days to demand arbitration run from the date the Company \"electronically mails its answer\". Step III also says the grievance is \"delivered in person ... and postmarked\", two different ways of sending it."
+ },
+ {
+  "id": "N8",
+  "ids": [
+   "A14.STEP1",
+   "A14.STEP2",
+   "A14.STEP3"
+  ],
+  "text": "The grievance time limits are given in \"days\" (five, three, seven, ten) without saying whether they are calendar or working days."
+ },
+ {
+  "id": "N9",
+  "ids": [
+   "A7.S6"
+  ],
+  "text": "Article 7 Section 6 refers to \"the forty hour period described in paragraph 1 above\", but numbered paragraph 1) of that Section is about hard hats; the forty hours are in the opening, unnumbered paragraph."
+ },
+ {
+  "id": "N10",
+  "ids": [
+   "A20.S7"
+  ],
+  "text": "Article 20 Section 7 gives two time frames for answering a vacation request in the same sentence: \"within twenty-four (24) to forty-eight (48) hours\" if practicable, \"or up to four (4) business days\"."
+ },
+ {
+  "id": "N11",
+  "ids": [
+   "A5",
+   "A13.S1",
+   "A17"
+  ],
+  "text": "Cross-references use Roman numerals (Article V, Article XI, Article XIV, Article IV) while the articles themselves are numbered 1 to 27. The references still point to the matching articles."
+ },
+ {
+  "id": "N12",
+  "ids": [
+   "LOU-3"
+  ],
+  "text": "The red-circle letter lists 21 employees by name. This site does not reproduce the names."
+ }
+]

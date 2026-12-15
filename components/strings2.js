@@ -2,6 +2,7 @@
 export const EXTRA = {
   en: {
     tabFaq: 'Common questions', tabTools: 'Tools', readyTag: 'Reviewed answer',
+    preview: 'Preview. This contract is still under review by the site administrator and is not listed on the home page yet.',
     topics: { pay: 'Pay', hours: 'Hours and overtime', timeoff: 'Vacation and holidays', attendance: 'Attendance', leave: 'Leave', benefits: 'Benefits', discipline: 'Discipline and grievances', job: 'Your job' },
     wasRight: 'Did this help?', yes: 'Yes', no: 'No', thanks: 'Thanks. That helps improve the answers.',
     share: 'Share', shared: 'Copied', viewPage: 'See the original page', hidePage: 'Hide the original page',
@@ -23,6 +24,7 @@ export const EXTRA = {
   },
   es: {
     tabFaq: 'Preguntas comunes', tabTools: 'Herramientas', readyTag: 'Respuesta revisada',
+    preview: 'Vista previa. Este contrato todavía está en revisión por el administrador del sitio y aún no aparece en la página principal.',
     topics: { pay: 'Pago', hours: 'Horas y tiempo extra', timeoff: 'Vacaciones y feriados', attendance: 'Asistencia', leave: 'Permisos', benefits: 'Beneficios', discipline: 'Disciplina y quejas', job: 'Tu puesto' },
     wasRight: '¿Te sirvió?', yes: 'Sí', no: 'No', thanks: 'Gracias. Eso ayuda a mejorar las respuestas.',
     share: 'Compartir', shared: 'Copiado', viewPage: 'Ver la página original', hidePage: 'Ocultar la página original',
@@ -44,6 +46,7 @@ export const EXTRA = {
   },
   pt: {
     tabFaq: 'Dúvidas comuns', tabTools: 'Ferramentas', readyTag: 'Resposta conferida',
+    preview: 'Prévia. Este contrato ainda está em revisão pelo administrador do site e ainda não aparece na página inicial.',
     topics: { pay: 'Salário', hours: 'Horas e hora extra', timeoff: 'Férias e feriados', attendance: 'Faltas', leave: 'Licenças', benefits: 'Benefícios', discipline: 'Disciplina e grievance', job: 'O seu emprego' },
     wasRight: 'Isso ajudou?', yes: 'Sim', no: 'Não', thanks: 'Obrigado. Isso ajuda a melhorar as respostas.',
     share: 'Compartilhar', shared: 'Copiado', viewPage: 'Ver a página original', hidePage: 'Esconder a página original',
