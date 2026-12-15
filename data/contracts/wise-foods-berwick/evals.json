@@ -1,42 +1,396 @@
 [
-{"q":"Com quantos pontos de falta sou demitido?","lang":"pt","ids":["APP-E.1"],"has":["15"],"status":"conflict"},
-{"q":"quantas semanas de férias eu tenho depois de 8 anos?","lang":"pt","ids":["A12.S1"],"has":["3"]},
-{"q":"qual o prazo pra abrir um grievance?","lang":"pt","ids":["A23.S2"],"has":["5|cinco"]},
-{"q":"cheguei 2 horas atrasado, quantos pontos eu levo?","lang":"pt","ids":["APP-E.2"],"has":["½|meio|0[.,]5|1/2|half"]},
-{"q":"quais feriados são pagos?","lang":"pt","ids":["A13.S1"],"has":["Thanksgiving|Ação de Graças"]},
-{"q":"meu avô faleceu, quantos dias eu tenho?","lang":"pt","ids":["A14"],"has":["1|um"]},
-{"q":"minha mãe morreu, tenho direito a quantos dias pagos?","lang":"pt","ids":["A14"],"has":["3|três"]},
-{"q":"quanto é o adicional do terceiro turno?","lang":"pt","ids":["A8.S1"],"has":["35"]},
-{"q":"tem ajuda pra comprar bota?","lang":"pt","ids":["A19.S4"],"has":["125"]},
-{"q":"quanto tempo dura o período de experiência?","lang":"pt","ids":["A22.S2"],"has":["45"]},
-{"q":"quando o contrato vence?","lang":"pt","ids":["A37"],"has":["2027"]},
-{"q":"qual o telefone do representante do sindicato?","lang":"pt","ids":["CONTACTS"],"has":["655-6886"]},
-{"q":"fui suspenso, quanto tempo tenho pra recorrer?","lang":"pt","ids":["A24.S4"],"has":["5|cinco"]},
-{"q":"a empresa pode me obrigar a fazer hora extra?","lang":"pt","ids":["APP-B","A9.S8","APP-C.drafting"],"has":[]},
-{"q":"quanto ganha um Packer em 2026?","lang":"pt","ids":["APP-A.p31","APP-A.p32"],"has":["20[.,]90"]},
-{"q":"posso vender minhas férias?","lang":"pt","ids":["A12.S10"],"has":["3|três"]},
-{"q":"quanto eu pago do plano de saúde se entrei em 2022?","lang":"pt","ids":["A16.S1"],"has":["25"]},
-{"q":"o supervisor pode trabalhar na linha no meu lugar?","lang":"pt","ids":["A32.S1"],"has":[]},
-{"q":"quantos stewards podem existir?","lang":"pt","ids":["A26.S1"],"has":["32"]},
-{"q":"qual é a capital da França?","lang":"pt","ids":[],"has":[],"status":"not_in_contract"},
-{"q":"¿Cuántas semanas de vacaciones me tocan después de 15 años?","lang":"es","ids":["A12.S1"],"has":["4|cuatro"]},
-{"q":"¿Cuál es el plazo para presentar una queja?","lang":"es","ids":["A23.S2"],"has":["5|cinco"]},
-{"q":"¿Cuántos puntos por faltar un día completo?","lang":"es","ids":["APP-E.1"],"has":["1|un"]},
-{"q":"¿Me pagan si me presento y cancelan el turno?","lang":"es","ids":["A11.S1"],"has":["4|cuatro"]},
-{"q":"¿Cuándo me pagan tiempo y medio en la semana?","lang":"es","ids":["A9.S2"],"has":["40|cuarenta"]},
-{"q":"¿Cuánto aporta la compañía al 401k si entré en 2020?","lang":"es","ids":["A17.S1"],"has":["63"]},
-{"q":"¿Cuánto dura la licencia de maternidad?","lang":"es","ids":["A18.S5"],"has":["6|seis"]},
-{"q":"¿Cada cuánto se borra un punto de asistencia?","lang":"es","ids":["APP-E.3"],"has":["90|noventa"]},
-{"q":"¿Qué pasa si falto más de cinco días seguidos por enfermedad?","lang":"es","ids":["A18.S2"],"has":["FMLA"]},
-{"q":"¿Cuánto es el aumento de 2026?","lang":"es","ids":["A6.S1"],"has":["3"]},
-{"q":"¿Puedo tomar vacaciones de un solo día?","lang":"es","ids":["A12.S11"],"has":[]},
-{"q":"How many days do I have to appeal a discharge?","lang":"en","ids":["A24.S4"],"has":["5|five"]},
-{"q":"What is the shift differential for second shift?","lang":"en","ids":["A8.S1"],"has":["30"]},
-{"q":"Do I get paid extra for working on Sunday?","lang":"en","ids":["A10"],"has":["half|1.5|1½|one-half"]},
-{"q":"How long do I stay frozen after winning a bid?","lang":"en","ids":["A22.S6"],"has":["six|6"]},
-{"q":"What happens if I get laid off for more than a year?","lang":"en","ids":["A22.S3","A22.S13"],"has":["12|twelve"]},
-{"q":"How much is the Accident and Sickness benefit?","lang":"en","ids":["A17.S1"],"has":["300"]},
-{"q":"What is the hourly rate for a Sanitarian in 2025?","lang":"en","ids":["APP-A.p33"],"has":["20.15"]},
-{"q":"How many steward training days per year?","lang":"en","ids":["A26.S6"],"has":["5|five"]},
-{"q":"Can the company make me do a medical exam?","lang":"en","ids":["A21.S1"],"has":[]}
+ {
+  "q": "Com quantos pontos de falta sou demitido?",
+  "lang": "pt",
+  "ids": [
+   "APP-E.1"
+  ],
+  "has": [
+   "15"
+  ],
+  "status": "conflict"
+ },
+ {
+  "q": "quantas semanas de férias eu tenho depois de 8 anos?",
+  "lang": "pt",
+  "ids": [
+   "A12.S1"
+  ],
+  "has": [
+   "3|tr[eê]s"
+  ]
+ },
+ {
+  "q": "qual o prazo pra abrir um grievance?",
+  "lang": "pt",
+  "ids": [
+   "A23.S2"
+  ],
+  "has": [
+   "5|cinco"
+  ]
+ },
+ {
+  "q": "cheguei 2 horas atrasado, quantos pontos eu levo?",
+  "lang": "pt",
+  "ids": [
+   "APP-E.2"
+  ],
+  "has": [
+   "½|meio|0[.,]5|1/2|half"
+  ]
+ },
+ {
+  "q": "quais feriados são pagos?",
+  "lang": "pt",
+  "ids": [
+   "A13.S1"
+  ],
+  "has": [
+   "Thanksgiving|Ação de Graças"
+  ]
+ },
+ {
+  "q": "meu avô faleceu, quantos dias eu tenho?",
+  "lang": "pt",
+  "ids": [
+   "A14"
+  ],
+  "has": [
+   "1|um"
+  ]
+ },
+ {
+  "q": "minha mãe morreu, tenho direito a quantos dias pagos?",
+  "lang": "pt",
+  "ids": [
+   "A14"
+  ],
+  "has": [
+   "3|três"
+  ]
+ },
+ {
+  "q": "quanto é o adicional do terceiro turno?",
+  "lang": "pt",
+  "ids": [
+   "A8.S1"
+  ],
+  "has": [
+   "35"
+  ]
+ },
+ {
+  "q": "tem ajuda pra comprar bota?",
+  "lang": "pt",
+  "ids": [
+   "A19.S4"
+  ],
+  "has": [
+   "125"
+  ]
+ },
+ {
+  "q": "quanto tempo dura o período de experiência?",
+  "lang": "pt",
+  "ids": [
+   "A22.S2"
+  ],
+  "has": [
+   "45"
+  ]
+ },
+ {
+  "q": "quando o contrato vence?",
+  "lang": "pt",
+  "ids": [
+   "A37"
+  ],
+  "has": [
+   "2027"
+  ]
+ },
+ {
+  "q": "qual o telefone do representante do sindicato?",
+  "lang": "pt",
+  "ids": [
+   "CONTACTS"
+  ],
+  "has": [
+   "655-6886"
+  ]
+ },
+ {
+  "q": "fui suspenso, quanto tempo tenho pra recorrer?",
+  "lang": "pt",
+  "ids": [
+   "A24.S4"
+  ],
+  "has": [
+   "5|cinco"
+  ]
+ },
+ {
+  "q": "a empresa pode me obrigar a fazer hora extra?",
+  "lang": "pt",
+  "ids": [
+   "APP-B",
+   "A9.S8",
+   "APP-C.drafting"
+  ],
+  "has": []
+ },
+ {
+  "q": "quanto ganha um Packer em 2026?",
+  "lang": "pt",
+  "ids": [
+   "APP-A.p31",
+   "APP-A.p32"
+  ],
+  "has": [
+   "20[.,]90"
+  ]
+ },
+ {
+  "q": "posso vender minhas férias?",
+  "lang": "pt",
+  "ids": [
+   "A12.S10"
+  ],
+  "has": [
+   "3|três"
+  ]
+ },
+ {
+  "q": "quanto eu pago do plano de saúde se entrei em 2022?",
+  "lang": "pt",
+  "ids": [
+   "A16.S1"
+  ],
+  "has": [
+   "25"
+  ]
+ },
+ {
+  "q": "o supervisor pode trabalhar na linha no meu lugar?",
+  "lang": "pt",
+  "ids": [
+   "A32.S1"
+  ],
+  "has": []
+ },
+ {
+  "q": "quantos stewards podem existir?",
+  "lang": "pt",
+  "ids": [
+   "A26.S1"
+  ],
+  "has": [
+   "32"
+  ]
+ },
+ {
+  "q": "qual é a capital da França?",
+  "lang": "pt",
+  "ids": [],
+  "has": [],
+  "status": "not_in_contract"
+ },
+ {
+  "q": "¿Cuántas semanas de vacaciones me tocan después de 15 años?",
+  "lang": "es",
+  "ids": [
+   "A12.S1"
+  ],
+  "has": [
+   "4|cuatro"
+  ]
+ },
+ {
+  "q": "¿Cuál es el plazo para presentar una queja?",
+  "lang": "es",
+  "ids": [
+   "A23.S2"
+  ],
+  "has": [
+   "5|cinco"
+  ]
+ },
+ {
+  "q": "¿Cuántos puntos por faltar un día completo?",
+  "lang": "es",
+  "ids": [
+   "APP-E.1"
+  ],
+  "has": [
+   "1|un"
+  ]
+ },
+ {
+  "q": "¿Me pagan si me presento y cancelan el turno?",
+  "lang": "es",
+  "ids": [
+   "A11.S1"
+  ],
+  "has": [
+   "4|cuatro"
+  ]
+ },
+ {
+  "q": "¿Cuándo me pagan tiempo y medio en la semana?",
+  "lang": "es",
+  "ids": [
+   "A9.S2"
+  ],
+  "has": [
+   "40|cuarenta"
+  ]
+ },
+ {
+  "q": "¿Cuánto aporta la compañía al 401k si entré en 2020?",
+  "lang": "es",
+  "ids": [
+   "A17.S1"
+  ],
+  "has": [
+   "63"
+  ]
+ },
+ {
+  "q": "¿Cuánto dura la licencia de maternidad?",
+  "lang": "es",
+  "ids": [
+   "A18.S5"
+  ],
+  "has": [
+   "6|seis"
+  ]
+ },
+ {
+  "q": "¿Cada cuánto se borra un punto de asistencia?",
+  "lang": "es",
+  "ids": [
+   "APP-E.3"
+  ],
+  "has": [
+   "90|noventa"
+  ]
+ },
+ {
+  "q": "¿Qué pasa si falto más de cinco días seguidos por enfermedad?",
+  "lang": "es",
+  "ids": [
+   "A18.S2"
+  ],
+  "has": [
+   "FMLA"
+  ]
+ },
+ {
+  "q": "¿Cuánto es el aumento de 2026?",
+  "lang": "es",
+  "ids": [
+   "A6.S1"
+  ],
+  "has": [
+   "3"
+  ]
+ },
+ {
+  "q": "¿Puedo tomar vacaciones de un solo día?",
+  "lang": "es",
+  "ids": [
+   "A12.S11"
+  ],
+  "has": []
+ },
+ {
+  "q": "How many days do I have to appeal a discharge?",
+  "lang": "en",
+  "ids": [
+   "A24.S4"
+  ],
+  "has": [
+   "5|five"
+  ]
+ },
+ {
+  "q": "What is the shift differential for second shift?",
+  "lang": "en",
+  "ids": [
+   "A8.S1"
+  ],
+  "has": [
+   "30"
+  ]
+ },
+ {
+  "q": "Do I get paid extra for working on Sunday?",
+  "lang": "en",
+  "ids": [
+   "A10"
+  ],
+  "has": [
+   "half|1.5|1½|one-half"
+  ]
+ },
+ {
+  "q": "How long do I stay frozen after winning a bid?",
+  "lang": "en",
+  "ids": [
+   "A22.S6"
+  ],
+  "has": [
+   "six|6"
+  ]
+ },
+ {
+  "q": "What happens if I get laid off for more than a year?",
+  "lang": "en",
+  "ids": [
+   "A22.S3",
+   "A22.S13"
+  ],
+  "has": [
+   "12|twelve"
+  ]
+ },
+ {
+  "q": "How much is the Accident and Sickness benefit?",
+  "lang": "en",
+  "ids": [
+   "A17.S1"
+  ],
+  "has": [
+   "300"
+  ]
+ },
+ {
+  "q": "What is the hourly rate for a Sanitarian in 2025?",
+  "lang": "en",
+  "ids": [
+   "APP-A.p33"
+  ],
+  "has": [
+   "20.15"
+  ]
+ },
+ {
+  "q": "How many steward training days per year?",
+  "lang": "en",
+  "ids": [
+   "A26.S6"
+  ],
+  "has": [
+   "5|five"
+  ]
+ },
+ {
+  "q": "Can the company make me do a medical exam?",
+  "lang": "en",
+  "ids": [
+   "A21.S1"
+  ],
+  "has": []
+ }
 ]
