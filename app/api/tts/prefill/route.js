@@ -18,9 +18,10 @@ export async function GET(req) {
   const topics = (url.searchParams.get('topics') || '').split(',').filter(Boolean);
   const from = Math.max(0, Number(url.searchParams.get('from') || 0));
   const n = Math.min(8, Math.max(1, Number(url.searchParams.get('n') || 6)));
+  const langs = (url.searchParams.get('langs') || 'en,es,pt').split(',').filter((l) => ['en', 'es', 'pt'].includes(l));
   const items = pack.faq.filter((f) => !topics.length || topics.includes(f.topic));
   const jobs = [];
-  for (const f of items.slice(from, from + n)) for (const lang of ['en', 'es', 'pt']) jobs.push({ id: f.id, lang, text: cleanForSpeech(f.a[lang]) });
+  for (const f of items.slice(from, from + n)) for (const lang of langs) jobs.push({ id: f.id, lang, text: cleanForSpeech(f.a[lang]) });
   const out = [];
   let i = 0;
   const worker = async () => {
