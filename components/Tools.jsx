@@ -90,6 +90,7 @@ function BarcodeLink() {
       <h2>{t.bcTitle}</h2>
       <p className="tool-note">{t.bcIntro}</p>
       <a className="bc-open" href="/barcodes">📇 {t.bcOpen}</a>
+      <a className="bc-open" href="/hours">⏱ {t.hoursOpen}</a>
     </section>
   );
 }
