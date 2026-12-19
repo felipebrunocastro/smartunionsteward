@@ -17,7 +17,7 @@ const store = (v) => { try { localStorage.setItem(KEY, JSON.stringify(v)); } cat
 const pad = (n) => String(n).padStart(2, '0');
 const ymd = (d) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
 const hm = (d) => `${pad(d.getHours())}:${pad(d.getMinutes())}`;
-const durHm = (h) => { const m = Math.round(h * 60); return `${Math.floor(m / 60)}h ${pad(m % 60)}m`; };
+const durHm = (h) => { const m = Math.round(h * 60); return `${Math.floor(m / 60)}h${pad(m % 60)}`; };
 const hours = (day) => {
   const [a, b] = [day.start, day.end].map((x) => { const [h, m] = x.split(':').map(Number); return h * 60 + m; });
   let mins = b - a; if (mins <= 0) mins += 1440; // shift past midnight
@@ -42,7 +42,7 @@ export default function Hours({ contracts }) {
   const c = contracts.find((x) => x.slug === setup.slug);
   const rule = c?.rule;
   const setS = (k, v) => put({ ...data, setup: { ...setup, [k]: v } });
-  const dur = (h) => (setup.fmt === 'dec' ? `${h.toFixed(2)} h` : durHm(h));
+  const dur = durHm; // always hours and minutes, e.g. 8h30
   const otOn = setup.ot !== false;
   const blank = () => ({ date: ymd(new Date()), start: '07:00', end: '15:30', brk: String(rule?.breakMin ?? 30), tag: setup.defTag || 'regular', note: '', early: false, reason: 'own', point: 'unknown' });
 
@@ -132,7 +132,6 @@ export default function Hours({ contracts }) {
               {rule?.dailyNeedsFullWeek ? <label className="check"><input type="checkbox" checked={setup.full !== false} onChange={(e) => setS('full', e.target.checked)} /> {t.full}</label> : null}
               <h3 className="grp">{t.grpPrefs}</h3>
               <div className="row2">
-                <label>{t.fmt}<select value={setup.fmt || 'hm'} onChange={(e) => setS('fmt', e.target.value)}><option value="hm">{t.fmtHm}</option><option value="dec">{t.fmtDec}</option></select></label>
                 <label>{t.defTag}<select value={setup.defTag || 'regular'} onChange={(e) => setS('defTag', e.target.value)}>{Object.entries(t.tags).map(([k, v]) => <option key={k} value={k}>{v}</option>)}</select></label>
               </div>
               <label className="check switch"><input type="checkbox" checked={setup.askDel !== false} onChange={(e) => setS('askDel', e.target.checked)} /> <b>{t.askDel}</b></label>
