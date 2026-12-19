@@ -365,3 +365,6 @@ mark { background: var(--vest); color: var(--navy); padding: 1px 2px; border-rad
 .modal-box .bc-actions button { padding: 11px 16px; border-radius: 12px; border: 0; background: #16a34a; color: #fff; font-weight: 700; font-size: 1rem; }
 .modal-box .bc-actions button.ghost { background: #e5e7eb; color: #111827; }
 .modal-box .big { font-size: 1.05rem; background: #f0fdf4; border-radius: 10px; padding: 8px 10px; }
+
+.hours-page .ded-box { grid-column: 1 / -1; display: grid; gap: 8px; background: #f8fafc; border: 1px solid #e5e7eb; border-radius: 12px; padding: 10px; }
+.hours-page .ded-box .tool-note { margin: 0; }
