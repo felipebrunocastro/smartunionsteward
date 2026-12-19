@@ -12,6 +12,7 @@ export default function HoursPage() {
       slug: c.slug, employer: c.employer, location: c.location || '',
       rule: OT_RULES[c.slug] || { daily: null, weekly: 40, breakMin: 30, note: null },
       shifts: SHIFTS[c.slug] || [],
+      grievance: p.tools?.grievance || null,
       effective: w?.effective || [],
       rows: (w?.rows || []).map((r) => ({ label: [r.deptName || r.dept, r.job].filter(Boolean).join(' · '), rates: r.rates })),
     };

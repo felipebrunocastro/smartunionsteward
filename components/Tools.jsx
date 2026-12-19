@@ -102,6 +102,22 @@ function AppCards() {
         <b>{t.bcOpen}</b>
         <small>{t.bcSub}</small>
       </a>
+      <a className="app-card ac-grv" href="/grievance">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="12" y="6" width="36" height="48" rx="6" fill="#fff" opacity=".18" /><rect x="15" y="9" width="30" height="42" rx="4" fill="none" stroke="#fff" strokeWidth="3.5" /><path d="M21 20h18M21 28h18M21 36h10" stroke="#fff" strokeWidth="3.5" strokeLinecap="round" /><path d="M40 44l12-12 5 5-12 12h-5z" fill="#facc15" /></svg>
+        <b>{t.grvOpen}</b>
+        <small>{t.grvSub}</small>
+      </a>
+      <a className="app-card ac-cal" href="/calendar">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="12" width="48" height="44" rx="8" fill="#fff" opacity=".18" /><rect x="11" y="16" width="42" height="37" rx="5" fill="none" stroke="#fff" strokeWidth="3.5" /><path d="M11 26h42" stroke="#fff" strokeWidth="3.5" /><rect x="20" y="8" width="4" height="12" rx="2" fill="#fff" /><rect x="40" y="8" width="4" height="12" rx="2" fill="#fff" /><path d="M32 31l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z" fill="#facc15" /></svg>
+        <b>{t.calOpen}</b>
+        <small>{t.calSub}</small>
+      </a>
+      <a className="app-card ac-notes" href="/notes">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="8" width="44" height="50" rx="7" fill="#fff" opacity=".18" /><rect x="14" y="12" width="36" height="42" rx="4" fill="none" stroke="#fff" strokeWidth="3.5" /><path d="M21 24h22M21 32h22M21 40h14" stroke="#fff" strokeWidth="3.5" strokeLinecap="round" /><circle cx="46" cy="46" r="8" fill="#facc15" /><path d="M42.5 46h7M46 42.5v7" stroke="#7c2d12" strokeWidth="2.5" strokeLinecap="round" /></svg>
+        <b>{t.notesOpen}</b>
+        <small>{t.notesSub}</small>
+      </a>
+      <p className="apps-note">💾 {t.appsNote}</p>
     </nav>
   );
 }
