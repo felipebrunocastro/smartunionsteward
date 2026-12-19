@@ -38,6 +38,7 @@ export default function Tools({ tools, onCite, labels }) {
 
   return (
     <div className="tools">
+      <AppCards />
       {tools.attendance ? (<section className="tool">
         <h2>{t.ptsTitle}</h2><p className="muted">{t.ptsIntro}</p>
         <Num label={t.ptsFull} value={p.full} onChange={(v) => setP({ ...p, full: v })} />
@@ -78,19 +79,24 @@ export default function Tools({ tools, onCite, labels }) {
         <p className="muted small">{tx(w.note, t.wageNote)}</p>
         {row ? src((idx >= 0 && row.sections?.[idx]) || row.section) : null} {w.noteSection ? src(w.noteSection) : (labels['APP-A.note'] ? src('APP-A.note') : null)}
       </section>) : null}
-    <BarcodeLink />
     </div>
   );
 }
 
-function BarcodeLink() {
+function AppCards() {
   const { t } = useLangBc();
   return (
-    <section className="tool">
-      <h2>{t.bcTitle}</h2>
-      <p className="tool-note">{t.bcIntro}</p>
-      <a className="bc-open" href="/barcodes">📇 {t.bcOpen}</a>
-      <a className="bc-open" href="/hours">⏱ {t.hoursOpen}</a>
-    </section>
+    <nav className="app-cards" aria-label={t.bcTitle}>
+      <a className="app-card ac-hours" href="/hours">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="34" r="22" fill="#fff" opacity=".18" /><circle cx="32" cy="34" r="18" fill="none" stroke="#fff" strokeWidth="4" /><path d="M32 22v12l8 6" fill="none" stroke="#facc15" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" /><rect x="26" y="6" width="12" height="6" rx="2" fill="#fff" /><path d="M48 14l4-4" stroke="#fff" strokeWidth="4" strokeLinecap="round" /></svg>
+        <b>{t.hoursOpen}</b>
+        <small>{t.hoursSub}</small>
+      </a>
+      <a className="app-card ac-codes" href="/barcodes">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="12" width="52" height="40" rx="8" fill="#fff" opacity=".18" />{[12, 17, 20, 26, 29, 34, 39, 42, 47, 51].map((x, i) => <rect key={x} x={x} y="20" width={i % 3 === 0 ? 3 : 2} height="20" fill="#fff" />)}<rect x="10" y="44" width="44" height="3" rx="1.5" fill="#facc15" /></svg>
+        <b>{t.bcOpen}</b>
+        <small>{t.bcSub}</small>
+      </a>
+    </nav>
   );
 }

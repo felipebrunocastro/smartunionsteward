@@ -304,3 +304,12 @@ mark { background: var(--vest); color: var(--navy); padding: 1px 2px; border-rad
 
 .hours-page .grp { margin: 10px 0 0; font-size: .78rem; letter-spacing: .06em; text-transform: uppercase; color: #6b7280; border-top: 1px solid #e5e7eb; padding-top: 10px; }
 .hours-page label.switch input { width: 22px; height: 22px; accent-color: #15803d; }
+
+.app-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 4px 0 16px; }
+.app-card { display: grid; gap: 4px; justify-items: start; padding: 14px; border-radius: 18px; color: #fff; text-decoration: none; box-shadow: 0 6px 16px rgba(16,27,59,.18); transition: transform .12s; }
+.app-card:active { transform: scale(.97); }
+.app-card svg { width: 46px; height: 46px; margin-bottom: 4px; }
+.app-card b { font-size: 1.05rem; line-height: 1.2; }
+.app-card small { opacity: .85; font-size: .8rem; line-height: 1.25; }
+.ac-hours { background: linear-gradient(135deg, #15803d, #0f5132); }
+.ac-codes { background: linear-gradient(135deg, #1e3a8a, #101b3b); }
