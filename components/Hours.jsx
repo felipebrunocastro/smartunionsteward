@@ -81,7 +81,7 @@ export default function Hours({ contracts }) {
 
   const exportCsv = async () => {
     const rows = [['date', 'start', 'end', 'unpaid_break_min', 'hours', 'tag', 'left_early', 'reason', 'point', 'note']];
-    for (const d of data.days) rows.push([d.date, d.start, d.end, d.brk, hours(d).toFixed(2), d.tag || 'regular', d.early ? 'yes' : 'no', d.early ? d.reason : '', d.early ? d.point : '', (d.note || '').replace(/"/g, "'")]);
+    for (const d of data.days) rows.push([d.date, d.start, d.end, d.brk, durHm(hours(d)), d.tag || 'regular', d.early ? 'yes' : 'no', d.early ? d.reason : '', d.early ? d.point : '', (d.note || '').replace(/"/g, "'")]);
     const csv = rows.map((r) => r.map((x) => `"${x ?? ''}"`).join(',')).join('\n');
     const file = new File([csv], 'my-hours.csv', { type: 'text/csv' });
     try { if (navigator.canShare?.({ files: [file] })) { await navigator.share({ files: [file], title: t.title }); return; } } catch { /* fall back to download */ }
