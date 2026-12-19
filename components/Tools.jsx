@@ -3,6 +3,7 @@ import { useMemo, useState } from 'react';
 import { useLang } from './Lang.jsx';
 
 import { iso, deadlineFor } from './deadlines.js';
+import { useLang as useLangBc } from './Lang.jsx';
 export { grievanceDeadline, calendarDeadline, weekdaysAfterDeadline, calendarAfterDeadline, deadlineFor } from './deadlines.js';
 
 function Num({ label, value, onChange }) {
@@ -77,6 +78,18 @@ export default function Tools({ tools, onCite, labels }) {
         <p className="muted small">{tx(w.note, t.wageNote)}</p>
         {row ? src((idx >= 0 && row.sections?.[idx]) || row.section) : null} {w.noteSection ? src(w.noteSection) : (labels['APP-A.note'] ? src('APP-A.note') : null)}
       </section>) : null}
+    <BarcodeLink />
     </div>
+  );
+}
+
+function BarcodeLink() {
+  const { t } = useLangBc();
+  return (
+    <section className="tool">
+      <h2>{t.bcTitle}</h2>
+      <p className="tool-note">{t.bcIntro}</p>
+      <a className="bc-open" href="/barcodes">📇 {t.bcOpen}</a>
+    </section>
   );
 }
