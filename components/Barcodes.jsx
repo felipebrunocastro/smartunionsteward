@@ -37,6 +37,7 @@ export default function Barcodes() {
   const [scan, setScan] = useState(false);
   const [canScan, setCanScan] = useState(false);
   const [msg, setMsg] = useState('');
+  const [editing, setEditing] = useState(null);
   const video = useRef(null);
 
   useEffect(() => { setList(load()); setCanScan('BarcodeDetector' in window && !!navigator.mediaDevices?.getUserMedia); }, []);
@@ -69,10 +70,13 @@ export default function Barcodes() {
     const v = value.trim(); if (!v) return;
     if (type === 'CODE39' && !/^[0-9A-Z .$/+%-]+$/.test(v)) { setMsg(t.bcBad39); return; }
     if (type === 'CODE128' && /[^\x00-\x7F]/.test(v)) { setMsg(t.bcBad128); return; }
-    const next = [...list, { id: Date.now(), name: name.trim() || v, value: v, type }];
+    const item = { id: editing || Date.now(), name: name.trim() || v, value: v, type };
+    const next = editing ? list.map((x) => (x.id === editing ? item : x)) : [...list, item];
     if (!save(next)) { setMsg(t.bcNoSave); return; }
-    setList(next); setName(''); setValue(''); setMsg('');
+    setList(next); setName(''); setValue(''); setMsg(''); setEditing(null);
   };
+  const edit = (it) => { setEditing(it.id); setName(it.name); setValue(it.value); setType(it.type); setMsg(''); setTimeout(() => document.getElementById('bc-form')?.scrollIntoView({ behavior: 'smooth' }), 50); };
+  const cancelEdit = () => { setEditing(null); setName(''); setValue(''); setMsg(''); };
   const remove = (id) => { if (!window.confirm(t.bcConfirm)) return; const next = list.filter((x) => x.id !== id); save(next); setList(next); };
 
   return (
@@ -87,12 +91,16 @@ export default function Barcodes() {
                 <strong>{it.name}</strong>
                 <Code item={it} />
               </button>
+              <div className="bc-side">
+              <button type="button" className="bc-edit" onClick={() => edit(it)} aria-label={`${t.bcEdit}: ${it.name}`}>✏️</button>
               <button type="button" className="bc-del" onClick={() => remove(it.id)} aria-label={`${t.bcDelete}: ${it.name}`}>🗑</button>
+              </div>
             </li>
           ))}
         </ul>
       ) : <p className="muted">{t.bcEmpty}</p>}
-      <form className="bc-form" onSubmit={add}>
+      <form id="bc-form" className={`bc-form${editing ? ' editing' : ''}`} onSubmit={add}>
+        {editing ? <p className="bc-editing">✏️ {t.bcEditing}</p> : null}
         <label>{t.bcName}<input value={name} onChange={(e) => setName(e.target.value)} placeholder={t.bcNamePh} maxLength={40} /></label>
         <label>{t.bcValue}<input value={value} onChange={(e) => setValue(e.target.value)} placeholder="123456789" maxLength={200} autoCapitalize="characters" /></label>
         <label>{t.bcType}
@@ -104,7 +112,8 @@ export default function Barcodes() {
         </label>
         <div className="bc-actions">
           {canScan ? <button type="button" onClick={() => setScan(true)}>📷 {t.bcScan}</button> : null}
-          <button type="submit" disabled={!value.trim()}>{t.bcAdd}</button>
+          <button type="submit" disabled={!value.trim()}>{editing ? t.bcUpdate : t.bcAdd}</button>
+          {editing ? <button type="button" className="ghost" onClick={cancelEdit}>{t.bcCancel}</button> : null}
         </div>
         {msg ? <p className="bc-msg">{msg}</p> : null}
       </form>

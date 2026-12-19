@@ -92,6 +92,11 @@ function AppCards() {
         <b>{t.hoursOpen}</b>
         <small>{t.hoursSub}</small>
       </a>
+      <a className="app-card ac-att" href="/attendance">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="10" width="44" height="46" rx="7" fill="#fff" opacity=".18" /><rect x="14" y="16" width="36" height="36" rx="5" fill="none" stroke="#fff" strokeWidth="3.5" /><rect x="22" y="8" width="4" height="12" rx="2" fill="#fff" /><rect x="38" y="8" width="4" height="12" rx="2" fill="#fff" /><circle cx="25" cy="32" r="4" fill="#facc15" /><circle cx="39" cy="32" r="4" fill="#4ade80" /><circle cx="25" cy="43" r="4" fill="#fff" /><circle cx="39" cy="43" r="4" fill="#f87171" /></svg>
+        <b>{t.attOpen}</b>
+        <small>{t.attSub}</small>
+      </a>
       <a className="app-card ac-codes" href="/barcodes">
         <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="12" width="52" height="40" rx="8" fill="#fff" opacity=".18" />{[12, 17, 20, 26, 29, 34, 39, 42, 47, 51].map((x, i) => <rect key={x} x={x} y="20" width={i % 3 === 0 ? 3 : 2} height="20" fill="#fff" />)}<rect x="10" y="44" width="44" height="3" rx="1.5" fill="#facc15" /></svg>
         <b>{t.bcOpen}</b>

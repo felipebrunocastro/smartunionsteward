@@ -313,3 +313,26 @@ mark { background: var(--vest); color: var(--navy); padding: 1px 2px; border-rad
 .app-card small { opacity: .85; font-size: .8rem; line-height: 1.25; }
 .ac-hours { background: linear-gradient(135deg, #15803d, #0f5132); }
 .ac-codes { background: linear-gradient(135deg, #1e3a8a, #101b3b); }
+
+.barcodes .bc-side { display: grid; gap: 6px; }
+.barcodes .bc-edit { background: #fff; border: 1.5px solid #93c5fd; border-radius: 12px; padding: 0 10px; }
+.barcodes .bc-form.editing { outline: 2px solid #93c5fd; border-radius: 12px; padding: 8px; }
+.barcodes .bc-editing { margin: 0; font-weight: 700; color: #1e3a8a; }
+.barcodes .ghost { background: #e5e7eb !important; color: #111 !important; }
+/* attendance calculator: every box the same size */
+.num-row input[type="number"] { flex: 0 0 78px; width: 78px; height: 46px; box-sizing: border-box; }
+
+.ac-att { background: linear-gradient(135deg, #b45309, #7c2d12); }
+.app-cards .app-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.att-page .att-total { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.att-page .att-total p { margin: 0; background: #f3f4f6; border-radius: 12px; padding: 10px; display: grid; }
+.att-page .att-total span { font-size: .8rem; color: #6b7280; }
+.att-page .att-total b { font-size: 1.9rem; }
+.att-page .att-total b.g { color: #15803d; }
+.att-page .att-total.hot p:first-child { background: #fee2e2; }
+.att-page .warn { background: #fef3c7; border-radius: 10px; padding: 8px 10px; font-size: .9rem; }
+.att-page .att-list { list-style: none; padding: 0; margin: 12px 0; display: grid; gap: 8px; }
+.att-page .att-list li { display: flex; align-items: center; gap: 8px; background: #fff; border-radius: 12px; padding: 8px 10px; border-left: 6px solid #dc2626; }
+.att-page .att-list li.green { border-left-color: #16a34a; }
+.att-page .badge { font-weight: 800; white-space: nowrap; }
+.att-page .btn-in { width: 100%; margin: 4px 0 8px; }

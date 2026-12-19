@@ -1,5 +1,5 @@
 import { listContracts, getPack } from '../../lib/packs.js';
-import { OT_RULES } from '../../lib/hours.js';
+import { OT_RULES, SHIFTS } from '../../lib/hours.js';
 import Hours from '../../components/Hours.jsx';
 
 export const metadata = { title: 'My hours | Smart Union Steward' };
@@ -11,6 +11,7 @@ export default function HoursPage() {
     return {
       slug: c.slug, employer: c.employer, location: c.location || '',
       rule: OT_RULES[c.slug] || { daily: null, weekly: 40, breakMin: 30, note: null },
+      shifts: SHIFTS[c.slug] || [],
       effective: w?.effective || [],
       rows: (w?.rows || []).map((r) => ({ label: [r.deptName || r.dept, r.job].filter(Boolean).join(' · '), rates: r.rates })),
     };
