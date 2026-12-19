@@ -1,5 +1,6 @@
 import './globals.css';
 import { LangProvider } from '../components/Lang.jsx';
+import Fresh from '../components/Fresh.jsx';
 
 export const metadata = {
   title: 'Smart Union Steward',
@@ -13,7 +14,7 @@ export const viewport = { width: 'device-width', initialScale: 1, themeColor: '#
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body><LangProvider>{children}</LangProvider></body>
+      <body><LangProvider>{children}</LangProvider><Fresh /></body>
     </html>
   );
 }

@@ -25,6 +25,7 @@ export function Footer() {
       <div className="stripe" aria-hidden="true" />
       <p><strong>{t.disclaimerTitle}.</strong> {t.disclaimer}</p>
       <p className="tiny"><Link href="/request">{t.request}</Link> · <Link href="/terms">{t.terms}</Link> · <Link href="/privacy">{t.privacy}</Link> · smartunionsteward.com</p>
+      <p className="tiny">© {new Date().getFullYear()} SmartUnion Steward<br /><span className="made">Made by Castro Visual Studio Solutions</span></p>
     </footer>
   );
 }
